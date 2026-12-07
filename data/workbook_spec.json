@@ -1,0 +1,10072 @@
+{
+"Survey": {
+"cells": {
+"A1": {
+"v": "Jurisdiction",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"B1": {
+"v": "Ordinary-dividend test",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"C1": {
+"v": "% of surplus",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"D1": {
+"v": "Income measure \u2013 Life",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"E1": {
+"v": "Income measure \u2013 Non-life",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"F1": {
+"v": "Realized cap gains excluded?",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"G1": {
+"v": "Non-life carryforward",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"H1": {
+"v": "Source-of-funds restriction",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"I1": {
+"v": "Extraordinary approval period",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"J1": {
+"v": "Ordinary dividend notice",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"K1": {
+"v": "State-specific twists / notes",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"L1": {
+"v": "Primary citation (link)",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"M1": {
+"v": "Research confidence",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"N1": {
+"v": "Current through / last amended",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"O1": {
+"v": "Earned / unassigned surplus rule",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"P1": {
+"v": "Definition & unrealized-gains treatment",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"Q1": {
+"v": "Applies to / exception",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"R1": {
+"v": "Source-of-funds citation",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"S1": {
+"v": "Source-of-funds confidence",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"A2": {
+"v": "Alabama",
+"b": 1
+},
+"B2": {
+"v": "Greater of",
+"wrap": 1
+},
+"C2": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D2": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E2": {
+"v": "Net income",
+"wrap": 1
+},
+"F2": {
+"v": "Yes",
+"wrap": 1
+},
+"G2": {
+"v": "2-yr (non-life)",
+"wrap": 1
+},
+"H2": {
+"v": "\u00a7 27-27-37: cash dividends only from surplus derived from realized net profits",
+"wrap": 1
+},
+"I2": {
+"v": "30 days",
+"wrap": 1
+},
+"J2": {
+"v": "Report within 5 business days of declaration and \u226510 days before payment, with 12-month schedule",
+"wrap": 1
+},
+"K2": {
+"v": null,
+"wrap": 1
+},
+"L2": {
+"v": "Ala. Code \u00a7 27-29-5(g)",
+"link": "https://alaleg.gov/code-of-alabama?section=27-29-5"
+},
+"M2": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N2": {
+"v": "Official site; last amended Act 2014-324",
+"wrap": 1
+},
+"O2": {
+"v": "Realized-profits rule (not earned surplus)",
+"wrap": 1
+},
+"P2": {
+"v": "Cash dividends only from surplus derived from realized net profits",
+"wrap": 1
+},
+"Q2": {
+"v": "All stockholder cash dividends; (c) a dividend from contributed surplus is allowed only with commissioner approval (30-day review)",
+"wrap": 1
+},
+"R2": {
+"v": "Ala. Code \u00a7 27-27-37",
+"wrap": 1
+},
+"S2": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"A3": {
+"v": "Alaska",
+"b": 1
+},
+"B3": {
+"v": "Lesser of",
+"wrap": 1
+},
+"C3": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D3": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E3": {
+"v": "Net investment income",
+"wrap": 1
+},
+"F3": {
+"v": "Base test: not stated (NII has no realized gains); carryforward: net income excluding realized gains",
+"wrap": 1
+},
+"G3": {
+"v": "2-yr (non-life, net income)",
+"wrap": 1
+},
+"H3": {
+"v": "AS 21.69.490: cash dividends only from surplus derived from realized net profits",
+"wrap": 1
+},
+"I3": {
+"v": "30 days",
+"wrap": 1
+},
+"J3": {
+"v": "Not stated",
+"wrap": 1
+},
+"K3": {
+"v": "Non-life uses net investment income, not net income",
+"wrap": 1
+},
+"L3": {
+"v": "AS 21.22.100",
+"link": "https://www.akleg.gov/basis/statutes.asp#21.22.100"
+},
+"M3": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N3": {
+"v": "Alaska Statutes 2025 (official site)",
+"wrap": 1
+},
+"O3": {
+"v": "Realized-profits rule (not earned surplus)",
+"wrap": 1
+},
+"P3": {
+"v": "Cash dividends only from surplus derived from realized net profits; may be paid from earned surplus even if total surplus < contributed surplus",
+"wrap": 1
+},
+"Q3": {
+"v": "All stockholder cash dividends",
+"wrap": 1
+},
+"R3": {
+"v": "AS 21.69.490",
+"wrap": 1
+},
+"S3": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"A4": {
+"v": "Arizona",
+"b": 1
+},
+"B4": {
+"v": "Lesser of",
+"wrap": 1
+},
+"C4": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D4": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E4": {
+"v": "Net income",
+"wrap": 1
+},
+"F4": {
+"v": "No \u2013 plain net income (verified 6 Dec 2026)",
+"wrap": 1
+},
+"G4": {
+"v": "None stated",
+"wrap": 1
+},
+"H4": {
+"v": "Not stated",
+"wrap": 1
+},
+"I4": {
+"v": "30 days",
+"wrap": 1
+},
+"J4": {
+"v": "\u00a7 20-481.13: report within 5 business days of declaration and \u226510 business days before payment",
+"wrap": 1
+},
+"K4": {
+"v": "Older (pre-2014) versions read \u201cgreater of\u201d with net investment income; current official text reads \u201clesser of\u201d",
+"wrap": 1
+},
+"L4": {
+"v": "A.R.S. \u00a7 20-481.19",
+"link": "https://www.azleg.gov/ars/20/00481-19.htm"
+},
+"M4": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N4": {
+"v": "Current ARS (official site, 2026 session)",
+"wrap": 1
+},
+"O4": {
+"v": "Realized-profits rule (not earned surplus)",
+"wrap": 1
+},
+"P4": {
+"v": "Cash dividends only from surplus derived from realized net profits",
+"wrap": 1
+},
+"Q4": {
+"v": "All stockholder cash dividends",
+"wrap": 1
+},
+"R4": {
+"v": "A.R.S. \u00a7 20-722",
+"wrap": 1
+},
+"S4": {
+"v": "Official text",
+"wrap": 1
+},
+"A5": {
+"v": "Arkansas",
+"b": 1
+},
+"B5": {
+"v": "Greater of",
+"wrap": 1
+},
+"C5": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D5": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E5": {
+"v": "Net income",
+"wrap": 1
+},
+"F5": {
+"v": "Yes",
+"wrap": 1
+},
+"G5": {
+"v": "2-yr (non-life)",
+"wrap": 1
+},
+"H5": {
+"v": "(f): an extraordinary dividend may come from paid-in and contributed surplus if the board finds assets exceed business needs",
+"wrap": 1
+},
+"I5": {
+"v": "30 days, or earlier approval",
+"wrap": 1
+},
+"J5": {
+"v": "Not in section",
+"wrap": 1
+},
+"K5": {
+"v": null,
+"wrap": 1
+},
+"L5": {
+"v": "A.C.A. \u00a7 23-63-515 (official Lexis public access)",
+"link": "http://www.lexisnexis.com/hottopics/arcode/"
+},
+"M5": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N5": {
+"v": "Current through 2026 1st Extraordinary Session; last amended 2025 (Act 261)",
+"wrap": 1
+},
+"O5": {
+"v": "Realized-profits rule (not earned surplus)",
+"wrap": 1
+},
+"P5": {
+"v": "Dividends only from surplus derived from net profits on its business",
+"wrap": 1
+},
+"Q5": {
+"v": "All dividends; \u00a7 23-63-515(f) allows an extraordinary dividend from paid-in surplus if board finds assets exceed needs (with approval)",
+"wrap": 1
+},
+"R5": {
+"v": "A.C.A. \u00a7 23-69-129; \u00a7 23-63-515(f)",
+"wrap": 1
+},
+"S5": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"A6": {
+"v": "California",
+"b": 1
+},
+"B6": {
+"v": "Greater of",
+"wrap": 1
+},
+"C6": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D6": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E6": {
+"v": "Net income",
+"wrap": 1
+},
+"F6": {
+"v": "No \u2013 plain net income (verified 6 Dec 2026)",
+"wrap": 1
+},
+"G6": {
+"v": "None",
+"wrap": 1
+},
+"H6": {
+"v": "\u00a7 1152: no dividends from unrealized appreciation",
+"wrap": 1
+},
+"I6": {
+"v": "30 days",
+"wrap": 1
+},
+"J6": {
+"v": "\u00a7 1215.4: report within 5 business days of declaration",
+"wrap": 1
+},
+"K6": {
+"v": "Official text confirms \u201cgreater of\u201d (some secondary sources wrongly say \u201clesser of\u201d)",
+"wrap": 1
+},
+"L6": {
+"v": "Cal. Ins. Code \u00a7 1215.5(g)",
+"link": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=1215.5"
+},
+"M6": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N6": {
+"v": "Last amended Stats. 2017, ch. 534 (eff. 1/1/2018)",
+"wrap": 1
+},
+"O6": {
+"v": "Yes \u2013 earned surplus",
+"wrap": 1
+},
+"P6": {
+"v": "Dividends only from earned surplus = unassigned funds; none from unrealized appreciation or asset exchanges until realized",
+"wrap": 1
+},
+"Q6": {
+"v": "All stockholder dividends; exception needs prior approval and adequate surplus",
+"wrap": 1
+},
+"R6": {
+"v": "Cal. Ins. Code \u00a7 1152",
+"wrap": 1
+},
+"S6": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"A7": {
+"v": "Colorado",
+"b": 1
+},
+"B7": {
+"v": "Lesser of",
+"wrap": 1
+},
+"C7": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D7": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E7": {
+"v": "Net income",
+"wrap": 1
+},
+"F7": {
+"v": "Yes",
+"wrap": 1
+},
+"G7": {
+"v": "2-yr (non-life)",
+"wrap": 1
+},
+"H7": {
+"v": "Not in section",
+"wrap": 1
+},
+"I7": {
+"v": "30 days, or earlier approval",
+"wrap": 1
+},
+"J7": {
+"v": "\u00a7 10-3-804: report within 15 business days of declaration",
+"wrap": 1
+},
+"K7": {
+"v": null,
+"wrap": 1
+},
+"L7": {
+"v": "C.R.S. \u00a7 10-3-805(2) (official Lexis public access)",
+"link": "http://www.lexisnexis.com/hottopics/colorado/"
+},
+"M7": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N7": {
+"v": "Current through 2026 2nd Regular Session; last amended 2024",
+"wrap": 1
+},
+"O7": {
+"v": "No earned-surplus restriction",
+"wrap": 1
+},
+"P7": {
+"v": "Stock insurers: dividends only from surplus (\u00a7 10-3-204); no earned-surplus rule. The earned (not contributed) surplus rule in \u00a7 10-12-409 sits in Article 12 (Mutual Insurance) and covers mutual insurers only",
+"wrap": 1
+},
+"Q7": {
+"v": "Stock insurers: no source-of-funds restriction beyond 'from surplus'",
+"wrap": 1
+},
+"R7": {
+"v": "C.R.S. \u00a7\u00a7 10-3-204, 10-12-409",
+"wrap": 1
+},
+"S7": {
+"v": "Official text \u2013 verified (6 Dec 2026)",
+"wrap": 1
+},
+"A8": {
+"v": "Connecticut",
+"b": 1
+},
+"B8": {
+"v": "Greater of",
+"wrap": 1
+},
+"C8": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D8": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E8": {
+"v": "Net income",
+"wrap": 1
+},
+"F8": {
+"v": "No \u2013 plain net income (verified 6 Dec 2026)",
+"wrap": 1
+},
+"G8": {
+"v": "None",
+"wrap": 1
+},
+"H8": {
+"v": "Above earned surplus (unassigned funds less 25% of unrealized appreciation) needs prior approval",
+"wrap": 1
+},
+"I8": {
+"v": "30 days, or earlier approval",
+"wrap": 1
+},
+"J8": {
+"v": "Within 5 business days of declaration and \u226510 days before payment",
+"wrap": 1
+},
+"K8": {
+"v": "Any dividend within 2 years after a change of control needs prior approval; no dividend may cut surplus below \u00a7 38a-72 minimum",
+"wrap": 1
+},
+"L8": {
+"v": "Conn. Gen. Stat. \u00a7 38a-136(f),(h)",
+"link": "https://www.cga.ct.gov/current/pub/chap_698.htm"
+},
+"M8": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N8": {
+"v": "Current official edition (2026 Supplement)",
+"wrap": 1
+},
+"O8": {
+"v": "Yes \u2013 earned surplus",
+"wrap": 1
+},
+"P8": {
+"v": "Unassigned funds less 25% of unrealized appreciation/revaluation",
+"wrap": 1
+},
+"Q8": {
+"v": "Any dividend above earned surplus needs prior approval",
+"wrap": 1
+},
+"R8": {
+"v": "Conn. Gen. Stat. \u00a7 38a-136(h)(3)",
+"wrap": 1
+},
+"S8": {
+"v": "Official text",
+"wrap": 1
+},
+"A9": {
+"v": "Delaware",
+"b": 1
+},
+"B9": {
+"v": "Greater of",
+"wrap": 1
+},
+"C9": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D9": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E9": {
+"v": "Net income",
+"wrap": 1
+},
+"F9": {
+"v": "Yes",
+"wrap": 1
+},
+"G9": {
+"v": "None",
+"wrap": 1
+},
+"H9": {
+"v": "Only from earned surplus (unassigned funds) without prior approval",
+"wrap": 1
+},
+"I9": {
+"v": "30 days",
+"wrap": 1
+},
+"J9": {
+"v": "\u00a7 5004(e): within 5 business days of declaration and \u226510 days before payment",
+"wrap": 1
+},
+"K9": {
+"v": null,
+"wrap": 1
+},
+"L9": {
+"v": "18 Del. C. \u00a7 5005",
+"link": "https://delcode.delaware.gov/title18/c050/index.html"
+},
+"M9": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N9": {
+"v": "Last amended 84 Del. Laws c. 233",
+"wrap": 1
+},
+"O9": {
+"v": "Yes \u2013 earned surplus",
+"wrap": 1
+},
+"P9": {
+"v": "Unassigned funds; may include unrealized gains and revaluation",
+"wrap": 1
+},
+"Q9": {
+"v": "All dividends from other sources need prior approval; \u00a7 4922: cash dividends from realized operating profits and realized gains",
+"wrap": 1
+},
+"R9": {
+"v": "18 Del. C. \u00a7 5005(b); \u00a7 4922",
+"wrap": 1
+},
+"S9": {
+"v": "Official text",
+"wrap": 1
+},
+"A10": {
+"v": "District of Columbia",
+"b": 1
+},
+"B10": {
+"v": "Lesser of",
+"wrap": 1
+},
+"C10": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D10": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E10": {
+"v": "Net income",
+"wrap": 1
+},
+"F10": {
+"v": "Yes",
+"wrap": 1
+},
+"G10": {
+"v": "2-yr (non-life)",
+"wrap": 1
+},
+"H10": {
+"v": "Not in section",
+"wrap": 1
+},
+"I10": {
+"v": "30 days",
+"wrap": 1
+},
+"J10": {
+"v": "Not in section",
+"wrap": 1
+},
+"K10": {
+"v": "Code current through Nov. 9, 2026; test is \u201clesser of\u201d with realized gains excluded",
+"wrap": 1
+},
+"L10": {
+"v": "D.C. Code \u00a7 31-706",
+"link": "https://code.dccouncil.gov/us/dc/council/code/sections/31-706"
+},
+"M10": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N10": {
+"v": "Current through Nov. 9, 2026",
+"wrap": 1
+},
+"O10": {
+"v": "No earned-surplus restriction",
+"wrap": 1
+},
+"P10": {
+"v": "No 'earned surplus' or 'unassigned funds' rule found. \u00a7 31-4428 (domestic life companies) only bars stockholder payments unless assets exceed liabilities + capital + required surplus by the payment",
+"wrap": 1
+},
+"Q10": {
+"v": "Asset test applies to domestic life companies; nothing for non-life",
+"wrap": 1
+},
+"R10": {
+"v": "D.C. Code \u00a7\u00a7 31-706, 31-4428",
+"wrap": 1
+},
+"S10": {
+"v": "Official text \u2013 verified (6 Dec 2026)",
+"wrap": 1
+},
+"A11": {
+"v": "Florida",
+"b": 1
+},
+"B11": {
+"v": "Largest of 3 tests, or safe harbor",
+"wrap": 1
+},
+"C11": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D11": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E11": {
+"v": "Net income excl. realized capital gains",
+"wrap": 1
+},
+"F11": {
+"v": "Yes",
+"wrap": 1
+},
+"G11": {
+"v": "P&C 2-yr (test a); 3-yr net investment income (test c)",
+"wrap": 1
+},
+"H11": {
+"v": "Only from realized net operating profits and realized capital gains; tests (b) and (c) capped at unassigned funds less 25% of unrealized gains",
+"wrap": 1
+},
+"I11": {
+"v": "Prior OIR approval above limits",
+"wrap": 1
+},
+"J11": {
+"v": "Safe harbor: 10 business days' notice",
+"wrap": 1
+},
+"K11": {
+"v": "Tests: (a) lesser of 10% surplus or income, plus carryforward; (b) 10% surplus within unassigned-funds cap; (c) lesser of 10% surplus or NII, plus carryforward. Safe harbor: greater of 10% surplus or prior-year net operating profit + realized gains, if post-dividend surplus \u2265115% of required",
+"wrap": 1
+},
+"L11": {
+"v": "Fla. Stat. \u00a7 628.371",
+"link": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0600-0699/0628/Sections/0628.371.html"
+},
+"M11": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N11": {
+"v": "2026 Florida Statutes; last amended 2013",
+"wrap": 1
+},
+"O11": {
+"v": "Yes \u2013 realized profits and unassigned-funds cap",
+"wrap": 1
+},
+"P11": {
+"v": "Only from realized net operating profits and net realized capital gains; tests (b) and (c) capped at unassigned funds minus 25% of unrealized capital gains",
+"wrap": 1
+},
+"Q11": {
+"v": "All stockholder dividends",
+"wrap": 1
+},
+"R11": {
+"v": "Fla. Stat. \u00a7 628.371(1)\u2013(2)",
+"wrap": 1
+},
+"S11": {
+"v": "Official text",
+"wrap": 1
+},
+"A12": {
+"v": "Georgia",
+"b": 1
+},
+"B12": {
+"v": "Greater of",
+"wrap": 1
+},
+"C12": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D12": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E12": {
+"v": "Net income",
+"wrap": 1
+},
+"F12": {
+"v": "Yes",
+"wrap": 1
+},
+"G12": {
+"v": "2-yr (non-life)",
+"wrap": 1
+},
+"H12": {
+"v": "Not in section",
+"wrap": 1
+},
+"I12": {
+"v": "30 days, or earlier approval",
+"wrap": 1
+},
+"J12": {
+"v": "Not in section",
+"wrap": 1
+},
+"K12": {
+"v": "Changed from \u201clesser of\u201d to \u201cgreater of\u201d by the 2019 amendment (HB 277)",
+"wrap": 1
+},
+"L12": {
+"v": "O.C.G.A. \u00a7 33-13-5(b) (official Lexis public access)",
+"link": "http://www.lexisnexis.com/hottopics/gacode/"
+},
+"M12": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N12": {
+"v": "Current through 2026 Regular & Special Sessions; last amended 2022",
+"wrap": 1
+},
+"O12": {
+"v": "Yes \u2013 unassigned surplus",
+"wrap": 1
+},
+"P12": {
+"v": "Unassigned surplus = undistributed accumulated surplus, INCLUDING net income and unrealized gains",
+"wrap": 1
+},
+"Q12": {
+"v": "All stockholder dividends; other sources need approval (30-day review)",
+"wrap": 1
+},
+"R12": {
+"v": "O.C.G.A. \u00a7 33-14-41",
+"wrap": 1
+},
+"S12": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"A13": {
+"v": "Hawaii",
+"b": 1
+},
+"B13": {
+"v": "Lesser of",
+"wrap": 1
+},
+"C13": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D13": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E13": {
+"v": "Net income",
+"wrap": 1
+},
+"F13": {
+"v": "Yes",
+"wrap": 1
+},
+"G13": {
+"v": "2-yr (non-life)",
+"wrap": 1
+},
+"H13": {
+"v": "\u00a7 431:4-204: cash dividends only from surplus derived from realized net profits",
+"wrap": 1
+},
+"I13": {
+"v": "30 days",
+"wrap": 1
+},
+"J13": {
+"v": "HAR \u00a7 16-14-10(c): report within 15 days after payment",
+"wrap": 1
+},
+"K13": {
+"v": null,
+"wrap": 1
+},
+"L13": {
+"v": "HRS \u00a7 431:11-106(b)",
+"link": "https://data.capitol.hawaii.gov/hrscurrent/Vol09_Ch0431-0435H/HRS0431/HRS_0431-0011-0106.htm"
+},
+"M13": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N13": {
+"v": "Current HRS (official site)",
+"wrap": 1
+},
+"O13": {
+"v": "Realized-profits rule (not earned surplus)",
+"wrap": 1
+},
+"P13": {
+"v": "Cash dividends only from surplus derived from realized net profits",
+"wrap": 1
+},
+"Q13": {
+"v": "All stockholder cash dividends; no dividend may cut surplus below the required minimum",
+"wrap": 1
+},
+"R13": {
+"v": "HRS \u00a7 431:4-204",
+"wrap": 1
+},
+"S13": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"A14": {
+"v": "Idaho",
+"b": 1
+},
+"B14": {
+"v": "Greater of",
+"wrap": 1
+},
+"C14": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D14": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E14": {
+"v": "Net income",
+"wrap": 1
+},
+"F14": {
+"v": "Yes (net realized gains and losses)",
+"wrap": 1
+},
+"G14": {
+"v": "None",
+"wrap": 1
+},
+"H14": {
+"v": "All dividends only from earned surplus (unassigned funds) unless approved",
+"wrap": 1
+},
+"I14": {
+"v": "30 days",
+"wrap": 1
+},
+"J14": {
+"v": "Within 5 business days of declaration and \u226510 days before payment",
+"wrap": 1
+},
+"K14": {
+"v": null,
+"wrap": 1
+},
+"L14": {
+"v": "Idaho Code \u00a7 41-3812",
+"link": "https://legislature.idaho.gov/statutesrules/idstat/Title41/T41CH38/SECT41-3812/"
+},
+"M14": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N14": {
+"v": "Current (official site)",
+"wrap": 1
+},
+"O14": {
+"v": "Yes \u2013 earned surplus",
+"wrap": 1
+},
+"P14": {
+"v": "Unassigned funds as reported on the annual statement \u2013 which under statutory accounting INCLUDES unrealized gains",
+"wrap": 1
+},
+"Q14": {
+"v": "All dividends; other sources need prior approval and adequate surplus",
+"wrap": 1
+},
+"R14": {
+"v": "Idaho Code \u00a7 41-3812(2)\u2013(3)",
+"wrap": 1
+},
+"S14": {
+"v": "Official text",
+"wrap": 1
+},
+"A15": {
+"v": "Illinois",
+"b": 1
+},
+"B15": {
+"v": "Greater of",
+"wrap": 1
+},
+"C15": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D15": {
+"v": "Net income (no life/non-life split)",
+"wrap": 1
+},
+"E15": {
+"v": "Net income",
+"wrap": 1
+},
+"F15": {
+"v": "No \u2013 plain net income (verified 6 Dec 2026)",
+"wrap": 1
+},
+"G15": {
+"v": "None",
+"wrap": 1
+},
+"H15": {
+"v": "\u00a7 27 applies on top of the test: dividends only from earned (not contributed) surplus excl. unrealized appreciation, and never below the \u00a7 13 minimum surplus; \u00a7 27(1)(d) also requires compliance with \u00a7 131.20a",
+"wrap": 1
+},
+"I15": {
+"v": "30 days",
+"wrap": 1
+},
+"J15": {
+"v": "\u00a7 131.16 / 50 Ill. Adm. Code 655: notice within 5 business days of declaration",
+"wrap": 1
+},
+"K15": {
+"v": "12-month lookback ends on the scheduled payment date",
+"wrap": 1
+},
+"L15": {
+"v": "215 ILCS 5/131.20a",
+"link": "https://ilga.gov/legislation/ilcs/documents/021500050K131.20a.htm"
+},
+"M15": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N15": {
+"v": "Last amended P.A. 98-910 (eff. 7/1/2015)",
+"wrap": 1
+},
+"O15": {
+"v": "Yes \u2013 earned surplus",
+"wrap": 1
+},
+"P15": {
+"v": "Earned (not contributed) surplus; excludes unrealized appreciation, revaluation and unrealized profits",
+"wrap": 1
+},
+"Q15": {
+"v": "All dividends and distributions of companies under Article II (share dividends may include unrealized appreciation); none if surplus would fall below the \u00a7 13 minimum",
+"wrap": 1
+},
+"R15": {
+"v": "215 ILCS 5/27",
+"wrap": 1,
+"link": "https://www.ilga.gov/legislation/ilcs/documents/021500050K27.htm"
+},
+"S15": {
+"v": "Official text \u2013 verified (6 Dec 2026; source P.A. 88-364)",
+"wrap": 1
+},
+"A16": {
+"v": "Indiana",
+"b": 1
+},
+"B16": {
+"v": "Greater of",
+"wrap": 1
+},
+"C16": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D16": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E16": {
+"v": "Net income",
+"wrap": 1
+},
+"F16": {
+"v": "No \u2013 plain net income (verified 6 Dec 2026)",
+"wrap": 1
+},
+"G16": {
+"v": "None",
+"wrap": 1
+},
+"H16": {
+"v": "Not in section",
+"wrap": 1
+},
+"I16": {
+"v": "30 days, or earlier approval",
+"wrap": 1
+},
+"J16": {
+"v": "Not in section",
+"wrap": 1
+},
+"K16": {
+"v": "12-month lookback ends on the scheduled payment date",
+"wrap": 1
+},
+"L16": {
+"v": "Ind. Code \u00a7 27-1-23-4(g)\u2013(i)",
+"link": "https://iga.in.gov/laws/2026/ic/titles/27#27-1-23-4"
+},
+"M16": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N16": {
+"v": "2026 Indiana Code; last amended P.L.148-2017",
+"wrap": 1
+},
+"O16": {
+"v": "Yes \u2013 earned surplus",
+"wrap": 1
+},
+"P16": {
+"v": "Unassigned funds, excluding surplus from unrealized capital gains or revaluation",
+"wrap": 1
+},
+"Q16": {
+"v": "All dividends; other sources need prior approval",
+"wrap": 1
+},
+"R16": {
+"v": "IC 27-1-3-24; definition IC 27-1-23-1",
+"wrap": 1
+},
+"S16": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"A17": {
+"v": "Iowa",
+"b": 1
+},
+"B17": {
+"v": "Greater of",
+"wrap": 1
+},
+"C17": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D17": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E17": {
+"v": "Net income",
+"wrap": 1
+},
+"F17": {
+"v": "Yes (191 IAC 45.10)",
+"wrap": 1
+},
+"G17": {
+"v": "None",
+"wrap": 1
+},
+"H17": {
+"v": "Only from earned surplus (surplus less paid-in and contributed surplus)",
+"wrap": 1
+},
+"I17": {
+"v": "30 days",
+"wrap": 1
+},
+"J17": {
+"v": "Within 5 business days of declaration and \u226514 days before payment",
+"wrap": 1
+},
+"K17": {
+"v": null,
+"wrap": 1
+},
+"L17": {
+"v": "Iowa Code \u00a7 521A.5",
+"link": "https://www.legis.iowa.gov/docs/code/521A.5.pdf"
+},
+"M17": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N17": {
+"v": "Iowa Code 2026; last amended 2016",
+"wrap": 1
+},
+"O17": {
+"v": "Yes \u2013 earned surplus",
+"wrap": 1
+},
+"P17": {
+"v": "Surplus less paid-in and contributed surplus \u2013 so unrealized gains stay in; board revaluations count only with approval",
+"wrap": 1
+},
+"Q17": {
+"v": "All dividends",
+"wrap": 1
+},
+"R17": {
+"v": "Iowa Code \u00a7 521A.5(3)",
+"wrap": 1
+},
+"S17": {
+"v": "Official text",
+"wrap": 1
+},
+"A18": {
+"v": "Kansas",
+"b": 1
+},
+"B18": {
+"v": "Greater of",
+"wrap": 1
+},
+"C18": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D18": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E18": {
+"v": "Net income",
+"wrap": 1
+},
+"F18": {
+"v": "Yes",
+"wrap": 1
+},
+"G18": {
+"v": "2-yr (non-life)",
+"wrap": 1
+},
+"H18": {
+"v": "Any dividend not from earned surplus is extraordinary (K.S.A. 40-233)",
+"wrap": 1
+},
+"I18": {
+"v": "30 days",
+"wrap": 1
+},
+"J18": {
+"v": "Not in section",
+"wrap": 1
+},
+"K18": {
+"v": null,
+"wrap": 1
+},
+"L18": {
+"v": "K.S.A. 40-3306(j)",
+"link": "https://www.ksrevisor.gov/statutes/chapters/ch40/040_033_0006.html"
+},
+"M18": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N18": {
+"v": "Current (official site)",
+"wrap": 1
+},
+"O18": {
+"v": "Yes \u2013 earned surplus",
+"wrap": 1
+},
+"P18": {
+"v": "Earned (not contributed) surplus; may include unrealized gains",
+"wrap": 1
+},
+"Q18": {
+"v": "All dividends; a dividend from other funds is extraordinary",
+"wrap": 1
+},
+"R18": {
+"v": "K.S.A. 40-233; 40-3306(j)(2)(C)",
+"wrap": 1
+},
+"S18": {
+"v": "Official text",
+"wrap": 1
+},
+"A19": {
+"v": "Kentucky",
+"b": 1
+},
+"B19": {
+"v": "Lesser of",
+"wrap": 1
+},
+"C19": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D19": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E19": {
+"v": "Net income",
+"wrap": 1
+},
+"F19": {
+"v": "No \u2013 plain net income (verified 6 Dec 2026)",
+"wrap": 1
+},
+"G19": {
+"v": "None stated",
+"wrap": 1
+},
+"H19": {
+"v": "KRS 304.24-320: dividends only from surplus derived from realized net profits",
+"wrap": 1
+},
+"I19": {
+"v": "30 days",
+"wrap": 1
+},
+"J19": {
+"v": "Not in section",
+"wrap": 1
+},
+"K19": {
+"v": "Text effective July 12, 2012",
+"wrap": 1
+},
+"L19": {
+"v": "KRS 304.37-030(5)",
+"link": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=40304"
+},
+"M19": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N19": {
+"v": "Effective July 12, 2012 (current text)",
+"wrap": 1
+},
+"O19": {
+"v": "Realized-profits rule (not earned surplus)",
+"wrap": 1
+},
+"P19": {
+"v": "Dividends only from surplus derived from realized net profits; no cash dividend from surplus created by a capital reduction within the prior 2 years",
+"wrap": 1
+},
+"Q19": {
+"v": "All stockholder dividends",
+"wrap": 1
+},
+"R19": {
+"v": "KRS 304.24-320",
+"wrap": 1
+},
+"S19": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"A20": {
+"v": "Louisiana",
+"b": 1
+},
+"B20": {
+"v": "Lesser of",
+"wrap": 1
+},
+"C20": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D20": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E20": {
+"v": "Net income",
+"wrap": 1
+},
+"F20": {
+"v": "Yes",
+"wrap": 1
+},
+"G20": {
+"v": "2-yr (non-life)",
+"wrap": 1
+},
+"H20": {
+"v": "Not in section",
+"wrap": 1
+},
+"I20": {
+"v": "30 days",
+"wrap": 1
+},
+"J20": {
+"v": "Not in section",
+"wrap": 1
+},
+"K20": {
+"v": null,
+"wrap": 1
+},
+"L20": {
+"v": "La. R.S. 22:691.7(B)",
+"link": "https://legis.la.gov/Legis/Law.aspx?d=814927"
+},
+"M20": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N20": {
+"v": "Current (official site)",
+"wrap": 1
+},
+"O20": {
+"v": "Other \u2013 capital condition",
+"wrap": 1
+},
+"P20": {
+"v": "No dividends unless capital is unimpaired and surplus beyond minimum equals 15% of capital (waived if capital + surplus \u2265 2\u00d7 minimum)",
+"wrap": 1
+},
+"Q20": {
+"v": "All stockholder dividends",
+"wrap": 1
+},
+"R20": {
+"v": "La. R.S. 22:86",
+"wrap": 1
+},
+"S20": {
+"v": "Official text",
+"wrap": 1
+},
+"A21": {
+"v": "Maine",
+"b": 1
+},
+"B21": {
+"v": "Greater of",
+"wrap": 1
+},
+"C21": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D21": {
+"v": "Net gain from operations (before realized gains)",
+"wrap": 1
+},
+"E21": {
+"v": "Net gain from operations (defined to include realized gains)",
+"wrap": 1
+},
+"F21": {
+"v": "Life: yes; Non-life: no",
+"wrap": 1
+},
+"G21": {
+"v": "None",
+"wrap": 1
+},
+"H21": {
+"v": "Extraordinary if not paid entirely from unassigned funds (excl. 50% of net unrealized gains, less equity AVR)",
+"wrap": 1
+},
+"I21": {
+"v": "60 days, or earlier approval",
+"wrap": 1
+},
+"J21": {
+"v": "Notify within 5 days of declaration; pay after approval or 10 days",
+"wrap": 1
+},
+"K21": {
+"v": "Any dividend within 5 years after a change of control is extraordinary unless approved by continuing directors; aggregation is a full year before payment date",
+"wrap": 1
+},
+"L21": {
+"v": "24-A M.R.S. \u00a7 222(11-C)",
+"link": "https://legislature.maine.gov/statutes/24-A/title24-Asec222.html"
+},
+"M21": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N21": {
+"v": "Last amended PL 2017, c. 169",
+"wrap": 1
+},
+"O21": {
+"v": "Yes \u2013 realized profits and unassigned funds",
+"wrap": 1
+},
+"P21": {
+"v": "Cash dividends from realized operating profits and realized gains; dividend is extraordinary unless paid entirely from unassigned funds (excl. 50% of net unrealized gains, less equity AVR)",
+"wrap": 1
+},
+"Q21": {
+"v": "All dividends",
+"wrap": 1
+},
+"R21": {
+"v": "24-A M.R.S. \u00a7\u00a7 3416, 222(11-C)",
+"wrap": 1
+},
+"S21": {
+"v": "Official text",
+"wrap": 1
+},
+"A22": {
+"v": "Maryland",
+"b": 1
+},
+"B22": {
+"v": "Lesser of",
+"wrap": 1
+},
+"C22": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D22": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E22": {
+"v": "Net investment income",
+"wrap": 1
+},
+"F22": {
+"v": "Yes",
+"wrap": 1
+},
+"G22": {
+"v": "3-yr net investment income (non-life)",
+"wrap": 1
+},
+"H22": {
+"v": "Non-life extraordinary dividends only from earned surplus",
+"wrap": 1
+},
+"I22": {
+"v": "Notice \u226530 days before declaration; 30-day review",
+"wrap": 1
+},
+"J22": {
+"v": "Not in section",
+"wrap": 1
+},
+"K22": {
+"v": null,
+"wrap": 1
+},
+"L22": {
+"v": "Md. Code, Ins. \u00a7 7-706",
+"link": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gin&section=7-706"
+},
+"M22": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N22": {
+"v": "Current Maryland Code (official site)",
+"wrap": 1
+},
+"O22": {
+"v": "Yes \u2013 earned surplus (non-life extraordinary)",
+"wrap": 1
+},
+"P22": {
+"v": "Net earnings not distributed; excludes unrealized gains and revaluation",
+"wrap": 1
+},
+"Q22": {
+"v": "Non-life extraordinary dividends only out of earned surplus",
+"wrap": 1
+},
+"R22": {
+"v": "Md. Code, Ins. \u00a7 7-706",
+"wrap": 1
+},
+"S22": {
+"v": "Official text",
+"wrap": 1
+},
+"A23": {
+"v": "Massachusetts",
+"b": 1
+},
+"B23": {
+"v": "Greater of",
+"wrap": 1
+},
+"C23": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D23": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E23": {
+"v": "Net income",
+"wrap": 1
+},
+"F23": {
+"v": "No \u2013 plain net income (verified 6 Dec 2026)",
+"wrap": 1
+},
+"G23": {
+"v": "None stated (211 CMR 7.08 asks for 3 years of net income)",
+"wrap": 1
+},
+"H23": {
+"v": "Only from unassigned funds without approval",
+"wrap": 1
+},
+"I23": {
+"v": "30 days",
+"wrap": 1
+},
+"J23": {
+"v": "Within 5 business days of declaration and \u226510 business days before payment",
+"wrap": 1
+},
+"K23": {
+"v": null,
+"wrap": 1
+},
+"L23": {
+"v": "M.G.L. c. 175 \u00a7 206C",
+"link": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter175/Section206C"
+},
+"M23": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N23": {
+"v": "Current General Laws (official site)",
+"wrap": 1
+},
+"O23": {
+"v": "Yes \u2013 unassigned funds",
+"wrap": 1
+},
+"P23": {
+"v": "Unassigned funds as used in the annual statement \u2013 which under statutory accounting INCLUDES unrealized gains",
+"wrap": 1
+},
+"Q23": {
+"v": "Ordinary dividends from anything other than unassigned funds need approval",
+"wrap": 1
+},
+"R23": {
+"v": "M.G.L. c. 175 \u00a7 206C(e)",
+"wrap": 1
+},
+"S23": {
+"v": "Official text",
+"wrap": 1
+},
+"A24": {
+"v": "Michigan",
+"b": 1
+},
+"B24": {
+"v": "Greater of",
+"wrap": 1
+},
+"C24": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D24": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E24": {
+"v": "Net income",
+"wrap": 1
+},
+"F24": {
+"v": "Yes",
+"wrap": 1
+},
+"G24": {
+"v": "None stated",
+"wrap": 1
+},
+"H24": {
+"v": "Only from earned surplus unless approved",
+"wrap": 1
+},
+"I24": {
+"v": "30 days after notice, or earlier approval; director may prohibit payment within the 30 days if surplus is inadequate",
+"wrap": 1
+},
+"J24": {
+"v": "Report within 5 business days of declaration; pay no sooner than 10 days after report",
+"wrap": 1
+},
+"K24": {
+"v": null,
+"wrap": 1
+},
+"L24": {
+"v": "MCL 500.1343",
+"link": "https://renderpdf.legislature.mi.gov/documents/mcl/pdf/mcl-500-1343.pdf"
+},
+"M24": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N24": {
+"v": "Complete through PA 114 of 2026; last amended 2015",
+"wrap": 1
+},
+"O24": {
+"v": "Yes \u2013 earned surplus",
+"wrap": 1
+},
+"P24": {
+"v": "Earned surplus EXCLUDES surplus from unrealized capital gains or revaluation of assets",
+"wrap": 1
+},
+"Q24": {
+"v": "All shareholder dividends unless approved",
+"wrap": 1
+},
+"R24": {
+"v": "MCL 500.1343(3)",
+"wrap": 1
+},
+"S24": {
+"v": "Official text \u2013 verified (6 Dec 2026)",
+"wrap": 1
+},
+"A25": {
+"v": "Minnesota",
+"b": 1
+},
+"B25": {
+"v": "Greater of",
+"wrap": 1
+},
+"C25": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D25": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E25": {
+"v": "Net income",
+"wrap": 1
+},
+"F25": {
+"v": "Yes",
+"wrap": 1
+},
+"G25": {
+"v": "None",
+"wrap": 1
+},
+"H25": {
+"v": "Ordinary dividends from earned surplus (unassigned funds)",
+"wrap": 1
+},
+"I25": {
+"v": "30 days",
+"wrap": 1
+},
+"J25": {
+"v": "Within 5 business days of declaration and \u226510 days before payment",
+"wrap": 1
+},
+"K25": {
+"v": null,
+"wrap": 1
+},
+"L25": {
+"v": "Minn. Stat. \u00a7 60D.20",
+"link": "https://www.revisor.mn.gov/statutes/cite/60D.20"
+},
+"M25": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N25": {
+"v": "2026 Minnesota Statutes; last amended 2025 (1st Sp. Sess.)",
+"wrap": 1
+},
+"O25": {
+"v": "Yes \u2013 earned surplus",
+"wrap": 1
+},
+"P25": {
+"v": "Earned surplus = unassigned funds under statutory accounting for the annual statement \u2013 so unrealized gains INCLUDED; no haircut in current text (older 25% reduction no longer appears)",
+"wrap": 1
+},
+"Q25": {
+"v": "Ordinary dividends; other sources follow extraordinary procedure",
+"wrap": 1
+},
+"R25": {
+"v": "Minn. Stat. \u00a7 60D.20 subd. 2",
+"wrap": 1
+},
+"S25": {
+"v": "Official text \u2013 verified (6 Dec 2026)",
+"wrap": 1
+},
+"A26": {
+"v": "Mississippi",
+"b": 1
+},
+"B26": {
+"v": "Lesser of",
+"wrap": 1
+},
+"C26": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D26": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E26": {
+"v": "Net income",
+"wrap": 1
+},
+"F26": {
+"v": "Yes",
+"wrap": 1
+},
+"G26": {
+"v": "2-yr (non-life only) under \u00a7 83-6-21(7); older \u00a7 83-6-25 also allows life",
+"wrap": 1
+},
+"H26": {
+"v": "Not in section",
+"wrap": 1
+},
+"I26": {
+"v": "30 days under \u00a7 83-6-21(7) (2025); older \u00a7 83-6-25 says 45 days after written request",
+"wrap": 1
+},
+"J26": {
+"v": "Not in section",
+"wrap": 1
+},
+"K26": {
+"v": "Two conflicting sections: \u00a7 83-6-21(7) (holding company act, amended 2017 and 2025) and \u00a7 83-6-25 (last amended 2001). Sheet follows the newer \u00a7 83-6-21(7)",
+"wrap": 1
+},
+"L26": {
+"v": "Miss. Code \u00a7 83-6-21(7) (official Lexis public access)",
+"link": "http://www.lexisnexis.com/hottopics/mscode/"
+},
+"M26": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N26": {
+"v": "\u00a7 83-6-21 last amended Laws 2025, ch. 310 (eff. 7/1/2025); \u00a7 83-6-25 last amended 2001",
+"wrap": 1
+},
+"O26": {
+"v": "Other \u2013 actual net surplus",
+"wrap": 1
+},
+"P26": {
+"v": "Dividends only from 'actual net surplus computed as required by law in its annual statements' \u2013 not defined anywhere in the Code; Calculator uses unassigned funds less unrealized gains",
+"wrap": 1
+},
+"Q26": {
+"v": "All stockholder dividends (cash or stock)",
+"wrap": 1
+},
+"R26": {
+"v": "Miss. Code \u00a7 83-19-65",
+"wrap": 1
+},
+"S26": {
+"v": "Official text \u2013 verified (6 Dec 2026)",
+"wrap": 1
+},
+"A27": {
+"v": "Missouri",
+"b": 1
+},
+"B27": {
+"v": "Greater of (life, title, P&C); Lesser of (others)",
+"wrap": 1
+},
+"C27": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D27": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E27": {
+"v": "P&C: net income; Title and others: net investment income",
+"wrap": 1
+},
+"F27": {
+"v": "Yes, to the extent gains exceed losses",
+"wrap": 1
+},
+"G27": {
+"v": "None",
+"wrap": 1
+},
+"H27": {
+"v": "Life, title and P&C: only from earned surplus unless approved",
+"wrap": 1
+},
+"I27": {
+"v": "30 days",
+"wrap": 1
+},
+"J27": {
+"v": "Not in section",
+"wrap": 1
+},
+"K27": {
+"v": "12-month lookback ends on the scheduled payment date",
+"wrap": 1
+},
+"L27": {
+"v": "RSMo \u00a7 382.210",
+"link": "https://revisor.mo.gov/main/OneSection.aspx?section=382.210"
+},
+"M27": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N27": {
+"v": "Effective 28 Aug 2004 (current)",
+"wrap": 1
+},
+"O27": {
+"v": "Yes \u2013 earned surplus",
+"wrap": 1
+},
+"P27": {
+"v": "Earned surplus",
+"wrap": 1
+},
+"Q27": {
+"v": "Life, title and P&C insurers; other sources need prior approval",
+"wrap": 1
+},
+"R27": {
+"v": "RSMo \u00a7 382.210",
+"wrap": 1
+},
+"S27": {
+"v": "Official text",
+"wrap": 1
+},
+"A28": {
+"v": "Montana",
+"b": 1
+},
+"B28": {
+"v": "Surplus only (no income test)",
+"wrap": 1
+},
+"C28": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D28": {
+"v": "n/a",
+"wrap": 1
+},
+"E28": {
+"v": "n/a",
+"wrap": 1
+},
+"F28": {
+"v": "n/a",
+"wrap": 1
+},
+"G28": {
+"v": "None",
+"wrap": 1
+},
+"H28": {
+"v": "\u00a7 33-3-422: cash dividends only from surplus derived from realized net profits",
+"wrap": 1
+},
+"I28": {
+"v": "30 days",
+"wrap": 1
+},
+"J28": {
+"v": "15 days' notice before payment",
+"wrap": 1
+},
+"K28": {
+"v": "Extraordinary = over 10% of surplus; no net income alternative",
+"wrap": 1
+},
+"L28": {
+"v": "Mont. Code \u00a7 33-2-1114",
+"link": "https://mca.legmt.gov/bills/mca/title_0330/chapter_0020/part_0110/section_0140/0330-0020-0110-0140.html"
+},
+"M28": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N28": {
+"v": "MCA 2025; last amended 1993",
+"wrap": 1
+},
+"O28": {
+"v": "Realized-profits rule (not earned surplus)",
+"wrap": 1
+},
+"P28": {
+"v": "Cash dividends only from surplus derived from realized net profits",
+"wrap": 1
+},
+"Q28": {
+"v": "All stockholder cash dividends",
+"wrap": 1
+},
+"R28": {
+"v": "Mont. Code \u00a7 33-3-422",
+"wrap": 1
+},
+"S28": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"A29": {
+"v": "Nebraska",
+"b": 1
+},
+"B29": {
+"v": "Greater of",
+"wrap": 1
+},
+"C29": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D29": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E29": {
+"v": "Net income",
+"wrap": 1
+},
+"F29": {
+"v": "Yes",
+"wrap": 1
+},
+"G29": {
+"v": "2-yr (non-life)",
+"wrap": 1
+},
+"H29": {
+"v": "Not in section",
+"wrap": 1
+},
+"I29": {
+"v": "30 days",
+"wrap": 1
+},
+"J29": {
+"v": "Not in section",
+"wrap": 1
+},
+"K29": {
+"v": null,
+"wrap": 1
+},
+"L29": {
+"v": "Neb. Rev. Stat. \u00a7 44-2134",
+"link": "https://www.nebraskalegislature.gov/laws/statutes.php?statute=44-2134"
+},
+"M29": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N29": {
+"v": "Last amended Laws 1996, LB 689",
+"wrap": 1
+},
+"O29": {
+"v": "Yes \u2013 earned surplus",
+"wrap": 1
+},
+"P29": {
+"v": "Unassigned funds incl. unrealized gains; any dividend above unassigned funds EXCLUDING unrealized gains is extraordinary",
+"wrap": 1
+},
+"Q29": {
+"v": "All dividends",
+"wrap": 1
+},
+"R29": {
+"v": "Neb. Rev. Stat. \u00a7 44-325",
+"wrap": 1
+},
+"S29": {
+"v": "Official text",
+"wrap": 1
+},
+"A30": {
+"v": "Nevada",
+"b": 1
+},
+"B30": {
+"v": "Lesser of",
+"wrap": 1
+},
+"C30": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D30": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E30": {
+"v": "Net income",
+"wrap": 1
+},
+"F30": {
+"v": "Yes",
+"wrap": 1
+},
+"G30": {
+"v": "2-yr (non-life)",
+"wrap": 1
+},
+"H30": {
+"v": "Not in sections",
+"wrap": 1
+},
+"I30": {
+"v": "30 days",
+"wrap": 1
+},
+"J30": {
+"v": "Report within 15 days of declaration",
+"wrap": 1
+},
+"K30": {
+"v": null,
+"wrap": 1
+},
+"L30": {
+"v": "NRS 692C.380\u2013.400",
+"link": "https://www.leg.state.nv.us/NRS/NRS-692C.html"
+},
+"M30": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N30": {
+"v": "NRS rev. 4/15/2026; \u00a7 692C.380 last amended 2015",
+"wrap": 1
+},
+"O30": {
+"v": "Yes \u2013 realized profits and gains",
+"wrap": 1
+},
+"P30": {
+"v": "Accumulated surplus from realized net operating profits and realized AND unrealized capital gains",
+"wrap": 1
+},
+"Q30": {
+"v": "Cash dividends; other sources need prior approval",
+"wrap": 1
+},
+"R30": {
+"v": "NRS 693A.140",
+"wrap": 1
+},
+"S30": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"A31": {
+"v": "New Hampshire",
+"b": 1
+},
+"B31": {
+"v": "Lesser of",
+"wrap": 1
+},
+"C31": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D31": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E31": {
+"v": "Net income",
+"wrap": 1
+},
+"F31": {
+"v": "Yes",
+"wrap": 1
+},
+"G31": {
+"v": "2-yr (non-life)",
+"wrap": 1
+},
+"H31": {
+"v": "Not in excerpt",
+"wrap": 1
+},
+"I31": {
+"v": "30 days",
+"wrap": 1
+},
+"J31": {
+"v": "Not in excerpt",
+"wrap": 1
+},
+"K31": {
+"v": null,
+"wrap": 1
+},
+"L31": {
+"v": "RSA 401-B:5",
+"link": "https://www.gc.nh.gov/rsa/html/XXXVII/401-B/401-B-5.htm"
+},
+"M31": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N31": {
+"v": "Last amended 2022 (eff. 5/3/2022)",
+"wrap": 1
+},
+"O31": {
+"v": "No earned-surplus restriction",
+"wrap": 1
+},
+"P31": {
+"v": "No 'earned surplus' or 'unassigned funds' rule found; RSA 401-B:5 has only the general surplus-adequacy standard",
+"wrap": 1
+},
+"Q31": {
+"v": "All dividends \u2013 adequacy standard only",
+"wrap": 1
+},
+"R31": {
+"v": "RSA 401-B:5",
+"wrap": 1
+},
+"S31": {
+"v": "Official text \u2013 verified (6 Dec 2026)",
+"wrap": 1
+},
+"A32": {
+"v": "New Jersey",
+"b": 1
+},
+"B32": {
+"v": "Greater of",
+"wrap": 1
+},
+"C32": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D32": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E32": {
+"v": "Net income",
+"wrap": 1
+},
+"F32": {
+"v": "Yes",
+"wrap": 1
+},
+"G32": {
+"v": "None",
+"wrap": 1
+},
+"H32": {
+"v": "Ordinary dividends only from earned surplus (c)(3)",
+"wrap": 1
+},
+"I32": {
+"v": "30 days after notice, unless disapproved; earlier approval possible",
+"wrap": 1
+},
+"J32": {
+"v": "All dividends: report within 5 business days of declaration; pay \u226530 days after the report (commissioner may shorten to \u226510 days)",
+"wrap": 1
+},
+"K32": {
+"v": "Test is the greater of 10% of surplus or net gain from operations (life) / net income (others), excluding realized capital gains, for the year to the prior Dec 31; 12-month lookback; pro rata distributions of the insurer's own securities excluded",
+"wrap": 1
+},
+"L32": {
+"v": "N.J.S.A. 17:27A-4(c), as amended by P.L.2014, c.81",
+"link": "https://pub.njleg.gov/bills/2014/PL14/81_.HTM"
+},
+"M32": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N32": {
+"v": "Last amended P.L.2014, c.81 (amendment history per the 2022 compilation); NJ statutes database (lis.njleg.state.nj.us) unreachable on 6 Dec 2026",
+"wrap": 1
+},
+"O32": {
+"v": "Yes \u2013 earned surplus",
+"wrap": 1
+},
+"P32": {
+"v": "Unassigned funds (surplus) per the annual statement at the prior Dec 31, LESS unrealized capital gains and revaluation of assets",
+"wrap": 1
+},
+"Q32": {
+"v": "All dividends except extraordinary dividends paid under the (c)(2) approval procedure",
+"wrap": 1
+},
+"R32": {
+"v": "N.J.S.A. 17:27A-4(c)(3)",
+"wrap": 1
+},
+"S32": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"A33": {
+"v": "New Mexico",
+"b": 1
+},
+"B33": {
+"v": "Lesser of",
+"wrap": 1
+},
+"C33": {
+"v": "10% (as of most recent Dec 31)",
+"nf": "0%",
+"wrap": 1
+},
+"D33": {
+"v": "Net gain from operations (life and HMOs, after policyholder dividends and taxes, before realized gains)",
+"wrap": 1
+},
+"E33": {
+"v": "Net income",
+"wrap": 1
+},
+"F33": {
+"v": "Yes",
+"wrap": 1
+},
+"G33": {
+"v": "2-yr \u2013 non-life (net income) AND life/HMO (net gain from operations)",
+"wrap": 1
+},
+"H33": {
+"v": "All dividends only from earned surplus (\u00a7 59A-37-22(A))",
+"wrap": 1
+},
+"I33": {
+"v": "30 days",
+"wrap": 1
+},
+"J33": {
+"v": "Form G: report within 15 business days of declaration",
+"wrap": 1
+},
+"K33": {
+"v": "Carryforward is available to life insurers and HMOs too (\u00a7 59A-37-22(D)(2))",
+"wrap": 1
+},
+"L33": {
+"v": "NMSA \u00a7 59A-37-22 (NMOneSource)",
+"link": "https://www.nmonesource.com/nmos/nmsa/en/item/4438/index.do"
+},
+"M33": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N33": {
+"v": "NMOneSource (site updated 12/04/2026); last amended 2014, ch. 59",
+"wrap": 1
+},
+"O33": {
+"v": "Yes \u2013 earned surplus",
+"wrap": 1
+},
+"P33": {
+"v": "Earned surplus = undistributed net earnings, gains or profits after all losses, not transferred to capital; EXCLUDES 25% of unrealized appreciation of assets",
+"wrap": 1
+},
+"Q33": {
+"v": "All dividends to shareholders of domestic stock insurers (except pro rata distributions of the insurer's own securities)",
+"wrap": 1
+},
+"R33": {
+"v": "NMSA \u00a7 59A-37-22(A)",
+"wrap": 1
+},
+"S33": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"A34": {
+"v": "New York \u2013 P&C",
+"b": 1
+},
+"B34": {
+"v": "Lesser of",
+"wrap": 1
+},
+"C34": {
+"v": "10% (last statement filed)",
+"wrap": 1
+},
+"D34": {
+"v": "n/a",
+"wrap": 1
+},
+"E34": {
+"v": "100% of adjusted net investment income",
+"wrap": 1
+},
+"F34": {
+"v": "n/a (investment-income basis)",
+"wrap": 1
+},
+"G34": {
+"v": "Built in: excess NII over dividends from months 13\u201336",
+"wrap": 1
+},
+"H34": {
+"v": "Only from earned surplus (excludes unrealized appreciation)",
+"wrap": 1
+},
+"I34": {
+"v": "Prior approval above the limit",
+"wrap": 1
+},
+"J34": {
+"v": "Not stated",
+"wrap": 1
+},
+"K34": {
+"v": "Adjusted NII = 12-month NII plus excess of NII over dividends in the period 36 to 12 months before declaration",
+"wrap": 1
+},
+"L34": {
+"v": "N.Y. Ins. Law \u00a7 4105",
+"link": "https://www.nysenate.gov/legislation/laws/ISC/4105"
+},
+"M34": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N34": {
+"v": "Current (NY Senate Open Legislation; text dated 2014-09-22)",
+"wrap": 1
+},
+"O34": {
+"v": "Yes \u2013 earned surplus",
+"wrap": 1
+},
+"P34": {
+"v": "Earned surplus; excludes unrealized appreciation of assets",
+"wrap": 1
+},
+"Q34": {
+"v": "All P&C stockholder dividends",
+"wrap": 1
+},
+"R34": {
+"v": "N.Y. Ins. Law \u00a7 4105(a)",
+"wrap": 1
+},
+"S34": {
+"v": "Official text",
+"wrap": 1
+},
+"A35": {
+"v": "New York \u2013 Life",
+"b": 1
+},
+"B35": {
+"v": "Greater of (with notice) or Lesser of (no notice)",
+"wrap": 1
+},
+"C35": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D35": {
+"v": "Net gain from operations excl. realized gains, capped at 30% of surplus",
+"wrap": 1
+},
+"E35": {
+"v": "n/a",
+"wrap": 1
+},
+"F35": {
+"v": "Yes",
+"wrap": 1
+},
+"G35": {
+"v": "None",
+"wrap": 1
+},
+"H35": {
+"v": "Only from earned surplus (positive unassigned funds excl. 85% of change in unrealized gains)",
+"wrap": 1
+},
+"I35": {
+"v": "Other dividends: 30 days' notice before declaration",
+"wrap": 1
+},
+"J35": {
+"v": "Greater-of dividends: report within 5 business days of declaration and \u226510 days before payment",
+"wrap": 1
+},
+"K35": {
+"v": "Calendar-year basis; insurer can't combine both tests; negative prior-year NGFO requires approval",
+"wrap": 1
+},
+"L35": {
+"v": "N.Y. Ins. Law \u00a7 4207",
+"link": "https://www.nysenate.gov/legislation/laws/ISC/4207"
+},
+"M35": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N35": {
+"v": "Current (NY Senate Open Legislation; text dated 2016-02-19)",
+"wrap": 1
+},
+"O35": {
+"v": "Yes \u2013 earned surplus",
+"wrap": 1
+},
+"P35": {
+"v": "Positive unassigned funds excluding 85% of the change in net unrealized gains (less tax)",
+"wrap": 1
+},
+"Q35": {
+"v": "Greater-of test dividends",
+"wrap": 1
+},
+"R35": {
+"v": "N.Y. Ins. Law \u00a7 4207(a)(1)",
+"wrap": 1
+},
+"S35": {
+"v": "Official text",
+"wrap": 1
+},
+"A36": {
+"v": "North Carolina",
+"b": 1
+},
+"B36": {
+"v": "Greater of",
+"wrap": 1
+},
+"C36": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D36": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E36": {
+"v": "Net income",
+"wrap": 1
+},
+"F36": {
+"v": "Yes",
+"wrap": 1
+},
+"G36": {
+"v": "Verify",
+"wrap": 1
+},
+"H36": {
+"v": "Verify",
+"wrap": 1
+},
+"I36": {
+"v": "30 days (verify)",
+"wrap": 1
+},
+"J36": {
+"v": "Verify",
+"wrap": 1
+},
+"K36": {
+"v": "Only search excerpts reviewed",
+"wrap": 1
+},
+"L36": {
+"v": "N.C.G.S. \u00a7 58-19-30",
+"link": "https://www.ncleg.net/enactedlegislation/statutes/html/bysection/chapter_58/gs_58-19-30.html"
+},
+"M36": {
+"v": "Partial \u2013 verify",
+"wrap": 1
+},
+"N36": {
+"v": "Official site blocks access \u2013 using secondary source",
+"wrap": 1
+},
+"O36": {
+"v": "Yes \u2013 unassigned surplus",
+"wrap": 1
+},
+"P36": {
+"v": "Unassigned funds; may include unrealized gains and revaluation",
+"wrap": 1
+},
+"Q36": {
+"v": "All stockholder dividends; other sources need prior written approval",
+"wrap": 1
+},
+"R36": {
+"v": "N.C.G.S. \u00a7 58-7-130(b)",
+"wrap": 1
+},
+"S36": {
+"v": "Official text (search excerpt)",
+"wrap": 1
+},
+"A37": {
+"v": "North Dakota",
+"b": 1
+},
+"B37": {
+"v": "Lesser of",
+"wrap": 1
+},
+"C37": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D37": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E37": {
+"v": "Net income",
+"wrap": 1
+},
+"F37": {
+"v": "Yes",
+"wrap": 1
+},
+"G37": {
+"v": "2-yr (non-life)",
+"wrap": 1
+},
+"H37": {
+"v": "Only from earned surplus; cannot cut surplus below legal minimum",
+"wrap": 1
+},
+"I37": {
+"v": "30 days",
+"wrap": 1
+},
+"J37": {
+"v": "\u00a7 26.1-10-04(4): within 5 business days of declaration and \u226510 business days before payment",
+"wrap": 1
+},
+"K37": {
+"v": null,
+"wrap": 1
+},
+"L37": {
+"v": "N.D.C.C. \u00a7 26.1-10-05",
+"link": "https://www.ndlegis.gov/cencode/t26-1c10.pdf"
+},
+"M37": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N37": {
+"v": "Current N.D.C.C. (official PDF, no date shown)",
+"wrap": 1
+},
+"O37": {
+"v": "Yes \u2013 earned surplus",
+"wrap": 1
+},
+"P37": {
+"v": "Earned (not contributed) surplus; EXCLUDES surplus from unrealized appreciation, revaluation and unrealized investment profits (except for share dividends); cannot reduce surplus below legal minimum",
+"wrap": 1
+},
+"Q37": {
+"v": "All dividends",
+"wrap": 1
+},
+"R37": {
+"v": "N.D.C.C. \u00a7 26.1-10-05.1",
+"wrap": 1
+},
+"S37": {
+"v": "Official text \u2013 verified (6 Dec 2026)",
+"wrap": 1
+},
+"A38": {
+"v": "Ohio",
+"b": 1
+},
+"B38": {
+"v": "Greater of",
+"wrap": 1
+},
+"C38": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D38": {
+"v": "Net income (no life/non-life split)",
+"wrap": 1
+},
+"E38": {
+"v": "Net income",
+"wrap": 1
+},
+"F38": {
+"v": "No \u2013 plain net income (verified 6 Dec 2026)",
+"wrap": 1
+},
+"G38": {
+"v": "None",
+"wrap": 1
+},
+"H38": {
+"v": "Any dividend not from earned surplus is extraordinary (earned surplus = unassigned funds incl. unrealized gains)",
+"wrap": 1
+},
+"I38": {
+"v": "30 days",
+"wrap": 1
+},
+"J38": {
+"v": "Within 5 business days of declaration and \u226510 calendar days before payment",
+"wrap": 1
+},
+"K38": {
+"v": null,
+"wrap": 1
+},
+"L38": {
+"v": "ORC \u00a7 3901.34",
+"link": "https://codes.ohio.gov/ohio-revised-code/section-3901.34"
+},
+"M38": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N38": {
+"v": "Effective July 21, 2022 (SB 256)",
+"wrap": 1
+},
+"O38": {
+"v": "Yes \u2013 earned surplus",
+"wrap": 1
+},
+"P38": {
+"v": "Unassigned funds incl. unrealized gains",
+"wrap": 1
+},
+"Q38": {
+"v": "A dividend from other than earned surplus is extraordinary",
+"wrap": 1
+},
+"R38": {
+"v": "ORC \u00a7 3901.34",
+"wrap": 1
+},
+"S38": {
+"v": "Official text",
+"wrap": 1
+},
+"A39": {
+"v": "Oklahoma",
+"b": 1
+},
+"B39": {
+"v": "Greater of",
+"wrap": 1
+},
+"C39": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D39": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E39": {
+"v": "Net income",
+"wrap": 1
+},
+"F39": {
+"v": "Yes",
+"wrap": 1
+},
+"G39": {
+"v": "2-yr (non-life)",
+"wrap": 1
+},
+"H39": {
+"v": "36 O.S. \u00a7 2122: ordinary cash dividends only from surplus derived from realized net profits",
+"wrap": 1
+},
+"I39": {
+"v": "30 days, or earlier approval",
+"wrap": 1
+},
+"J39": {
+"v": "36 O.S. \u00a7 1635: report all dividends after declaration \u2013 text says 2 business days in the registration-update clause but 15 business days in subsection E (inconsistent; amended 2025). No waiting period for ordinary dividends",
+"wrap": 1
+},
+"K39": {
+"v": "Holding company act recodified in 2017 (old \u00a7 1655 is now \u00a7 1636)",
+"wrap": 1
+},
+"L39": {
+"v": "36 O.S. \u00a7 1636(B) (OSCN)",
+"link": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=480850"
+},
+"M39": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N39": {
+"v": "Laws 2017, c. 350; last amended Laws 2022, c. 119 (eff. 11/1/2022)",
+"wrap": 1
+},
+"O39": {
+"v": "Realized-profits rule (not earned surplus)",
+"wrap": 1
+},
+"P39": {
+"v": "Cash dividends only from surplus derived from realized net profits",
+"wrap": 1
+},
+"Q39": {
+"v": "Ordinary cash dividends AND all extraordinary dividends",
+"wrap": 1
+},
+"R39": {
+"v": "36 O.S. \u00a7 2122 (last amended 2024)",
+"wrap": 1
+},
+"S39": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"A40": {
+"v": "Oregon",
+"b": 1
+},
+"B40": {
+"v": "Greater of",
+"wrap": 1
+},
+"C40": {
+"v": "10% of capital AND surplus",
+"wrap": 1
+},
+"D40": {
+"v": "Net gain from operations (after policyholder dividends and taxes, before realized gains)",
+"wrap": 1
+},
+"E40": {
+"v": "Net income",
+"wrap": 1
+},
+"F40": {
+"v": "Life: yes; non-life: excluded in carryforward",
+"wrap": 1
+},
+"G40": {
+"v": "2-yr (non-life)",
+"wrap": 1
+},
+"H40": {
+"v": "All dividends only from earned surplus (excl. unrealized gains and revaluation) unless approved",
+"wrap": 1
+},
+"I40": {
+"v": "30 days, or earlier approval",
+"wrap": 1
+},
+"J40": {
+"v": "Not in section",
+"wrap": 1
+},
+"K40": {
+"v": "Uses combined capital and surplus, not just surplus; lookback ends on scheduled payment date",
+"wrap": 1
+},
+"L40": {
+"v": "ORS 732.576",
+"link": "https://www.oregonlegislature.gov/bills_laws/ors/ors732.html"
+},
+"M40": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N40": {
+"v": "Last amended 2013, c. 370 (2025 ORS edition)",
+"wrap": 1
+},
+"O40": {
+"v": "Yes \u2013 earned surplus",
+"wrap": 1
+},
+"P40": {
+"v": "Excludes unrealized gains and revaluation",
+"wrap": 1
+},
+"Q40": {
+"v": "All dividends; other sources need prior approval",
+"wrap": 1
+},
+"R40": {
+"v": "ORS 732.576(3)",
+"wrap": 1
+},
+"S40": {
+"v": "Official text",
+"wrap": 1
+},
+"A41": {
+"v": "Pennsylvania",
+"b": 1
+},
+"B41": {
+"v": "Greater of",
+"wrap": 1
+},
+"C41": {
+"v": "10% (last annual statement)",
+"wrap": 1
+},
+"D41": {
+"v": "Net income (no life/non-life split)",
+"wrap": 1
+},
+"E41": {
+"v": "Net income",
+"wrap": 1
+},
+"F41": {
+"v": "Not stated",
+"wrap": 1
+},
+"G41": {
+"v": "None",
+"wrap": 1
+},
+"H41": {
+"v": "Only from unassigned funds (surplus) unless approved (Insurance Company Law \u00a7 337.8)",
+"wrap": 1
+},
+"I41": {
+"v": "30 days",
+"wrap": 1
+},
+"J41": {
+"v": "31 Pa. Code \u00a7 25.22",
+"wrap": 1
+},
+"K41": {
+"v": "Test is the greater of 10% of surplus as shown on the last annual statement on file, or net income for the period covered by that statement. No life/non-life split, no stated exclusion of realized gains, no carryforward",
+"wrap": 1
+},
+"L41": {
+"v": "Insurance Company Law of 1921 \u00a7 1405(b) (40 P.S. \u00a7 991.1405)",
+"link": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?ACTNUM=284&CHPT=14&SESSIND=0&SESSYR=1921"
+},
+"M41": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N41": {
+"v": "Official palegis.us text (read 6 Dec 2026); \u00a7 1405(b)(1) last amended 2012 (P.L.1111, No.136)",
+"wrap": 1
+},
+"O41": {
+"v": "Yes \u2013 unassigned funds",
+"wrap": 1
+},
+"P41": {
+"v": "Unassigned funds (surplus) = undistributed, accumulated surplus, INCLUDING net income and unrealized gains, since organization",
+"wrap": 1
+},
+"Q41": {
+"v": "All dividends to shareholders; other sources need approval (30-day review)",
+"wrap": 1
+},
+"R41": {
+"v": "40 P.S. \u00a7 459.8 (Insurance Company Law \u00a7 337.8)",
+"wrap": 1,
+"link": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?ACTNUM=284&CHPT=3&SESSIND=0&SESSYR=1921"
+},
+"S41": {
+"v": "Official text \u2013 verified (6 Dec 2026)",
+"wrap": 1
+},
+"A42": {
+"v": "Rhode Island",
+"b": 1
+},
+"B42": {
+"v": "Lesser of",
+"wrap": 1
+},
+"C42": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D42": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E42": {
+"v": "Net income",
+"wrap": 1
+},
+"F42": {
+"v": "Yes",
+"wrap": 1
+},
+"G42": {
+"v": "2-yr (non-life)",
+"wrap": 1
+},
+"H42": {
+"v": "Not in section",
+"wrap": 1
+},
+"I42": {
+"v": "30 days",
+"wrap": 1
+},
+"J42": {
+"v": "Not in section",
+"wrap": 1
+},
+"K42": {
+"v": null,
+"wrap": 1
+},
+"L42": {
+"v": "R.I. Gen. Laws \u00a7 27-35-4",
+"link": "https://webserver.rilegislature.gov/Statutes/TITLE27/27-35/27-35-4.HTM"
+},
+"M42": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N42": {
+"v": "Last amended P.L. 2026, ch. 201, \u00a7 11 (eff. 6/19/2026)",
+"wrap": 1
+},
+"O42": {
+"v": "No earned-surplus restriction",
+"wrap": 1
+},
+"P42": {
+"v": "No 'earned surplus' or 'unassigned funds' rule found in \u00a7 27-35-4. Only a legacy fire-company dividend rule (\u00a7 27-5-17) and a captive rule (\u00a7 27-43-12)",
+"wrap": 1
+},
+"Q42": {
+"v": "Stock insurers generally: none; \u00a7 27-5-17 limited to companies electing that fire-insurance chapter",
+"wrap": 1
+},
+"R42": {
+"v": "R.I. Gen. Laws \u00a7\u00a7 27-35-4, 27-5-17",
+"wrap": 1
+},
+"S42": {
+"v": "Official text \u2013 verified (6 Dec 2026)",
+"wrap": 1
+},
+"A43": {
+"v": "South Carolina",
+"b": 1
+},
+"B43": {
+"v": "Greater of if paid from earned surplus; Lesser of otherwise",
+"wrap": 1
+},
+"C43": {
+"v": "10% (most recent annual statement)",
+"wrap": 1
+},
+"D43": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E43": {
+"v": "Net income",
+"wrap": 1
+},
+"F43": {
+"v": "Yes (net realized gains and losses)",
+"wrap": 1
+},
+"G43": {
+"v": "None",
+"wrap": 1
+},
+"H43": {
+"v": "The test depends on whether the dividend comes from earned surplus",
+"wrap": 1
+},
+"I43": {
+"v": "15 days",
+"wrap": 1
+},
+"J43": {
+"v": "\u00a7 38-21-170(A): report within 5 business days of declaration and \u226515 days before payment; department may limit the dividend within those 15 days",
+"wrap": 1
+},
+"K43": {
+"v": null,
+"wrap": 1
+},
+"L43": {
+"v": "S.C. Code \u00a7 38-21-270",
+"link": "https://www.scstatehouse.gov/code/t38c021.php"
+},
+"M43": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N43": {
+"v": "Current S.C. Code (official site)",
+"wrap": 1
+},
+"O43": {
+"v": "Yes \u2013 earned surplus (changes the test)",
+"wrap": 1
+},
+"P43": {
+"v": "Surplus for dividends excludes unrealized appreciation/revaluation; earned-surplus dividends use \u201cgreater of\u201d, others \u201clesser of\u201d",
+"wrap": 1
+},
+"Q43": {
+"v": "All dividends; cannot reduce surplus below required minimum",
+"wrap": 1
+},
+"R43": {
+"v": "S.C. Code \u00a7\u00a7 38-21-170(C), 38-21-270",
+"wrap": 1
+},
+"S43": {
+"v": "Official text",
+"wrap": 1
+},
+"A44": {
+"v": "South Dakota",
+"b": 1
+},
+"B44": {
+"v": "Greater of",
+"wrap": 1
+},
+"C44": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D44": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E44": {
+"v": "Net income",
+"wrap": 1
+},
+"F44": {
+"v": "No \u2013 includes realized gains up to 20% of net unrealized gains",
+"wrap": 1
+},
+"G44": {
+"v": "None",
+"wrap": 1
+},
+"H44": {
+"v": "\u00a7 58-5A-77: only from earned surplus, excluding unrealized gains and revaluation",
+"wrap": 1
+},
+"I44": {
+"v": "30 days",
+"wrap": 1
+},
+"J44": {
+"v": "\u00a7 58-5A-54: pay no sooner than 10 days after report",
+"wrap": 1
+},
+"K44": {
+"v": "Unusual: part of realized gains counts toward the income test",
+"wrap": 1
+},
+"L44": {
+"v": "SDCL \u00a7 58-5A-35",
+"link": "https://sdlegislature.gov/api/Statutes/58-5A-35.html?all=true"
+},
+"M44": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N44": {
+"v": "Last amended SL 1993, ch 359",
+"wrap": 1
+},
+"O44": {
+"v": "Yes \u2013 earned surplus",
+"wrap": 1
+},
+"P44": {
+"v": "Excludes unrealized gains and revaluation",
+"wrap": 1
+},
+"Q44": {
+"v": "All dividends",
+"wrap": 1
+},
+"R44": {
+"v": "SDCL \u00a7 58-5A-77",
+"wrap": 1
+},
+"S44": {
+"v": "Official text",
+"wrap": 1
+},
+"A45": {
+"v": "Tennessee",
+"b": 1
+},
+"B45": {
+"v": "Greater of",
+"wrap": 1
+},
+"C45": {
+"v": "10% (net worth for HMOs)",
+"nf": "0%",
+"wrap": 1
+},
+"D45": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E45": {
+"v": "Net income (also HMOs)",
+"wrap": 1
+},
+"F45": {
+"v": "Yes",
+"wrap": 1
+},
+"G45": {
+"v": "None",
+"wrap": 1
+},
+"H45": {
+"v": "All dividends only from earned surplus (unassigned) unless approved",
+"wrap": 1
+},
+"I45": {
+"v": "30 days, or earlier approval",
+"wrap": 1
+},
+"J45": {
+"v": "Not in section",
+"wrap": 1
+},
+"K45": {
+"v": null,
+"wrap": 1
+},
+"L45": {
+"v": "Tenn. Code \u00a7 56-11-106(b) (official Lexis public access)",
+"link": "http://www.lexisnexis.com/hottopics/tncode/"
+},
+"M45": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N45": {
+"v": "Current through 2026 2nd Extraordinary Session; last amended 2023",
+"wrap": 1
+},
+"O45": {
+"v": "Yes \u2013 earned surplus",
+"wrap": 1
+},
+"P45": {
+"v": "Unassigned surplus per most recent annual statement \u2013 which under statutory accounting INCLUDES unrealized gains",
+"wrap": 1
+},
+"Q45": {
+"v": "All dividends; other sources need prior approval",
+"wrap": 1
+},
+"R45": {
+"v": "Tenn. Code \u00a7 56-11-106(b)(4)",
+"wrap": 1
+},
+"S45": {
+"v": "Official text",
+"wrap": 1
+},
+"A46": {
+"v": "Texas",
+"b": 1
+},
+"B46": {
+"v": "Greater of",
+"wrap": 1
+},
+"C46": {
+"v": "10% (20% for title insurers)",
+"wrap": 1
+},
+"D46": {
+"v": "Net gain from operations (life and title)",
+"wrap": 1
+},
+"E46": {
+"v": "Net income",
+"wrap": 1
+},
+"F46": {
+"v": "No \u2013 plain net income (verified 6 Dec 2026)",
+"wrap": 1
+},
+"G46": {
+"v": "None",
+"wrap": 1
+},
+"H46": {
+"v": "Not in section",
+"wrap": 1
+},
+"I46": {
+"v": "Notice before the 30th day preceding payment (commissioner may shorten)",
+"wrap": 1
+},
+"J46": {
+"v": "Not in section",
+"wrap": 1
+},
+"K46": {
+"v": "Calendar-year income basis",
+"wrap": 1
+},
+"L46": {
+"v": "Tex. Ins. Code \u00a7 823.107",
+"link": "https://statutes.capitol.texas.gov/Docs/IN/htm/IN.823.htm"
+},
+"M46": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N46": {
+"v": "Added 2001 (eff. 6/1/2003); no later amendment shown",
+"wrap": 1
+},
+"O46": {
+"v": "Other \u2013 surplus profits",
+"wrap": 1
+},
+"P46": {
+"v": "Dividends only from surplus profits arising from the business (earned surplus concept, \u00a7 403.053)",
+"wrap": 1
+},
+"Q46": {
+"v": "All dividends",
+"wrap": 1
+},
+"R46": {
+"v": "Tex. Ins. Code \u00a7\u00a7 403.001, 403.053",
+"wrap": 1
+},
+"S46": {
+"v": "Official text",
+"wrap": 1
+},
+"A47": {
+"v": "Utah",
+"b": 1
+},
+"B47": {
+"v": "Lesser of",
+"wrap": 1
+},
+"C47": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D47": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E47": {
+"v": "Net income",
+"wrap": 1
+},
+"F47": {
+"v": "Yes",
+"wrap": 1
+},
+"G47": {
+"v": "2-yr (non-life)",
+"wrap": 1
+},
+"H47": {
+"v": "Not in section",
+"wrap": 1
+},
+"I47": {
+"v": "30 days",
+"wrap": 1
+},
+"J47": {
+"v": "Not in section",
+"wrap": 1
+},
+"K47": {
+"v": null,
+"wrap": 1
+},
+"L47": {
+"v": "Utah Code \u00a7 31A-16-106(2)",
+"link": "https://le.utah.gov/xcode/Title31A/Chapter16/31A-16-S106.html"
+},
+"M47": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N47": {
+"v": "Current (official site)",
+"wrap": 1
+},
+"O47": {
+"v": "Other \u2013 income cap and RBC floor",
+"wrap": 1
+},
+"P47": {
+"v": "No earned-surplus rule. Dividend may not exceed prior-year NGFO/net income except from excess surplus, nor reduce TAC below company action level RBC",
+"wrap": 1
+},
+"Q47": {
+"v": "All distributions unless commissioner orders otherwise",
+"wrap": 1
+},
+"R47": {
+"v": "Utah Code \u00a7 31A-5-418",
+"wrap": 1
+},
+"S47": {
+"v": "Official text",
+"wrap": 1
+},
+"A48": {
+"v": "Vermont",
+"b": 1
+},
+"B48": {
+"v": "Lesser of (life insurers may use Greater of for dividends paid only from unassigned surplus)",
+"wrap": 1
+},
+"C48": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D48": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E48": {
+"v": "Net income",
+"wrap": 1
+},
+"F48": {
+"v": "Yes",
+"wrap": 1
+},
+"G48": {
+"v": "2-yr (non-life)",
+"wrap": 1
+},
+"H48": {
+"v": "Life greater-of exception applies only to dividends from unassigned surplus",
+"wrap": 1
+},
+"I48": {
+"v": "30 days",
+"wrap": 1
+},
+"J48": {
+"v": "Life insurers using the exception: notify within 5 business days of declaration and \u226510 days before payment",
+"wrap": 1
+},
+"K48": {
+"v": "Life exception added by 2016 Act 70",
+"wrap": 1
+},
+"L48": {
+"v": "8 V.S.A. \u00a7 3685(c)",
+"link": "https://legislature.vermont.gov/statutes/section/08/101/03685"
+},
+"M48": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N48": {
+"v": "Current (official site)",
+"wrap": 1
+},
+"O48": {
+"v": "No general rule found",
+"wrap": 1
+},
+"P48": {
+"v": "Life greater-of exception applies only to dividends paid from unassigned surplus",
+"wrap": 1
+},
+"Q48": {
+"v": "Life insurers using the exception",
+"wrap": 1
+},
+"R48": {
+"v": "8 V.S.A. \u00a7 3685(c)(3)",
+"wrap": 1
+},
+"S48": {
+"v": "Official text",
+"wrap": 1
+},
+"A49": {
+"v": "Virginia",
+"b": 1
+},
+"B49": {
+"v": "Greater of",
+"wrap": 1
+},
+"C49": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D49": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E49": {
+"v": "Net income",
+"wrap": 1
+},
+"F49": {
+"v": "Yes",
+"wrap": 1
+},
+"G49": {
+"v": "2-yr (non-life)",
+"wrap": 1
+},
+"H49": {
+"v": "Only from earned surplus (unassigned funds, may include unrealized gains) without prior approval",
+"wrap": 1
+},
+"I49": {
+"v": "30 days, or earlier approval",
+"wrap": 1
+},
+"J49": {
+"v": "Not in section",
+"wrap": 1
+},
+"K49": {
+"v": "Commission may limit ordinary dividends of a distressed insurer",
+"wrap": 1
+},
+"L49": {
+"v": "Va. Code \u00a7 38.2-1330.1",
+"link": "https://law.lis.virginia.gov/vacode/38.2-1330.1/"
+},
+"M49": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N49": {
+"v": "Last amended 2014, c. 309",
+"wrap": 1
+},
+"O49": {
+"v": "Yes \u2013 earned surplus",
+"wrap": 1
+},
+"P49": {
+"v": "Unassigned funds; may include unrealized gains and revaluation",
+"wrap": 1
+},
+"Q49": {
+"v": "All dividends; other sources need prior written approval",
+"wrap": 1
+},
+"R49": {
+"v": "Va. Code \u00a7 38.2-1330.1(A)",
+"wrap": 1
+},
+"S49": {
+"v": "Official text",
+"wrap": 1
+},
+"A50": {
+"v": "Washington",
+"b": 1
+},
+"B50": {
+"v": "Lesser of",
+"wrap": 1
+},
+"C50": {
+"v": "10% (surplus or net worth)",
+"wrap": 1
+},
+"D50": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E50": {
+"v": "Net income",
+"wrap": 1
+},
+"F50": {
+"v": "Yes",
+"wrap": 1
+},
+"G50": {
+"v": "2-yr (non-life)",
+"wrap": 1
+},
+"H50": {
+"v": "Not in section",
+"wrap": 1
+},
+"I50": {
+"v": "30 days",
+"wrap": 1
+},
+"J50": {
+"v": "Not in section",
+"wrap": 1
+},
+"K50": {
+"v": null,
+"wrap": 1
+},
+"L50": {
+"v": "RCW 48.31B.030",
+"link": "https://app.leg.wa.gov/RCW/default.aspx?cite=48.31B.030"
+},
+"M50": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N50": {
+"v": "Last amended 2015 c 122",
+"wrap": 1
+},
+"O50": {
+"v": "Yes \u2013 earned surplus",
+"wrap": 1
+},
+"P50": {
+"v": "Surplus derived from realized net profits; excludes unrealized gains and revaluation",
+"wrap": 1
+},
+"Q50": {
+"v": "Cash dividends",
+"wrap": 1
+},
+"R50": {
+"v": "RCW 48.08.030",
+"wrap": 1
+},
+"S50": {
+"v": "Official text",
+"wrap": 1
+},
+"A51": {
+"v": "West Virginia",
+"b": 1
+},
+"B51": {
+"v": "Lesser of",
+"wrap": 1
+},
+"C51": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D51": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E51": {
+"v": "Net income",
+"wrap": 1
+},
+"F51": {
+"v": "Yes",
+"wrap": 1
+},
+"G51": {
+"v": "2-yr (non-life)",
+"wrap": 1
+},
+"H51": {
+"v": "Not in section",
+"wrap": 1
+},
+"I51": {
+"v": "30 days",
+"wrap": 1
+},
+"J51": {
+"v": "Not in section",
+"wrap": 1
+},
+"K51": {
+"v": null,
+"wrap": 1
+},
+"L51": {
+"v": "W. Va. Code \u00a7 33-27-5",
+"link": "https://code.wvlegislature.gov/33-27-5/"
+},
+"M51": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N51": {
+"v": "Current W. Va. Code (official site)",
+"wrap": 1
+},
+"O51": {
+"v": "Realized-profits rule (not earned surplus)",
+"wrap": 1
+},
+"P51": {
+"v": "Cash dividends only from surplus derived from realized net profits",
+"wrap": 1
+},
+"Q51": {
+"v": "All stockholder cash dividends",
+"wrap": 1
+},
+"R51": {
+"v": "W. Va. Code \u00a7 33-5-17",
+"wrap": 1
+},
+"S51": {
+"v": "Official text",
+"wrap": 1
+},
+"A52": {
+"v": "Wisconsin",
+"b": 1
+},
+"B52": {
+"v": "Lesser of",
+"wrap": 1
+},
+"C52": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D52": {
+"v": "Net income minus realized capital gains",
+"wrap": 1
+},
+"E52": {
+"v": "Greater of: prior-year net income minus realized gains, OR 3-year net income minus realized gains minus dividends paid in first 2 years",
+"wrap": 1
+},
+"F52": {
+"v": "Yes",
+"wrap": 1
+},
+"G52": {
+"v": "Built into the non-life measure",
+"wrap": 1
+},
+"H52": {
+"v": "Not in these sections",
+"wrap": 1
+},
+"I52": {
+"v": "Report \u226530 days before payment (\u00a7 617.225)",
+"wrap": 1
+},
+"J52": {
+"v": "Not in these sections",
+"wrap": 1
+},
+"K52": {
+"v": "Definition in \u00a7 600.03(19); procedure in \u00a7 617.225",
+"wrap": 1
+},
+"L52": {
+"v": "Wis. Stat. \u00a7\u00a7 600.03(19), 617.225",
+"link": "https://docs.legis.wisconsin.gov/statutes/statutes/600/03/19"
+},
+"M52": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N52": {
+"v": "Current (official site)",
+"wrap": 1
+},
+"O52": {
+"v": "No insurance-specific rule",
+"wrap": 1
+},
+"P52": {
+"v": "Distributions follow general corporate-law limits (ch. 180)",
+"wrap": 1
+},
+"Q52": {
+"v": "All distributions, subject to \u00a7\u00a7 617.22, 617.225",
+"wrap": 1
+},
+"R52": {
+"v": "Wis. Stat. \u00a7 611.69",
+"wrap": 1
+},
+"S52": {
+"v": "Official text",
+"wrap": 1
+},
+"A53": {
+"v": "Wyoming",
+"b": 1
+},
+"B53": {
+"v": "Lesser of",
+"wrap": 1
+},
+"C53": {
+"v": 0.1,
+"nf": "0%",
+"wrap": 1
+},
+"D53": {
+"v": "Net gain from operations",
+"wrap": 1
+},
+"E53": {
+"v": "Net income",
+"wrap": 1
+},
+"F53": {
+"v": "Yes",
+"wrap": 1
+},
+"G53": {
+"v": "2-yr (non-life)",
+"wrap": 1
+},
+"H53": {
+"v": "\u00a7 26-24-133: cash dividends only from realized net operating profits and realized capital gains",
+"wrap": 1
+},
+"I53": {
+"v": "30 days",
+"wrap": 1
+},
+"J53": {
+"v": "Not stated",
+"wrap": 1
+},
+"K53": {
+"v": null,
+"wrap": 1
+},
+"L53": {
+"v": "Wyo. Stat. \u00a7 26-44-106 (official Title 26 PDF)",
+"link": "https://wyoleg.gov/statutes/compress/title26.pdf"
+},
+"M53": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+},
+"N53": {
+"v": "Current Title 26 PDF on wyoleg.gov (read 5 Dec 2026)",
+"wrap": 1
+},
+"O53": {
+"v": "Yes \u2013 realized profits and gains",
+"wrap": 1
+},
+"P53": {
+"v": "Cash dividends from realized net operating profits and realized capital gains",
+"wrap": 1
+},
+"Q53": {
+"v": "All stockholder cash dividends",
+"wrap": 1
+},
+"R53": {
+"v": "Wyo. Stat. \u00a7 26-24-133",
+"wrap": 1
+},
+"S53": {
+"v": "Official text \u2013 verified",
+"wrap": 1
+}
+},
+"widths": {
+"A": 17.5,
+"B": 21.25,
+"H": 30.0,
+"K": 42.5,
+"L": 27.5,
+"M": 18.75,
+"N": 30.0,
+"O": 25.0,
+"P": 37.5,
+"R": 25.0,
+"S": 18.75
+},
+"freeze": "B2",
+"dv": [],
+"merges": []
+},
+"Read me": {
+"cells": {
+"A1": {
+"v": "About this survey",
+"b": 1
+},
+"A2": {
+"v": "Purpose: the threshold above which a domestic insurer's dividend to stockholders is \u201cextraordinary\u201d and needs the commissioner's prior approval or non-disapproval. Below it, a dividend is \u201cordinary\u201d (usually notice only).",
+"wrap": 1
+},
+"A3": {
+"v": "NAIC Model #440 baseline: extraordinary if the dividend plus all dividends in the prior 12 months exceeds the greater of (a) 10% of surplus as regards policyholders at the prior Dec 31, or (b) prior-year net income (non-life) / net gain from operations (life).",
+"wrap": 1
+},
+"A4": {
+"v": "\u201cLesser of\u201d states use the smaller of (a) and (b), which is more restrictive. Carryforward lets non-life insurers add undistributed net income (excl. realized gains) from the 2nd and 3rd prior years, less dividends paid in those years.",
+"wrap": 1
+},
+"A5": {
+"v": "\u201cNot stated\u201d / \u201cNot in section\u201d means the section reviewed is silent; another section or a regulation may still cover it.",
+"wrap": 1
+},
+"A6": {
+"v": "Research confidence: Official text = read on the state's official code site. Secondary = FindLaw, Justia or similar copy. Partial \u2013 verify = based on excerpts or older text; confirm before relying on it.",
+"wrap": 1
+},
+"A7": {
+"v": "Compiled 5 Dec 2026 from statute text available online. Statutes change; this is research support, not legal advice. Confirm each state against the current official code and any department bulletins before use.",
+"wrap": 1
+},
+"A9": {
+"v": "Calculator and Parameters sheets",
+"b": 1
+},
+"A10": {
+"v": "Calculator: pick the domicile and insurer type, enter annual-statement amounts in the yellow cells, and read the remaining ordinary capacity and status at the top. Ordinary capacity = the state's test result, capped by its source-of-funds rule where one applies (earned-surplus and realized-net-profits states), less dividends paid in the preceding 12 months.",
+"wrap": 1
+},
+"A11": {
+"v": "Parameters: one row per jurisdiction, coded from the Survey sheet. Change a code there and the Calculator follows.",
+"wrap": 1
+},
+"A12": {
+"v": "Test codes: GREATER / LESSER = greater or lesser of the surplus test and income test; SURPLUS_ONLY = 10% of surplus only (MT); FL = largest of Florida tests (a)-(c); NY_LIFE = the path picked in Calculator B17: greater-of capped at 30% of surplus and at earned surplus (none after a negative NGFO year, needs notice), or lesser-of (no notice); VT_LIFE = lesser-of, or greater-of to the extent paid from unassigned surplus.",
+"wrap": 1
+},
+"A13": {
+"v": "Income codes: NI = net income; NI_XRCG = net income less net realized capital gains; NGFO = net gain from operations (life); NII = net investment income; NII_CFNI = prior-year net investment income with a carryforward built from net income less realized gains (Alaska); NI_CFX = prior-year net income with a carryforward built from net income less realized gains (Oregon); WI3 = Wisconsin 3-year alternative; SD / SDL = South Dakota net income / net gain from operations plus realized gains up to 20% of net unrealized gains; NONE = no income test.",
+"wrap": 1
+},
+"A14": {
+"v": "Carryforward: 2 = income of years -2 and -3 less dividends paid in years -1 and -2 (floored at zero); 3 = years -2 to -4 less dividends paid in years -1 to -3; NY = New York P&C, net investment income of years -2 and -3 less dividends paid in those same years (the period 36 to 12 months back).",
+"wrap": 1
+},
+"A15": {
+"v": "Cap codes: UF = unassigned funds; UF_XUG = unassigned funds less unrealized gains; UF_25 = less 25% of unrealized gains; UF_85CHG = less 85% of the change in unrealized gains; UF_50AVR = less 50% of unrealized gains and equity AVR; LA_CAP = surplus less capital stock, initial minimum surplus and a 15% capital cushion, waived at 2x the Code minimum; NET_SURPLUS = surplus less capital; RBC = Utah: lower of TAC above 2 x ACL RBC, and the larger of prior-year income or excess surplus; FL_IN_TEST / NY_IN_TEST = built into the Florida or New York life test; NONE = no cap. State-specific inputs are in Calculator D8:E14.",
+"wrap": 1
+},
+"A16": {
+"v": "Simplifications are listed in each state's Calculator notes. This is a research tool, not legal advice; confirm against the statute before relying on a result.",
+"wrap": 1
+},
+"A17": {
+"v": "P&C batch / Life batch: one insurer per row. Rows 5\u20139 are left blank for data-pull formulas (e.g. Capital IQ); headers are in row 10 and data starts at row 11. Paste inputs into the grey-headed columns (P&C A\u2013AF, Life A\u2013AE); results appear in the blue columns. The final result is column AZ: the ordinary dividend each insurer can pay without regulator approval (ordinary limit less dividends already paid in the preceding 12 months). This workbook holds 3,000 P&C rows (11\u20133010) and 1,500 Life rows (11\u20131510). Domicile can be a 2-letter code or full name. Rows 11\u201313 hold example figures \u2013 overwrite or clear them.",
+"wrap": 1
+}
+},
+"widths": {
+"A": 90.0
+},
+"freeze": null,
+"dv": [],
+"merges": []
+},
+"Calculator": {
+"cells": {
+"A1": {
+"v": "Ordinary dividend capacity calculator",
+"b": 1,
+"sz": 16.0
+},
+"A2": {
+"v": "Yellow cells are inputs (statutory annual-statement amounts). The figures shown are examples \u2013 replace them.",
+"i": 1
+},
+"A4": {
+"v": "Inputs",
+"b": 1,
+"fill": "F3F3F3"
+},
+"B4": {
+"v": null,
+"b": 1,
+"fill": "F3F3F3"
+},
+"D4": {
+"v": "Result",
+"b": 1,
+"fill": "F3F3F3"
+},
+"E4": {
+"v": null,
+"b": 1,
+"fill": "F3F3F3"
+},
+"A5": {
+"v": "Domicile"
+},
+"B5": {
+"v": "Alabama",
+"fill": "F9DCA4"
+},
+"D5": {
+"v": "Remaining ordinary capacity"
+},
+"E5": {
+"v": "=B47",
+"nf": "$#,##0;-$#,##0",
+"b": 1
+},
+"A6": {
+"v": "Insurer type"
+},
+"B6": {
+"v": "P&C",
+"fill": "F9DCA4"
+},
+"D6": {
+"v": "Status"
+},
+"E6": {
+"v": "=B51",
+"b": 1,
+"wrap": 1
+},
+"A7": {
+"v": "Surplus as regards policyholders, prior Dec 31"
+},
+"B7": {
+"v": 100000000,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"A8": {
+"v": "Capital (common + preferred stock)"
+},
+"B8": {
+"v": 5000000,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"C8": {
+"v": "Used for LA and MS caps"
+},
+"D8": {
+"v": "State-specific inputs (used only where named)",
+"b": 1,
+"fill": "F3F3F3"
+},
+"E8": {
+"v": null,
+"b": 1,
+"fill": "F3F3F3"
+},
+"A9": {
+"v": "Unassigned funds (surplus), prior Dec 31"
+},
+"B9": {
+"v": 60000000,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"D9": {
+"v": "FL: prior-year net operating profit + realized net capital gains",
+"wrap": 1
+},
+"E9": {
+"v": 12000000,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"A10": {
+"v": "Net unrealized capital gains in unassigned funds"
+},
+"B10": {
+"v": 8000000,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"D10": {
+"v": "FL: surplus derived from realized operating profits and gains",
+"wrap": 1
+},
+"E10": {
+"v": 50000000,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"A11": {
+"v": "Change in net unrealized gains during prior year"
+},
+"B11": {
+"v": 2000000,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"C11": {
+"v": "NY life cap; SD income test"
+},
+"D11": {
+"v": "FL: minimum required statutory surplus",
+"wrap": 1
+},
+"E11": {
+"v": 20000000,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"A12": {
+"v": "Asset valuation reserve \u2013 equity component"
+},
+"B12": {
+"v": 0,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"C12": {
+"v": "ME life cap"
+},
+"D12": {
+"v": "LA: initial minimum surplus required",
+"wrap": 1
+},
+"E12": {
+"v": 5000000,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"A13": {
+"v": "Total adjusted capital"
+},
+"B13": {
+"v": 100000000,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"C13": {
+"v": "UT cap"
+},
+"D13": {
+"v": "LA: minimum paid-in capital and surplus required by the Code",
+"wrap": 1
+},
+"E13": {
+"v": 10000000,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"A14": {
+"v": "Authorized control level RBC"
+},
+"B14": {
+"v": 15000000,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"C14": {
+"v": "UT cap"
+},
+"D14": {
+"v": "UT: minimum capital or permanent surplus required",
+"wrap": 1
+},
+"E14": {
+"v": 10000000,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"A15": {
+"v": "Dividends paid in the preceding 12 months"
+},
+"B15": {
+"v": 0,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"C15": {
+"v": "Before the proposed dividend"
+},
+"A16": {
+"v": "Proposed dividend"
+},
+"B16": {
+"v": 9000000,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"A17": {
+"v": "New York life: dividend path"
+},
+"B17": {
+"v": "Greater-of (notice)",
+"fill": "F9DCA4"
+},
+"C17": {
+"v": "Used only for New York life insurers; the two paths can't be combined"
+},
+"A18": {
+"v": "Income history",
+"b": 1,
+"fill": "F3F3F3"
+},
+"B18": {
+"v": "Year \u22121 (prior)",
+"b": 1,
+"fill": "F3F3F3"
+},
+"C18": {
+"v": "Year \u22122",
+"b": 1,
+"fill": "F3F3F3"
+},
+"D18": {
+"v": "Year \u22123",
+"b": 1,
+"fill": "F3F3F3"
+},
+"E18": {
+"v": "Year \u22124",
+"b": 1,
+"fill": "F3F3F3"
+},
+"A19": {
+"v": "Net income"
+},
+"B19": {
+"v": 12000000,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"C19": {
+"v": 10000000,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"D19": {
+"v": 8000000,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"E19": {
+"v": 9000000,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"A20": {
+"v": "Net realized capital gains (after tax)"
+},
+"B20": {
+"v": 2000000,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"C20": {
+"v": 1000000,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"D20": {
+"v": 500000,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"E20": {
+"v": 1000000,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"A21": {
+"v": "Net gain from operations (life)"
+},
+"B21": {
+"v": 11000000,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"C21": {
+"v": 9000000,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"D21": {
+"v": 8000000,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"E21": {
+"v": 7000000,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"A22": {
+"v": "Net investment income"
+},
+"B22": {
+"v": 6000000,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"C22": {
+"v": 5500000,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"D22": {
+"v": 5000000,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"E22": {
+"v": 5000000,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"A23": {
+"v": "Dividends paid to stockholders in the year"
+},
+"B23": {
+"v": 4000000,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"C23": {
+"v": 3000000,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"D23": {
+"v": 3000000,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"E23": {
+"v": 2000000,
+"nf": "$#,##0;-$#,##0",
+"fill": "F9DCA4"
+},
+"A25": {
+"v": "Rules applied",
+"b": 1,
+"fill": "F3F3F3"
+},
+"B25": {
+"v": null,
+"b": 1,
+"fill": "F3F3F3"
+},
+"A26": {
+"v": "Parameters row"
+},
+"B26": {
+"v": "=MATCH(B5,'Parameters'!B2:B52,0)"
+},
+"A27": {
+"v": "Dividend test"
+},
+"B27": {
+"v": "=IF($B$6=\"Life\",INDEX('Parameters'!D2:D52,B26),INDEX('Parameters'!C2:C52,B26))"
+},
+"A28": {
+"v": "% of surplus"
+},
+"B28": {
+"v": "=INDEX('Parameters'!E2:E52,B26)",
+"nf": "0%"
+},
+"A29": {
+"v": "Income measure"
+},
+"B29": {
+"v": "=IF($B$6=\"Life\",INDEX('Parameters'!G2:G52,B26),INDEX('Parameters'!F2:F52,B26))"
+},
+"A30": {
+"v": "Carryforward years"
+},
+"B30": {
+"v": "=IF($B$6=\"Life\",INDEX('Parameters'!I2:I52,B26),INDEX('Parameters'!H2:H52,B26))"
+},
+"A31": {
+"v": "Source-of-funds cap rule"
+},
+"B31": {
+"v": "=IF($B$6=\"Life\",INDEX('Parameters'!K2:K52,B26),INDEX('Parameters'!J2:J52,B26))"
+},
+"A32": {
+"v": "Approval period"
+},
+"B32": {
+"v": "=INDEX('Parameters'!L2:L52,B26)"
+},
+"A33": {
+"v": "Notes"
+},
+"B33": {
+"v": "=IF(INDEX('Parameters'!M2:M52,B26)=\"\",\"\u2013\",INDEX('Parameters'!M2:M52,B26))",
+"wrap": 1
+},
+"A35": {
+"v": "Calculation",
+"b": 1,
+"fill": "F3F3F3"
+},
+"B35": {
+"v": "Year \u22121",
+"b": 1,
+"fill": "F3F3F3"
+},
+"C35": {
+"v": "Year \u22122",
+"b": 1,
+"fill": "F3F3F3"
+},
+"D35": {
+"v": "Year \u22123",
+"b": 1,
+"fill": "F3F3F3"
+},
+"E35": {
+"v": "Year \u22124",
+"b": 1,
+"fill": "F3F3F3"
+},
+"A36": {
+"v": "Income measure by year"
+},
+"B36": {
+"v": "=_xlfn.SWITCH($B$29,\"NI\",B19,\"NI_XRCG\",B19-B20,\"NGFO\",B21,\"NII\",B22,\"NII_CFNI\",B22,\"NI_CFX\",B19,\"WI3\",B19-B20,\"SD\",B19-B20+MIN(MAX(B20,0),MAX(0,0.2*$B$11)),\"SDL\",B21+MIN(MAX(B20,0),MAX(0,0.2*$B$11)),0)",
+"nf": "$#,##0;-$#,##0"
+},
+"C36": {
+"v": "=_xlfn.SWITCH($B$29,\"NI\",C19,\"NI_XRCG\",C19-C20,\"NGFO\",C21,\"NII\",C22,\"NII_CFNI\",C19-C20,\"NI_CFX\",C19-C20,\"WI3\",C19-C20,\"SD\",C19-C20+MIN(MAX(C20,0),MAX(0,0.2*$B$11)),\"SDL\",C21+MIN(MAX(C20,0),MAX(0,0.2*$B$11)),0)",
+"nf": "$#,##0;-$#,##0"
+},
+"D36": {
+"v": "=_xlfn.SWITCH($B$29,\"NI\",D19,\"NI_XRCG\",D19-D20,\"NGFO\",D21,\"NII\",D22,\"NII_CFNI\",D19-D20,\"NI_CFX\",D19-D20,\"WI3\",D19-D20,\"SD\",D19-D20+MIN(MAX(D20,0),MAX(0,0.2*$B$11)),\"SDL\",D21+MIN(MAX(D20,0),MAX(0,0.2*$B$11)),0)",
+"nf": "$#,##0;-$#,##0"
+},
+"E36": {
+"v": "=_xlfn.SWITCH($B$29,\"NI\",E19,\"NI_XRCG\",E19-E20,\"NGFO\",E21,\"NII\",E22,\"NII_CFNI\",E19-E20,\"NI_CFX\",E19-E20,\"WI3\",E19-E20,\"SD\",E19-E20+MIN(MAX(E20,0),MAX(0,0.2*$B$11)),\"SDL\",E21+MIN(MAX(E20,0),MAX(0,0.2*$B$11)),0)",
+"nf": "$#,##0;-$#,##0"
+},
+"A37": {
+"v": "Surplus test"
+},
+"B37": {
+"v": "=B28*B7",
+"nf": "$#,##0;-$#,##0"
+},
+"A38": {
+"v": "Prior-year income"
+},
+"B38": {
+"v": "=B36",
+"nf": "$#,##0;-$#,##0"
+},
+"A39": {
+"v": "Carryforward"
+},
+"B39": {
+"v": "=IF(B30=2,MAX(0,C36+D36-B23-C23),IF(B30=3,MAX(0,C36+D36+E36-B23-C23-D23),IF(B30=\"NY\",MAX(0,C36+D36-C23-D23),0)))",
+"nf": "$#,##0;-$#,##0"
+},
+"C39": {
+"v": "Earlier years' income less dividends paid"
+},
+"A40": {
+"v": "Income test"
+},
+"B40": {
+"v": "=IF(B29=\"WI3\",MAX(B36,B36+C36+D36-C23-D23),B38+B39)",
+"nf": "$#,##0;-$#,##0"
+},
+"A41": {
+"v": "Florida: unassigned funds less 25% of unrealized gains"
+},
+"B41": {
+"v": "=B9-0.25*B10",
+"nf": "$#,##0;-$#,##0"
+},
+"C41": {
+"v": "Limits Florida tests (b) and (c)"
+},
+"D41": {
+"v": "NY life \u2013 greater-of path (\u00a7 4207(a)(2))"
+},
+"E41": {
+"v": "=IF(B27=\"NY_LIFE\",IF(B40<0,0,MIN(MAX(B37,B40),0.3*B7,MAX(0,B9-0.85*B11))),\"n/a\")",
+"nf": "$#,##0;-$#,##0"
+},
+"A42": {
+"v": "Florida test (c) income"
+},
+"B42": {
+"v": "=IF($B$6=\"Life\",B21+MAX(0,C21+D21-B23-C23),B22+MAX(0,C22+D22+E22-B23-C23-D23))",
+"nf": "$#,##0;-$#,##0"
+},
+"C42": {
+"v": "NII + 3-yr carryforward (life: NGFO + 2-yr)"
+},
+"D42": {
+"v": "NY life \u2013 lesser-of path (\u00a7 4207(a)(3))"
+},
+"E42": {
+"v": "=IF(B27=\"NY_LIFE\",MAX(0,MIN(B37,B40)),\"n/a\")",
+"nf": "$#,##0;-$#,##0"
+},
+"A43": {
+"v": "Test result"
+},
+"B43": {
+"v": "=_xlfn.SWITCH(B27,\"GREATER\",MAX(B37,B40),\"LESSER\",MIN(B37,B40),\"SURPLUS_ONLY\",B37,\"NY_LIFE\",IF($B$17=\"Lesser-of (no notice)\",E42,E41),\"VT_LIFE\",MAX(MIN(B37,B40),MIN(MAX(B37,B40),MAX(0,B9))),\"FL\",MAX(E44,E45),NA())",
+"nf": "$#,##0;-$#,##0"
+},
+"C43": {
+"v": "=IF(B27=\"NY_LIFE\",\"Path used: \"&B17&IF(AND(B17=\"Greater-of (notice)\",B40<0),\" \u2013 blocked after a negative NGFO year (needs approval)\",\"\"),IF(AND(B27=\"FL\",N(E44)>N(E45)),\"Safe harbor amount used \u2013 needs 10 business days' notice and an officer's certification\",\"\"))"
+},
+"A44": {
+"v": "Source-of-funds cap"
+},
+"B44": {
+"v": "=_xlfn.SWITCH(B31,\"UF\",B9,\"UF_XUG\",B9-B10,\"UF_25\",B9-0.25*B10,\"UF_85CHG\",B9-0.85*B11,\"UF_50AVR\",B9-0.5*B10-B12,\"LA_CAP\",IF(B7>=2*E13,\"\",B7-1.15*B8-E12),\"NET_SURPLUS\",B7-B8,\"RBC\",MIN(B13-2*B14,MAX(IF($B$6=\"Life\",B21,B19),MAX(0,MIN(B13-2.5*E14,B13-3*B14)))),\"\")",
+"nf": "$#,##0;-$#,##0"
+},
+"C44": {
+"v": "=_xlfn.SWITCH(B31,\"UF\",\"Unassigned funds\",\"UF_XUG\",\"Unassigned funds less unrealized gains\",\"UF_25\",\"Unassigned funds less 25% of unrealized gains\",\"UF_85CHG\",\"Unassigned funds less 85% of change in unrealized gains\",\"UF_50AVR\",\"Unassigned funds less 50% of unrealized gains and equity AVR\",\"LA_CAP\",IF(B7>=2*E13,\"No cap \u2013 capital and surplus at least 2x the Code minimum\",\"Surplus less capital stock, initial minimum surplus and a 15% capital cushion\"),\"NET_SURPLUS\",\"Surplus less capital\",\"RBC\",\"Lower of TAC above company-action RBC, and the larger of prior-year income or excess surplus\",\"FL_IN_TEST\",\"Built into Florida tests (b) and (c)\",\"NY_IN_TEST\",\"Built into New York life greater-of path\",\"NONE\",\"No source-of-funds cap\",\"\")"
+},
+"D44": {
+"v": "FL safe harbor (\u00a7 628.371(3))"
+},
+"E44": {
+"v": "=IF(B27=\"FL\",MAX(0,MIN(MAX(MIN(0.1*B7,E10),E9),B7-1.15*E11)),\"n/a\")",
+"nf": "$#,##0;-$#,##0"
+},
+"A45": {
+"v": "Ordinary limit for the 12 months"
+},
+"B45": {
+"v": "=MAX(0,IF(ISNUMBER(B44),MIN(B43,B44),B43))",
+"nf": "$#,##0;-$#,##0"
+},
+"D45": {
+"v": "FL tests (a)\u2013(c), largest"
+},
+"E45": {
+"v": "=IF(B27=\"FL\",MAX(MIN(B37,B40),MIN(B37,MAX(0,B41)),MIN(B37,B42,MAX(0,B41))),\"n/a\")",
+"nf": "$#,##0;-$#,##0"
+},
+"A46": {
+"v": "Less dividends paid in preceding 12 months"
+},
+"B46": {
+"v": "=B15",
+"nf": "$#,##0;-$#,##0"
+},
+"A47": {
+"v": "Remaining ordinary capacity",
+"b": 1
+},
+"B47": {
+"v": "=MAX(0,B45-B46)",
+"nf": "$#,##0;-$#,##0",
+"b": 1
+},
+"A49": {
+"v": "Result",
+"b": 1,
+"fill": "F3F3F3"
+},
+"B49": {
+"v": null,
+"b": 1,
+"fill": "F3F3F3"
+},
+"A50": {
+"v": "Proposed dividend"
+},
+"B50": {
+"v": "=B16",
+"nf": "$#,##0;-$#,##0"
+},
+"A51": {
+"v": "Status"
+},
+"B51": {
+"v": "=IF(B16<=B47,IF(B27=\"NY_LIFE\",IF(B17=\"Greater-of (notice)\",\"Ordinary \u2013 report within 5 business days of declaration and \u226510 days before payment\",\"Ordinary \u2013 no notice needed under the lesser-of path\"),\"Ordinary \u2013 no prior approval needed (check notice rules)\"),\"Extraordinary \u2013 needs prior approval (\"&B32&\")\")",
+"b": 1,
+"wrap": 1
+},
+"A52": {
+"v": "Amount above ordinary capacity"
+},
+"B52": {
+"v": "=MAX(0,B16-B47)",
+"nf": "$#,##0;-$#,##0"
+}
+},
+"widths": {
+"A": 41.25,
+"B": 21.25,
+"D": 23.75,
+"E": 32.5
+},
+"freeze": null,
+"dv": [
+{
+"sqref": "B17",
+"formula1": "'Dropdown options'!$A$1:$A$2"
+},
+{
+"sqref": "B6",
+"formula1": "'Dropdown options'!$B$1:$B$2"
+},
+{
+"sqref": "B5",
+"formula1": "'Dropdown options'!$C$1:$C$51"
+}
+],
+"merges": [
+"B33:E33"
+]
+},
+"Parameters": {
+"cells": {
+"A1": {
+"v": "Code",
+"fill": "F3F3F3"
+},
+"B1": {
+"v": "Jurisdiction",
+"fill": "F3F3F3"
+},
+"C1": {
+"v": "Test \u2013 P&C",
+"fill": "F3F3F3"
+},
+"D1": {
+"v": "Test \u2013 Life",
+"fill": "F3F3F3"
+},
+"E1": {
+"v": "% of surplus",
+"fill": "F3F3F3"
+},
+"F1": {
+"v": "Income \u2013 P&C",
+"fill": "F3F3F3"
+},
+"G1": {
+"v": "Income \u2013 Life",
+"fill": "F3F3F3"
+},
+"H1": {
+"v": "Carryforward yrs \u2013 P&C",
+"fill": "F3F3F3"
+},
+"I1": {
+"v": "Carryforward yrs \u2013 Life",
+"fill": "F3F3F3"
+},
+"J1": {
+"v": "Cap rule \u2013 P&C",
+"fill": "F3F3F3"
+},
+"K1": {
+"v": "Cap rule \u2013 Life",
+"fill": "F3F3F3"
+},
+"L1": {
+"v": "Approval period",
+"fill": "F3F3F3"
+},
+"M1": {
+"v": "Calculator notes",
+"fill": "F3F3F3"
+},
+"A2": {
+"v": "AL"
+},
+"B2": {
+"v": "Alabama"
+},
+"C2": {
+"v": "GREATER"
+},
+"D2": {
+"v": "GREATER"
+},
+"E2": {
+"v": 0.1,
+"nf": "0%"
+},
+"F2": {
+"v": "NI_XRCG"
+},
+"G2": {
+"v": "NGFO"
+},
+"H2": {
+"v": 2
+},
+"I2": {
+"v": 0
+},
+"J2": {
+"v": "UF_XUG"
+},
+"K2": {
+"v": "UF_XUG"
+},
+"L2": {
+"v": "30 days"
+},
+"M2": {
+"v": null,
+"wrap": 1
+},
+"A3": {
+"v": "AK"
+},
+"B3": {
+"v": "Alaska"
+},
+"C3": {
+"v": "LESSER"
+},
+"D3": {
+"v": "LESSER"
+},
+"E3": {
+"v": 0.1,
+"nf": "0%"
+},
+"F3": {
+"v": "NII_CFNI"
+},
+"G3": {
+"v": "NGFO"
+},
+"H3": {
+"v": 2
+},
+"I3": {
+"v": 0
+},
+"J3": {
+"v": "UF_XUG"
+},
+"K3": {
+"v": "UF_XUG"
+},
+"L3": {
+"v": "30 days"
+},
+"M3": {
+"v": "Verified 6 Dec 2026 (AS 21.22.100(b)): P&C base test uses prior-year net investment income; the 2-year carryforward uses net income less realized gains, less dividends paid. Code NII_CFNI.",
+"wrap": 1
+},
+"A4": {
+"v": "AZ"
+},
+"B4": {
+"v": "Arizona"
+},
+"C4": {
+"v": "LESSER"
+},
+"D4": {
+"v": "LESSER"
+},
+"E4": {
+"v": 0.1,
+"nf": "0%"
+},
+"F4": {
+"v": "NI"
+},
+"G4": {
+"v": "NGFO"
+},
+"H4": {
+"v": 0
+},
+"I4": {
+"v": 0
+},
+"J4": {
+"v": "UF_XUG"
+},
+"K4": {
+"v": "UF_XUG"
+},
+"L4": {
+"v": "30 days"
+},
+"M4": {
+"v": null,
+"wrap": 1
+},
+"A5": {
+"v": "AR"
+},
+"B5": {
+"v": "Arkansas"
+},
+"C5": {
+"v": "GREATER"
+},
+"D5": {
+"v": "GREATER"
+},
+"E5": {
+"v": 0.1,
+"nf": "0%"
+},
+"F5": {
+"v": "NI_XRCG"
+},
+"G5": {
+"v": "NGFO"
+},
+"H5": {
+"v": 2
+},
+"I5": {
+"v": 0
+},
+"J5": {
+"v": "UF_XUG"
+},
+"K5": {
+"v": "UF_XUG"
+},
+"L5": {
+"v": "30 days"
+},
+"M5": {
+"v": null,
+"wrap": 1
+},
+"A6": {
+"v": "CA"
+},
+"B6": {
+"v": "California"
+},
+"C6": {
+"v": "GREATER"
+},
+"D6": {
+"v": "GREATER"
+},
+"E6": {
+"v": 0.1,
+"nf": "0%"
+},
+"F6": {
+"v": "NI"
+},
+"G6": {
+"v": "NGFO"
+},
+"H6": {
+"v": 0
+},
+"I6": {
+"v": 0
+},
+"J6": {
+"v": "UF_XUG"
+},
+"K6": {
+"v": "UF_XUG"
+},
+"L6": {
+"v": "30 days"
+},
+"M6": {
+"v": null,
+"wrap": 1
+},
+"A7": {
+"v": "CO"
+},
+"B7": {
+"v": "Colorado"
+},
+"C7": {
+"v": "LESSER"
+},
+"D7": {
+"v": "LESSER"
+},
+"E7": {
+"v": 0.1,
+"nf": "0%"
+},
+"F7": {
+"v": "NI_XRCG"
+},
+"G7": {
+"v": "NGFO"
+},
+"H7": {
+"v": 2
+},
+"I7": {
+"v": 0
+},
+"J7": {
+"v": "NONE"
+},
+"K7": {
+"v": "NONE"
+},
+"L7": {
+"v": "30 days"
+},
+"M7": {
+"v": "Verified 6 Dec 2026: no earned-surplus rule for stock insurers (\u00a7 10-12-409 covers mutual insurers only).",
+"wrap": 1
+},
+"A8": {
+"v": "CT"
+},
+"B8": {
+"v": "Connecticut"
+},
+"C8": {
+"v": "GREATER"
+},
+"D8": {
+"v": "GREATER"
+},
+"E8": {
+"v": 0.1,
+"nf": "0%"
+},
+"F8": {
+"v": "NI"
+},
+"G8": {
+"v": "NGFO"
+},
+"H8": {
+"v": 0
+},
+"I8": {
+"v": 0
+},
+"J8": {
+"v": "UF_25"
+},
+"K8": {
+"v": "UF_25"
+},
+"L8": {
+"v": "30 days"
+},
+"M8": {
+"v": null,
+"wrap": 1
+},
+"A9": {
+"v": "DE"
+},
+"B9": {
+"v": "Delaware"
+},
+"C9": {
+"v": "GREATER"
+},
+"D9": {
+"v": "GREATER"
+},
+"E9": {
+"v": 0.1,
+"nf": "0%"
+},
+"F9": {
+"v": "NI_XRCG"
+},
+"G9": {
+"v": "NGFO"
+},
+"H9": {
+"v": 0
+},
+"I9": {
+"v": 0
+},
+"J9": {
+"v": "UF"
+},
+"K9": {
+"v": "UF"
+},
+"L9": {
+"v": "30 days"
+},
+"M9": {
+"v": null,
+"wrap": 1
+},
+"A10": {
+"v": "DC"
+},
+"B10": {
+"v": "District of Columbia"
+},
+"C10": {
+"v": "LESSER"
+},
+"D10": {
+"v": "LESSER"
+},
+"E10": {
+"v": 0.1,
+"nf": "0%"
+},
+"F10": {
+"v": "NI_XRCG"
+},
+"G10": {
+"v": "NGFO"
+},
+"H10": {
+"v": 2
+},
+"I10": {
+"v": 0
+},
+"J10": {
+"v": "NONE"
+},
+"K10": {
+"v": "NONE"
+},
+"L10": {
+"v": "30 days"
+},
+"M10": {
+"v": "Verified 6 Dec 2026: no earned-surplus rule (\u00a7 31-4428 asset test for life companies only).",
+"wrap": 1
+},
+"A11": {
+"v": "FL"
+},
+"B11": {
+"v": "Florida"
+},
+"C11": {
+"v": "FL"
+},
+"D11": {
+"v": "FL"
+},
+"E11": {
+"v": 0.1,
+"nf": "0%"
+},
+"F11": {
+"v": "NI_XRCG"
+},
+"G11": {
+"v": "NGFO"
+},
+"H11": {
+"v": 2
+},
+"I11": {
+"v": 0
+},
+"J11": {
+"v": "FL_IN_TEST"
+},
+"K11": {
+"v": "FL_IN_TEST"
+},
+"L11": {
+"v": "Prior approval above limits; safe harbor 10 business days' notice"
+},
+"M11": {
+"v": "Verified 6 Dec 2026. Largest of tests (a)-(c) (life: no carryforward in (a); NGFO + 2-yr in (c)), or the s. 628.371(3) safe harbor if surplus after the dividend stays at least 115% of minimum required surplus (uses the FL inputs in Calculator E9:E11; needs 10 business days' notice and officer certification).",
+"wrap": 1
+},
+"A12": {
+"v": "GA"
+},
+"B12": {
+"v": "Georgia"
+},
+"C12": {
+"v": "GREATER"
+},
+"D12": {
+"v": "GREATER"
+},
+"E12": {
+"v": 0.1,
+"nf": "0%"
+},
+"F12": {
+"v": "NI_XRCG"
+},
+"G12": {
+"v": "NGFO"
+},
+"H12": {
+"v": 2
+},
+"I12": {
+"v": 0
+},
+"J12": {
+"v": "UF"
+},
+"K12": {
+"v": "UF"
+},
+"L12": {
+"v": "30 days"
+},
+"M12": {
+"v": null,
+"wrap": 1
+},
+"A13": {
+"v": "HI"
+},
+"B13": {
+"v": "Hawaii"
+},
+"C13": {
+"v": "LESSER"
+},
+"D13": {
+"v": "LESSER"
+},
+"E13": {
+"v": 0.1,
+"nf": "0%"
+},
+"F13": {
+"v": "NI_XRCG"
+},
+"G13": {
+"v": "NGFO"
+},
+"H13": {
+"v": 2
+},
+"I13": {
+"v": 0
+},
+"J13": {
+"v": "UF_XUG"
+},
+"K13": {
+"v": "UF_XUG"
+},
+"L13": {
+"v": "30 days"
+},
+"M13": {
+"v": null,
+"wrap": 1
+},
+"A14": {
+"v": "ID"
+},
+"B14": {
+"v": "Idaho"
+},
+"C14": {
+"v": "GREATER"
+},
+"D14": {
+"v": "GREATER"
+},
+"E14": {
+"v": 0.1,
+"nf": "0%"
+},
+"F14": {
+"v": "NI_XRCG"
+},
+"G14": {
+"v": "NGFO"
+},
+"H14": {
+"v": 0
+},
+"I14": {
+"v": 0
+},
+"J14": {
+"v": "UF"
+},
+"K14": {
+"v": "UF"
+},
+"L14": {
+"v": "30 days"
+},
+"M14": {
+"v": null,
+"wrap": 1
+},
+"A15": {
+"v": "IL"
+},
+"B15": {
+"v": "Illinois"
+},
+"C15": {
+"v": "GREATER"
+},
+"D15": {
+"v": "GREATER"
+},
+"E15": {
+"v": 0.1,
+"nf": "0%"
+},
+"F15": {
+"v": "NI"
+},
+"G15": {
+"v": "NI"
+},
+"H15": {
+"v": 0
+},
+"I15": {
+"v": 0
+},
+"J15": {
+"v": "UF_XUG"
+},
+"K15": {
+"v": "UF_XUG"
+},
+"L15": {
+"v": "30 days"
+},
+"M15": {
+"v": "Uses net income for life insurers too. \u00a7 27 verified 6 Dec 2026: earned surplus excl. unrealized appreciation (cap UF_XUG); \u00a7 13 minimum-surplus floor not modelled.",
+"wrap": 1
+},
+"A16": {
+"v": "IN"
+},
+"B16": {
+"v": "Indiana"
+},
+"C16": {
+"v": "GREATER"
+},
+"D16": {
+"v": "GREATER"
+},
+"E16": {
+"v": 0.1,
+"nf": "0%"
+},
+"F16": {
+"v": "NI"
+},
+"G16": {
+"v": "NGFO"
+},
+"H16": {
+"v": 0
+},
+"I16": {
+"v": 0
+},
+"J16": {
+"v": "UF_XUG"
+},
+"K16": {
+"v": "UF_XUG"
+},
+"L16": {
+"v": "30 days"
+},
+"M16": {
+"v": null,
+"wrap": 1
+},
+"A17": {
+"v": "IA"
+},
+"B17": {
+"v": "Iowa"
+},
+"C17": {
+"v": "GREATER"
+},
+"D17": {
+"v": "GREATER"
+},
+"E17": {
+"v": 0.1,
+"nf": "0%"
+},
+"F17": {
+"v": "NI_XRCG"
+},
+"G17": {
+"v": "NGFO"
+},
+"H17": {
+"v": 0
+},
+"I17": {
+"v": 0
+},
+"J17": {
+"v": "UF"
+},
+"K17": {
+"v": "UF"
+},
+"L17": {
+"v": "30 days"
+},
+"M17": {
+"v": "Earned surplus = surplus less paid-in and contributed surplus; unassigned funds used as a proxy.",
+"wrap": 1
+},
+"A18": {
+"v": "KS"
+},
+"B18": {
+"v": "Kansas"
+},
+"C18": {
+"v": "GREATER"
+},
+"D18": {
+"v": "GREATER"
+},
+"E18": {
+"v": 0.1,
+"nf": "0%"
+},
+"F18": {
+"v": "NI_XRCG"
+},
+"G18": {
+"v": "NGFO"
+},
+"H18": {
+"v": 2
+},
+"I18": {
+"v": 0
+},
+"J18": {
+"v": "UF"
+},
+"K18": {
+"v": "UF"
+},
+"L18": {
+"v": "30 days"
+},
+"M18": {
+"v": null,
+"wrap": 1
+},
+"A19": {
+"v": "KY"
+},
+"B19": {
+"v": "Kentucky"
+},
+"C19": {
+"v": "LESSER"
+},
+"D19": {
+"v": "LESSER"
+},
+"E19": {
+"v": 0.1,
+"nf": "0%"
+},
+"F19": {
+"v": "NI"
+},
+"G19": {
+"v": "NGFO"
+},
+"H19": {
+"v": 0
+},
+"I19": {
+"v": 0
+},
+"J19": {
+"v": "UF_XUG"
+},
+"K19": {
+"v": "UF_XUG"
+},
+"L19": {
+"v": "30 days"
+},
+"M19": {
+"v": null,
+"wrap": 1
+},
+"A20": {
+"v": "LA"
+},
+"B20": {
+"v": "Louisiana"
+},
+"C20": {
+"v": "LESSER"
+},
+"D20": {
+"v": "LESSER"
+},
+"E20": {
+"v": 0.1,
+"nf": "0%"
+},
+"F20": {
+"v": "NI_XRCG"
+},
+"G20": {
+"v": "NGFO"
+},
+"H20": {
+"v": 2
+},
+"I20": {
+"v": 0
+},
+"J20": {
+"v": "LA_CAP"
+},
+"K20": {
+"v": "LA_CAP"
+},
+"L20": {
+"v": "30 days"
+},
+"M20": {
+"v": "Verified 6 Dec 2026 (R.S. 22:86): capital unimpaired and surplus beyond capital stock and initial minimum surplus at least 15% of capital stock; waived when paid-in capital and surplus are at least 2x the Code minimum (uses LA inputs in Calculator E12:E13).",
+"wrap": 1
+},
+"A21": {
+"v": "ME"
+},
+"B21": {
+"v": "Maine"
+},
+"C21": {
+"v": "GREATER"
+},
+"D21": {
+"v": "GREATER"
+},
+"E21": {
+"v": 0.1,
+"nf": "0%"
+},
+"F21": {
+"v": "NI"
+},
+"G21": {
+"v": "NGFO"
+},
+"H21": {
+"v": 0
+},
+"I21": {
+"v": 0
+},
+"J21": {
+"v": "UF_50AVR"
+},
+"K21": {
+"v": "UF_50AVR"
+},
+"L21": {
+"v": "60 days"
+},
+"M21": {
+"v": "P&C income includes realized gains. Cap: unassigned funds less 50% of net unrealized gains, less equity AVR.",
+"wrap": 1
+},
+"A22": {
+"v": "MD"
+},
+"B22": {
+"v": "Maryland"
+},
+"C22": {
+"v": "LESSER"
+},
+"D22": {
+"v": "LESSER"
+},
+"E22": {
+"v": 0.1,
+"nf": "0%"
+},
+"F22": {
+"v": "NII"
+},
+"G22": {
+"v": "NGFO"
+},
+"H22": {
+"v": 3
+},
+"I22": {
+"v": 0
+},
+"J22": {
+"v": "NONE"
+},
+"K22": {
+"v": "NONE"
+},
+"L22": {
+"v": "Notice 30 days before declaration"
+},
+"M22": {
+"v": "Earned-surplus rule applies only to non-life extraordinary dividends, so ordinary capacity is not capped.",
+"wrap": 1
+},
+"A23": {
+"v": "MA"
+},
+"B23": {
+"v": "Massachusetts"
+},
+"C23": {
+"v": "GREATER"
+},
+"D23": {
+"v": "GREATER"
+},
+"E23": {
+"v": 0.1,
+"nf": "0%"
+},
+"F23": {
+"v": "NI"
+},
+"G23": {
+"v": "NGFO"
+},
+"H23": {
+"v": 0
+},
+"I23": {
+"v": 0
+},
+"J23": {
+"v": "UF"
+},
+"K23": {
+"v": "UF"
+},
+"L23": {
+"v": "30 days"
+},
+"M23": {
+"v": null,
+"wrap": 1
+},
+"A24": {
+"v": "MI"
+},
+"B24": {
+"v": "Michigan"
+},
+"C24": {
+"v": "GREATER"
+},
+"D24": {
+"v": "GREATER"
+},
+"E24": {
+"v": 0.1,
+"nf": "0%"
+},
+"F24": {
+"v": "NI_XRCG"
+},
+"G24": {
+"v": "NGFO"
+},
+"H24": {
+"v": 0
+},
+"I24": {
+"v": 0
+},
+"J24": {
+"v": "UF_XUG"
+},
+"K24": {
+"v": "UF_XUG"
+},
+"L24": {
+"v": "30 days"
+},
+"M24": {
+"v": "Verified 6 Dec 2026: earned surplus excludes unrealized capital gains and revaluation; ordinary dividends need a 5-business-day report and a 10-day wait.",
+"wrap": 1
+},
+"A25": {
+"v": "MN"
+},
+"B25": {
+"v": "Minnesota"
+},
+"C25": {
+"v": "GREATER"
+},
+"D25": {
+"v": "GREATER"
+},
+"E25": {
+"v": 0.1,
+"nf": "0%"
+},
+"F25": {
+"v": "NI_XRCG"
+},
+"G25": {
+"v": "NGFO"
+},
+"H25": {
+"v": 0
+},
+"I25": {
+"v": 0
+},
+"J25": {
+"v": "UF"
+},
+"K25": {
+"v": "UF"
+},
+"L25": {
+"v": "30 days"
+},
+"M25": {
+"v": "Verified 6 Dec 2026: earned surplus = unassigned funds (no haircut on unrealized gains).",
+"wrap": 1
+},
+"A26": {
+"v": "MS"
+},
+"B26": {
+"v": "Mississippi"
+},
+"C26": {
+"v": "LESSER"
+},
+"D26": {
+"v": "LESSER"
+},
+"E26": {
+"v": 0.1,
+"nf": "0%"
+},
+"F26": {
+"v": "NI_XRCG"
+},
+"G26": {
+"v": "NGFO"
+},
+"H26": {
+"v": 2
+},
+"I26": {
+"v": 0
+},
+"J26": {
+"v": "UF_XUG"
+},
+"K26": {
+"v": "UF_XUG"
+},
+"L26": {
+"v": "30 days"
+},
+"M26": {
+"v": "Verified 6 Dec 2026. Follows \u00a7 83-6-21(7) (amended 2025): 30 days, carryforward for non-life only; conflicts with older \u00a7 83-6-25 (45 days, life carryforward). 'Actual net surplus' (\u00a7 83-19-65) is undefined; capped at unassigned funds less unrealized gains (modelling choice).",
+"wrap": 1
+},
+"A27": {
+"v": "MO"
+},
+"B27": {
+"v": "Missouri"
+},
+"C27": {
+"v": "GREATER"
+},
+"D27": {
+"v": "GREATER"
+},
+"E27": {
+"v": 0.1,
+"nf": "0%"
+},
+"F27": {
+"v": "NI_XRCG"
+},
+"G27": {
+"v": "NGFO"
+},
+"H27": {
+"v": 0
+},
+"I27": {
+"v": 0
+},
+"J27": {
+"v": "UF"
+},
+"K27": {
+"v": "UF"
+},
+"L27": {
+"v": "30 days"
+},
+"M27": {
+"v": "Verified 6 Dec 2026: greater-of for life, title and P&C insurers; title and other insurers are not modelled (only P&C and Life). Earned surplus undefined; full unassigned funds used.",
+"wrap": 1
+},
+"A28": {
+"v": "MT"
+},
+"B28": {
+"v": "Montana"
+},
+"C28": {
+"v": "SURPLUS_ONLY"
+},
+"D28": {
+"v": "SURPLUS_ONLY"
+},
+"E28": {
+"v": 0.1,
+"nf": "0%"
+},
+"F28": {
+"v": "NONE"
+},
+"G28": {
+"v": "NONE"
+},
+"H28": {
+"v": 0
+},
+"I28": {
+"v": 0
+},
+"J28": {
+"v": "UF_XUG"
+},
+"K28": {
+"v": "UF_XUG"
+},
+"L28": {
+"v": "30 days"
+},
+"M28": {
+"v": "Surplus test only; no income test.",
+"wrap": 1
+},
+"A29": {
+"v": "NE"
+},
+"B29": {
+"v": "Nebraska"
+},
+"C29": {
+"v": "GREATER"
+},
+"D29": {
+"v": "GREATER"
+},
+"E29": {
+"v": 0.1,
+"nf": "0%"
+},
+"F29": {
+"v": "NI_XRCG"
+},
+"G29": {
+"v": "NGFO"
+},
+"H29": {
+"v": 2
+},
+"I29": {
+"v": 0
+},
+"J29": {
+"v": "UF_XUG"
+},
+"K29": {
+"v": "UF_XUG"
+},
+"L29": {
+"v": "30 days"
+},
+"M29": {
+"v": null,
+"wrap": 1
+},
+"A30": {
+"v": "NV"
+},
+"B30": {
+"v": "Nevada"
+},
+"C30": {
+"v": "LESSER"
+},
+"D30": {
+"v": "LESSER"
+},
+"E30": {
+"v": 0.1,
+"nf": "0%"
+},
+"F30": {
+"v": "NI_XRCG"
+},
+"G30": {
+"v": "NGFO"
+},
+"H30": {
+"v": 2
+},
+"I30": {
+"v": 0
+},
+"J30": {
+"v": "UF"
+},
+"K30": {
+"v": "UF"
+},
+"L30": {
+"v": "30 days"
+},
+"M30": {
+"v": "Source rule allows realized and unrealized gains, so the cap is unassigned funds.",
+"wrap": 1
+},
+"A31": {
+"v": "NH"
+},
+"B31": {
+"v": "New Hampshire"
+},
+"C31": {
+"v": "LESSER"
+},
+"D31": {
+"v": "LESSER"
+},
+"E31": {
+"v": 0.1,
+"nf": "0%"
+},
+"F31": {
+"v": "NI_XRCG"
+},
+"G31": {
+"v": "NGFO"
+},
+"H31": {
+"v": 2
+},
+"I31": {
+"v": 0
+},
+"J31": {
+"v": "NONE"
+},
+"K31": {
+"v": "NONE"
+},
+"L31": {
+"v": "30 days"
+},
+"M31": {
+"v": "Verified 6 Dec 2026: no earned-surplus rule.",
+"wrap": 1
+},
+"A32": {
+"v": "NJ"
+},
+"B32": {
+"v": "New Jersey"
+},
+"C32": {
+"v": "GREATER"
+},
+"D32": {
+"v": "GREATER"
+},
+"E32": {
+"v": 0.1,
+"nf": "0%"
+},
+"F32": {
+"v": "NI_XRCG"
+},
+"G32": {
+"v": "NGFO"
+},
+"H32": {
+"v": 0
+},
+"I32": {
+"v": 0
+},
+"J32": {
+"v": "UF_XUG"
+},
+"K32": {
+"v": "UF_XUG"
+},
+"L32": {
+"v": "30 days after notice"
+},
+"M32": {
+"v": "Verified 6 Dec 2026 against P.L.2014, c.81. All dividends need 5-business-day report and a 30-day wait before payment (may be shortened to 10 days).",
+"wrap": 1
+},
+"A33": {
+"v": "NM"
+},
+"B33": {
+"v": "New Mexico"
+},
+"C33": {
+"v": "LESSER"
+},
+"D33": {
+"v": "LESSER"
+},
+"E33": {
+"v": 0.1,
+"nf": "0%"
+},
+"F33": {
+"v": "NI_XRCG"
+},
+"G33": {
+"v": "NGFO"
+},
+"H33": {
+"v": 2
+},
+"I33": {
+"v": 2
+},
+"J33": {
+"v": "UF_25"
+},
+"K33": {
+"v": "UF_25"
+},
+"L33": {
+"v": "30 days"
+},
+"M33": {
+"v": "Verified 6 Dec 2026 on NMOneSource: all dividends only from earned surplus, which excludes 25% of unrealized appreciation. Carryforward applies to life/HMOs too.",
+"wrap": 1
+},
+"A34": {
+"v": "NY"
+},
+"B34": {
+"v": "New York"
+},
+"C34": {
+"v": "LESSER"
+},
+"D34": {
+"v": "NY_LIFE"
+},
+"E34": {
+"v": 0.1,
+"nf": "0%"
+},
+"F34": {
+"v": "NII"
+},
+"G34": {
+"v": "NGFO"
+},
+"H34": {
+"v": "NY"
+},
+"I34": {
+"v": 0
+},
+"J34": {
+"v": "UF_XUG"
+},
+"K34": {
+"v": "NY_IN_TEST"
+},
+"L34": {
+"v": "P&C: prior approval above limit; life: 30 days' notice (lesser-of path: none)"
+},
+"M34": {
+"v": "Verified 6 Dec 2026. P&C (\u00a7 4105): lesser of 10% of surplus or adjusted NII; carryforward = NII of years -2 and -3 less dividends paid in those same years (code NY). Life (\u00a7 4207): better of (a) greater-of capped at 30% of surplus and at earned surplus (unassigned funds less 85% of change in unrealized gains), not available after a negative NGFO year, or (b) lesser-of with no notice; can't combine.",
+"wrap": 1
+},
+"A35": {
+"v": "NC"
+},
+"B35": {
+"v": "North Carolina"
+},
+"C35": {
+"v": "GREATER"
+},
+"D35": {
+"v": "GREATER"
+},
+"E35": {
+"v": 0.1,
+"nf": "0%"
+},
+"F35": {
+"v": "NI_XRCG"
+},
+"G35": {
+"v": "NGFO"
+},
+"H35": {
+"v": 0
+},
+"I35": {
+"v": 0
+},
+"J35": {
+"v": "UF"
+},
+"K35": {
+"v": "UF"
+},
+"L35": {
+"v": "30 days (verify)"
+},
+"M35": {
+"v": "Official site blocked; verify.",
+"wrap": 1
+},
+"A36": {
+"v": "ND"
+},
+"B36": {
+"v": "North Dakota"
+},
+"C36": {
+"v": "LESSER"
+},
+"D36": {
+"v": "LESSER"
+},
+"E36": {
+"v": 0.1,
+"nf": "0%"
+},
+"F36": {
+"v": "NI_XRCG"
+},
+"G36": {
+"v": "NGFO"
+},
+"H36": {
+"v": 2
+},
+"I36": {
+"v": 0
+},
+"J36": {
+"v": "UF_XUG"
+},
+"K36": {
+"v": "UF_XUG"
+},
+"L36": {
+"v": "30 days"
+},
+"M36": {
+"v": "Verified 6 Dec 2026: \u00a7 26.1-10-05.1 excludes unrealized appreciation, revaluation and unrealized profits from dividend surplus.",
+"wrap": 1
+},
+"A37": {
+"v": "OH"
+},
+"B37": {
+"v": "Ohio"
+},
+"C37": {
+"v": "GREATER"
+},
+"D37": {
+"v": "GREATER"
+},
+"E37": {
+"v": 0.1,
+"nf": "0%"
+},
+"F37": {
+"v": "NI"
+},
+"G37": {
+"v": "NI"
+},
+"H37": {
+"v": 0
+},
+"I37": {
+"v": 0
+},
+"J37": {
+"v": "UF"
+},
+"K37": {
+"v": "UF"
+},
+"L37": {
+"v": "30 days"
+},
+"M37": {
+"v": "Uses net income for life insurers too.",
+"wrap": 1
+},
+"A38": {
+"v": "OK"
+},
+"B38": {
+"v": "Oklahoma"
+},
+"C38": {
+"v": "GREATER"
+},
+"D38": {
+"v": "GREATER"
+},
+"E38": {
+"v": 0.1,
+"nf": "0%"
+},
+"F38": {
+"v": "NI_XRCG"
+},
+"G38": {
+"v": "NGFO"
+},
+"H38": {
+"v": 2
+},
+"I38": {
+"v": 0
+},
+"J38": {
+"v": "UF_XUG"
+},
+"K38": {
+"v": "UF_XUG"
+},
+"L38": {
+"v": "30 days"
+},
+"M38": {
+"v": "Realized-profits rule also applies to extraordinary dividends.",
+"wrap": 1
+},
+"A39": {
+"v": "OR"
+},
+"B39": {
+"v": "Oregon"
+},
+"C39": {
+"v": "GREATER"
+},
+"D39": {
+"v": "GREATER"
+},
+"E39": {
+"v": 0.1,
+"nf": "0%"
+},
+"F39": {
+"v": "NI_CFX"
+},
+"G39": {
+"v": "NGFO"
+},
+"H39": {
+"v": 2
+},
+"I39": {
+"v": 0
+},
+"J39": {
+"v": "UF_XUG"
+},
+"K39": {
+"v": "UF_XUG"
+},
+"L39": {
+"v": "30 days"
+},
+"M39": {
+"v": "Verified 6 Dec 2026 (ORS 732.576): base is 10% of combined capital and surplus (= surplus as regards policyholders on the statement); P&C base uses plain net income, carryforward uses net income less realized gains (code NI_CFX). Earned surplus excludes unrealized gains.",
+"wrap": 1
+},
+"A40": {
+"v": "PA"
+},
+"B40": {
+"v": "Pennsylvania"
+},
+"C40": {
+"v": "GREATER"
+},
+"D40": {
+"v": "GREATER"
+},
+"E40": {
+"v": 0.1,
+"nf": "0%"
+},
+"F40": {
+"v": "NI"
+},
+"G40": {
+"v": "NI"
+},
+"H40": {
+"v": 0
+},
+"I40": {
+"v": 0
+},
+"J40": {
+"v": "UF"
+},
+"K40": {
+"v": "UF"
+},
+"L40": {
+"v": "30 days"
+},
+"M40": {
+"v": "Verified 6 Dec 2026 on palegis.us: greater of 10% of surplus or net income (realized gains not excluded); dividends only from unassigned funds incl. unrealized gains (\u00a7 337.8).",
+"wrap": 1
+},
+"A41": {
+"v": "RI"
+},
+"B41": {
+"v": "Rhode Island"
+},
+"C41": {
+"v": "LESSER"
+},
+"D41": {
+"v": "LESSER"
+},
+"E41": {
+"v": 0.1,
+"nf": "0%"
+},
+"F41": {
+"v": "NI_XRCG"
+},
+"G41": {
+"v": "NGFO"
+},
+"H41": {
+"v": 2
+},
+"I41": {
+"v": 0
+},
+"J41": {
+"v": "NONE"
+},
+"K41": {
+"v": "NONE"
+},
+"L41": {
+"v": "30 days"
+},
+"M41": {
+"v": "Verified 6 Dec 2026: no earned-surplus rule.",
+"wrap": 1
+},
+"A42": {
+"v": "SC"
+},
+"B42": {
+"v": "South Carolina"
+},
+"C42": {
+"v": "GREATER"
+},
+"D42": {
+"v": "GREATER"
+},
+"E42": {
+"v": 0.1,
+"nf": "0%"
+},
+"F42": {
+"v": "NI_XRCG"
+},
+"G42": {
+"v": "NGFO"
+},
+"H42": {
+"v": 0
+},
+"I42": {
+"v": 0
+},
+"J42": {
+"v": "UF_XUG"
+},
+"K42": {
+"v": "UF_XUG"
+},
+"L42": {
+"v": "15 days"
+},
+"M42": {
+"v": "Greater-of applies to dividends paid from earned surplus, so the result is capped at earned surplus.",
+"wrap": 1
+},
+"A43": {
+"v": "SD"
+},
+"B43": {
+"v": "South Dakota"
+},
+"C43": {
+"v": "GREATER"
+},
+"D43": {
+"v": "GREATER"
+},
+"E43": {
+"v": 0.1,
+"nf": "0%"
+},
+"F43": {
+"v": "SD"
+},
+"G43": {
+"v": "SDL"
+},
+"H43": {
+"v": 0
+},
+"I43": {
+"v": 0
+},
+"J43": {
+"v": "UF_XUG"
+},
+"K43": {
+"v": "UF_XUG"
+},
+"L43": {
+"v": "30 days"
+},
+"M43": {
+"v": "Verified 6 Dec 2026 (\u00a7 58-5A-35): net gain from operations and net income include realized gains up to 20% of net unrealized gains; base taken as the change in net unrealized gains during the prior year (Calculator B11) (modelling choice). Life code SDL.",
+"wrap": 1
+},
+"A44": {
+"v": "TN"
+},
+"B44": {
+"v": "Tennessee"
+},
+"C44": {
+"v": "GREATER"
+},
+"D44": {
+"v": "GREATER"
+},
+"E44": {
+"v": 0.1,
+"nf": "0%"
+},
+"F44": {
+"v": "NI_XRCG"
+},
+"G44": {
+"v": "NGFO"
+},
+"H44": {
+"v": 0
+},
+"I44": {
+"v": 0
+},
+"J44": {
+"v": "UF"
+},
+"K44": {
+"v": "UF"
+},
+"L44": {
+"v": "30 days"
+},
+"M44": {
+"v": null,
+"wrap": 1
+},
+"A45": {
+"v": "TX"
+},
+"B45": {
+"v": "Texas"
+},
+"C45": {
+"v": "GREATER"
+},
+"D45": {
+"v": "GREATER"
+},
+"E45": {
+"v": 0.1,
+"nf": "0%"
+},
+"F45": {
+"v": "NI"
+},
+"G45": {
+"v": "NGFO"
+},
+"H45": {
+"v": 0
+},
+"I45": {
+"v": 0
+},
+"J45": {
+"v": "UF"
+},
+"K45": {
+"v": "UF"
+},
+"L45": {
+"v": "Notice 30 days before payment"
+},
+"M45": {
+"v": "Verified 6 Dec 2026. Title insurers (20%, net gain from operations) not modelled. 'Surplus profits' (\u00a7 403.001) treated as full unassigned funds (modelling choice).",
+"wrap": 1
+},
+"A46": {
+"v": "UT"
+},
+"B46": {
+"v": "Utah"
+},
+"C46": {
+"v": "LESSER"
+},
+"D46": {
+"v": "LESSER"
+},
+"E46": {
+"v": 0.1,
+"nf": "0%"
+},
+"F46": {
+"v": "NI_XRCG"
+},
+"G46": {
+"v": "NGFO"
+},
+"H46": {
+"v": 2
+},
+"I46": {
+"v": 0
+},
+"J46": {
+"v": "RBC"
+},
+"K46": {
+"v": "RBC"
+},
+"L46": {
+"v": "30 days"
+},
+"M46": {
+"v": "Verified 6 Dec 2026 (\u00a7 31A-5-418): cap = lower of TAC above company-action RBC (2 x ACL), and the larger of prior-year NGFO/net income or excess surplus (lesser of TAC above 2.5 x minimum capital, or above 3 x ACL). Uses Calculator E14.",
+"wrap": 1
+},
+"A47": {
+"v": "VT"
+},
+"B47": {
+"v": "Vermont"
+},
+"C47": {
+"v": "LESSER"
+},
+"D47": {
+"v": "VT_LIFE"
+},
+"E47": {
+"v": 0.1,
+"nf": "0%"
+},
+"F47": {
+"v": "NI_XRCG"
+},
+"G47": {
+"v": "NGFO"
+},
+"H47": {
+"v": 2
+},
+"I47": {
+"v": 0
+},
+"J47": {
+"v": "NONE"
+},
+"K47": {
+"v": "NONE"
+},
+"L47": {
+"v": "30 days"
+},
+"M47": {
+"v": "Life: greater-of allowed only for dividends from unassigned surplus, with notice.",
+"wrap": 1
+},
+"A48": {
+"v": "VA"
+},
+"B48": {
+"v": "Virginia"
+},
+"C48": {
+"v": "GREATER"
+},
+"D48": {
+"v": "GREATER"
+},
+"E48": {
+"v": 0.1,
+"nf": "0%"
+},
+"F48": {
+"v": "NI_XRCG"
+},
+"G48": {
+"v": "NGFO"
+},
+"H48": {
+"v": 2
+},
+"I48": {
+"v": 0
+},
+"J48": {
+"v": "UF"
+},
+"K48": {
+"v": "UF"
+},
+"L48": {
+"v": "30 days"
+},
+"M48": {
+"v": null,
+"wrap": 1
+},
+"A49": {
+"v": "WA"
+},
+"B49": {
+"v": "Washington"
+},
+"C49": {
+"v": "LESSER"
+},
+"D49": {
+"v": "LESSER"
+},
+"E49": {
+"v": 0.1,
+"nf": "0%"
+},
+"F49": {
+"v": "NI_XRCG"
+},
+"G49": {
+"v": "NGFO"
+},
+"H49": {
+"v": 2
+},
+"I49": {
+"v": 0
+},
+"J49": {
+"v": "UF_XUG"
+},
+"K49": {
+"v": "UF_XUG"
+},
+"L49": {
+"v": "30 days"
+},
+"M49": {
+"v": null,
+"wrap": 1
+},
+"A50": {
+"v": "WV"
+},
+"B50": {
+"v": "West Virginia"
+},
+"C50": {
+"v": "LESSER"
+},
+"D50": {
+"v": "LESSER"
+},
+"E50": {
+"v": 0.1,
+"nf": "0%"
+},
+"F50": {
+"v": "NI_XRCG"
+},
+"G50": {
+"v": "NGFO"
+},
+"H50": {
+"v": 2
+},
+"I50": {
+"v": 0
+},
+"J50": {
+"v": "UF_XUG"
+},
+"K50": {
+"v": "UF_XUG"
+},
+"L50": {
+"v": "30 days"
+},
+"M50": {
+"v": null,
+"wrap": 1
+},
+"A51": {
+"v": "WI"
+},
+"B51": {
+"v": "Wisconsin"
+},
+"C51": {
+"v": "LESSER"
+},
+"D51": {
+"v": "LESSER"
+},
+"E51": {
+"v": 0.1,
+"nf": "0%"
+},
+"F51": {
+"v": "WI3"
+},
+"G51": {
+"v": "NI_XRCG"
+},
+"H51": {
+"v": 0
+},
+"I51": {
+"v": 0
+},
+"J51": {
+"v": "NONE"
+},
+"K51": {
+"v": "NONE"
+},
+"L51": {
+"v": "30 days' notice before payment"
+},
+"M51": {
+"v": "Verified 6 Dec 2026 (s. 600.03(19)): P&C = greater of prior-year net income less realized gains, or 3-year net income less realized gains less dividends paid in the first 2 of the 3 years (years -3 and -2). Only corporate-law limits on source of funds.",
+"wrap": 1
+},
+"A52": {
+"v": "WY"
+},
+"B52": {
+"v": "Wyoming"
+},
+"C52": {
+"v": "LESSER"
+},
+"D52": {
+"v": "LESSER"
+},
+"E52": {
+"v": 0.1,
+"nf": "0%"
+},
+"F52": {
+"v": "NI_XRCG"
+},
+"G52": {
+"v": "NGFO"
+},
+"H52": {
+"v": 2
+},
+"I52": {
+"v": 0
+},
+"J52": {
+"v": "UF_XUG"
+},
+"K52": {
+"v": "UF_XUG"
+},
+"L52": {
+"v": "30 days"
+},
+"M52": {
+"v": null,
+"wrap": 1
+}
+},
+"widths": {
+"M": 47.5
+},
+"freeze": "A2",
+"dv": [],
+"merges": []
+},
+"Verification checklist": {
+"cells": {
+"A1": {
+"v": "Done",
+"fill": "F3F3F3"
+},
+"B1": {
+"v": "#",
+"fill": "F3F3F3"
+},
+"C1": {
+"v": "Jurisdiction",
+"fill": "F3F3F3"
+},
+"D1": {
+"v": "Type",
+"fill": "F3F3F3"
+},
+"E1": {
+"v": "What to verify",
+"fill": "F3F3F3"
+},
+"F1": {
+"v": "Where it's used",
+"fill": "F3F3F3"
+},
+"G1": {
+"v": "Source to check",
+"fill": "F3F3F3"
+},
+"H1": {
+"v": "Notes",
+"fill": "F3F3F3"
+},
+"A2": {
+"v": true
+},
+"B2": {
+"v": 1
+},
+"C2": {
+"v": "New Jersey",
+"wrap": 1
+},
+"D2": {
+"v": "Statute research"
+},
+"E2": {
+"v": "Dividend test details: greater-of test, whether realized gains are excluded, carryforward, approval period and ordinary-dividend notice. Only search excerpts were reviewed.",
+"wrap": 1
+},
+"F2": {
+"v": "Survey row 32 (B, F, G, I, J); Parameters NJ; map",
+"wrap": 1
+},
+"G2": {
+"v": "N.J.S.A. 17:27A-4 \u2013 official site was unreachable",
+"wrap": 1
+},
+"H2": {
+"v": "Verified 6 Dec 2026 against P.L.2014, c.81 (official session law). Greater-of test confirmed; realized gains excluded; no carryforward; 30-day period. Statutes database itself was unreachable.",
+"wrap": 1
+},
+"A3": {
+"v": true
+},
+"B3": {
+"v": 2
+},
+"C3": {
+"v": "New Jersey",
+"wrap": 1
+},
+"D3": {
+"v": "Statute research"
+},
+"E3": {
+"v": "Earned-surplus rule: does it exist, how is earned surplus defined, how are unrealized gains treated, and which dividends does it cover?",
+"wrap": 1
+},
+"F3": {
+"v": "Survey row 32 (O\u2013S); Parameters NJ cap; map",
+"wrap": 1
+},
+"G3": {
+"v": "N.J.S.A. 17:27A-4(c)",
+"wrap": 1
+},
+"H3": {
+"v": "Verified 6 Dec 2026: earned surplus = unassigned funds less unrealized capital gains and revaluation. NJ moved to 'Earned surplus, excl. unrealized gains' and Calculator cap changed to UF_XUG.",
+"wrap": 1
+},
+"A4": {
+"v": true
+},
+"B4": {
+"v": 3
+},
+"C4": {
+"v": "New Mexico",
+"wrap": 1
+},
+"D4": {
+"v": "Statute research"
+},
+"E4": {
+"v": "Earned-surplus rule in \u00a7 59A-37-22: wording, definition and unrealized-gains treatment.",
+"wrap": 1
+},
+"F4": {
+"v": "Survey row 33 (O\u2013S); Parameters NM cap; map",
+"wrap": 1
+},
+"G4": {
+"v": "NMSA \u00a7\u00a7 59A-34-18, 59A-37-22",
+"wrap": 1
+},
+"H4": {
+"v": "Verified 6 Dec 2026 on NMOneSource (\u00a7 59A-37-22(A), last amended Laws 2014, ch. 59): all dividends only from earned surplus; earned surplus excludes 25% of unrealized appreciation. NM moved to 'partial unrealized-gain adjustment'; Calculator cap changed to UF_25.",
+"wrap": 1
+},
+"A5": {
+"v": false
+},
+"B5": {
+"v": 4
+},
+"C5": {
+"v": "North Carolina",
+"wrap": 1
+},
+"D5": {
+"v": "Statute research"
+},
+"E5": {
+"v": "Carryforward, source-of-funds wording in the dividend section, approval period and ordinary-dividend notice. Official site blocked; only excerpts reviewed.",
+"wrap": 1
+},
+"F5": {
+"v": "Survey row 36 (G, H, I, J, M); map",
+"wrap": 1
+},
+"G5": {
+"v": "N.C.G.S. \u00a7\u00a7 58-19-30, 58-7-130(b)",
+"wrap": 1
+},
+"H5": {
+"v": "Deferred (6 Dec 2026): keep the secondary source for now.",
+"wrap": 1
+},
+"A6": {
+"v": true
+},
+"B6": {
+"v": 5
+},
+"C6": {
+"v": "Pennsylvania",
+"wrap": 1
+},
+"D6": {
+"v": "Statute research"
+},
+"E6": {
+"v": "Whole row rests on FindLaw: confirm test, income measure and source-of-funds rule against official text; column H (source of funds in dividend section) says Verify.",
+"wrap": 1
+},
+"F6": {
+"v": "Survey row 41; Parameters PA; map",
+"wrap": 1
+},
+"G6": {
+"v": "40 P.S. \u00a7\u00a7 991.1405, 459.8 \u2013 official text not located",
+"wrap": 1
+},
+"H6": {
+"v": "Verified 6 Dec 2026 on palegis.us (unconsolidated Insurance Company Law of 1921): \u00a7 1405(b) test and \u00a7 337.8 unassigned-funds rule match the Survey. Not in Title 40 Pa.C.S.",
+"wrap": 1
+},
+"A7": {
+"v": true
+},
+"B7": {
+"v": 6
+},
+"C7": {
+"v": "Colorado",
+"wrap": 1
+},
+"D7": {
+"v": "Statute research"
+},
+"E7": {
+"v": "Whether any earned-surplus restriction applies to stock insurers, including whether \u00a7 10-12-409's earned-surplus rule reaches them.",
+"wrap": 1
+},
+"F7": {
+"v": "Survey row 7 (O\u2013S, Q says verify scope); map",
+"wrap": 1
+},
+"G7": {
+"v": "C.R.S. \u00a7\u00a7 10-3-204, 10-12-409",
+"wrap": 1
+},
+"H7": {
+"v": "Verified 6 Dec 2026: no earned-surplus rule for stock insurers. \u00a7 10-12-409's earned-surplus rule is in Article 12 (Mutual Insurance) and applies to mutual insurers only.",
+"wrap": 1
+},
+"A8": {
+"v": true
+},
+"B8": {
+"v": 7
+},
+"C8": {
+"v": "District of Columbia",
+"wrap": 1
+},
+"D8": {
+"v": "Statute research"
+},
+"E8": {
+"v": "Whether any earned-surplus restriction applies, including whether \u00a7 31-4428 applies to non-life insurers.",
+"wrap": 1
+},
+"F8": {
+"v": "Survey row 10 (O\u2013S); map",
+"wrap": 1
+},
+"G8": {
+"v": "D.C. Code \u00a7 31-4428",
+"wrap": 1
+},
+"H8": {
+"v": "Verified 6 Dec 2026: no 'earned surplus' rule found. \u00a7 31-4428 is an asset test in the Domestic Life Companies chapter.",
+"wrap": 1
+},
+"A9": {
+"v": true
+},
+"B9": {
+"v": 8
+},
+"C9": {
+"v": "New Hampshire",
+"wrap": 1
+},
+"D9": {
+"v": "Statute research"
+},
+"E9": {
+"v": "Whether any earned-surplus restriction applies (scope column says Verify), and the ordinary-dividend notice requirement.",
+"wrap": 1
+},
+"F9": {
+"v": "Survey row 31 (J, Q, S); map",
+"wrap": 1
+},
+"G9": {
+"v": "RSA 401-B:5",
+"wrap": 1
+},
+"H9": {
+"v": "Verified 6 Dec 2026: no 'earned surplus' rule in RSA 401-B:5 or elsewhere in the insurance title searched. Ordinary-dividend notice: 401-B:5 sets none.",
+"wrap": 1
+},
+"A10": {
+"v": true
+},
+"B10": {
+"v": 9
+},
+"C10": {
+"v": "Rhode Island",
+"wrap": 1
+},
+"D10": {
+"v": "Statute research"
+},
+"E10": {
+"v": "Whether any earned-surplus restriction applies (scope column says Verify; legacy fire-company rule, \u00a7 27-5-17).",
+"wrap": 1
+},
+"F10": {
+"v": "Survey row 42 (Q, S); map",
+"wrap": 1
+},
+"G10": {
+"v": "R.I. Gen. Laws \u00a7\u00a7 27-35-4, 27-5-17",
+"wrap": 1
+},
+"H10": {
+"v": "Verified 6 Dec 2026: no 'earned surplus' rule. \u00a7 27-35-4 now last amended P.L. 2026, ch. 201 (Survey updated). Ordinary dividends need no notice under \u00a7 27-35-4.",
+"wrap": 1
+},
+"A11": {
+"v": true
+},
+"B11": {
+"v": 10
+},
+"C11": {
+"v": "Illinois",
+"wrap": 1
+},
+"D11": {
+"v": "Statute research"
+},
+"E11": {
+"v": "Column H says '\u00a7 27 restrictions apply \u2013 verify': confirm how \u00a7 27 interacts with the dividend test.",
+"wrap": 1
+},
+"F11": {
+"v": "Survey row 15 (H)",
+"wrap": 1
+},
+"G11": {
+"v": "215 ILCS 5/27",
+"wrap": 1
+},
+"H11": {
+"v": "Verified 6 Dec 2026 on ilga.gov: \u00a7 27 is a separate, cumulative limit \u2013 earned surplus excl. unrealized appreciation, no dividend below \u00a7 13 minimum surplus, and must also comply with \u00a7 131.20a. Calculator already caps at UF less unrealized gains.",
+"wrap": 1
+},
+"A12": {
+"v": true
+},
+"B12": {
+"v": 11
+},
+"C12": {
+"v": "Michigan",
+"wrap": 1
+},
+"D12": {
+"v": "Statute research"
+},
+"E12": {
+"v": "Extraordinary approval period recorded as '30 days (verify)'.",
+"wrap": 1
+},
+"F12": {
+"v": "Survey row 24 (I)",
+"wrap": 1
+},
+"G12": {
+"v": "MCL 500.1343",
+"wrap": 1
+},
+"H12": {
+"v": "Verified 6 Dec 2026 on legislature.mi.gov: 30 days after notice unless approved earlier. Also found that earned surplus excludes unrealized gains \u2013 MI moved out of item 15's group; Calculator cap changed to UF_XUG.",
+"wrap": 1
+},
+"A13": {
+"v": true
+},
+"B13": {
+"v": 12
+},
+"C13": {
+"v": "Minnesota",
+"wrap": 1
+},
+"D13": {
+"v": "Statute research"
+},
+"E13": {
+"v": "Earned-surplus definition: current text (unassigned funds at end of preceding quarter) vs older text (less 25% of unrealized gains).",
+"wrap": 1
+},
+"F13": {
+"v": "Survey row 25 (P); Parameters MN cap",
+"wrap": 1
+},
+"G13": {
+"v": "Minn. Stat. \u00a7 60D.20 subd. 2",
+"wrap": 1
+},
+"H13": {
+"v": "Verified 6 Dec 2026 on revisor.mn.gov: earned surplus = unassigned funds per statutory accounting; no 25% haircut in current text.",
+"wrap": 1
+},
+"A14": {
+"v": true
+},
+"B14": {
+"v": 13
+},
+"C14": {
+"v": "Oklahoma",
+"wrap": 1
+},
+"D14": {
+"v": "Statute research"
+},
+"E14": {
+"v": "Ordinary-dividend notice requirement recorded as 'Verify'.",
+"wrap": 1
+},
+"F14": {
+"v": "Survey row 39 (J)",
+"wrap": 1
+},
+"G14": {
+"v": "36 O.S. \u00a7 1636",
+"wrap": 1
+},
+"H14": {
+"v": "Checked 6 Dec 2026 on OSCN: \u00a7 1636 has no ordinary-dividend notice; \u00a7 1635 (amended 2025) requires reporting all dividends after declaration but says 2 business days in one clause and 15 business days in subsection E. Report early (within 2) to be safe.",
+"wrap": 1
+},
+"A15": {
+"v": true
+},
+"B15": {
+"v": 14
+},
+"C15": {
+"v": "South Carolina",
+"wrap": 1
+},
+"D15": {
+"v": "Statute research"
+},
+"E15": {
+"v": "Ordinary-dividend notice: '\u00a7 38-21-170 \u2013 verify'.",
+"wrap": 1
+},
+"F15": {
+"v": "Survey row 43 (J)",
+"wrap": 1
+},
+"G15": {
+"v": "S.C. Code \u00a7 38-21-170",
+"wrap": 1
+},
+"H15": {
+"v": "Verified 6 Dec 2026 on scstatehouse.gov: \u00a7 38-21-170(A) \u2013 report within 5 business days of declaration and at least 15 days before payment.",
+"wrap": 1
+},
+"A16": {
+"v": true
+},
+"B16": {
+"v": 15
+},
+"C16": {
+"v": "ID, IA, MA, MN, MO, TN",
+"wrap": 1
+},
+"D16": {
+"v": "Calculator assumption"
+},
+"E16": {
+"v": "Map group 'Earned surplus': statutes don't say how unrealized gains are treated. Calculator caps at full unassigned funds (the generous reading) \u2013 confirm or change to exclude unrealized gains.",
+"wrap": 1
+},
+"F16": {
+"v": "Parameters cap codes (UF); map group",
+"wrap": 1
+},
+"G16": {
+"v": "Each state's source-of-funds citation (Survey R)",
+"wrap": 1
+},
+"H16": {
+"v": "Checked 6 Dec 2026. ND excludes unrealized gains (\u00a7 26.1-10-05.1) \u2013 cap UF_XUG. ID, IA, MA, MN, TN define earned surplus by the annual-statement unassigned funds (or surplus less contributed surplus), which include unrealized gains \u2013 moved to 'incl. unrealized gains'. MO undefined \u2013 only state left in 'Earned surplus'. Calculator's full-unassigned-funds cap kept.",
+"wrap": 1
+},
+"A17": {
+"v": true
+},
+"B17": {
+"v": 16
+},
+"C17": {
+"v": "Alaska",
+"wrap": 1
+},
+"D17": {
+"v": "Calculator assumption"
+},
+"E17": {
+"v": "Possible mismatch: Survey says the non-life carryforward uses net income, but the Calculator builds it from net investment income (the base test's measure).",
+"wrap": 1
+},
+"F17": {
+"v": "Survey row 3 (F, G); Parameters AK",
+"wrap": 1
+},
+"G17": {
+"v": "AS 21.22.100",
+"wrap": 1
+},
+"H17": {
+"v": "Fixed 6 Dec 2026. AS 21.22.100(b): base test = prior-year NII (P&C); carryforward = net income of years -2 and -3 excl. realized gains, less dividends in years -1 and -2. Calculator now uses code NII_CFNI for Alaska P&C.",
+"wrap": 1
+},
+"A18": {
+"v": true
+},
+"B18": {
+"v": 17
+},
+"C18": {
+"v": "New York (P&C)",
+"wrap": 1
+},
+"D18": {
+"v": "Calculator assumption"
+},
+"E18": {
+"v": "Adjusted net investment income is approximated as prior-year NII + (NII of years \u22122 and \u22123 less dividends in years \u22121 and \u22122). Statute uses the period 36 to 12 months before declaration.",
+"wrap": 1
+},
+"F18": {
+"v": "Parameters NY; Calculator rows 36\u201340",
+"wrap": 1
+},
+"G18": {
+"v": "N.Y. Ins. Law \u00a7 4105",
+"wrap": 1
+},
+"H18": {
+"v": "Fixed 6 Dec 2026 (\u00a7 4105(a), text dated 2014-09-22): the excess NII is measured against dividends paid in the SAME period (36 to 12 months back). Calculator was deducting dividends from years -1 and -2; now years -2 and -3 (code NY). Calendar years remain a proxy for the rolling months.",
+"wrap": 1
+},
+"A19": {
+"v": true
+},
+"B19": {
+"v": 18
+},
+"C19": {
+"v": "New York (Life)",
+"wrap": 1
+},
+"D19": {
+"v": "Calculator assumption"
+},
+"E19": {
+"v": "Calculator uses the greater-of path capped at 30% of surplus (needs notice). Negative prior-year NGFO requiring approval is not modelled.",
+"wrap": 1
+},
+"F19": {
+"v": "Parameters NY life; Calculator row 43",
+"wrap": 1
+},
+"G19": {
+"v": "N.Y. Ins. Law \u00a7 4207",
+"wrap": 1
+},
+"H19": {
+"v": "Fixed 6 Dec 2026 (\u00a7 4207(a), text dated 2016-02-19): Calculator now takes the better of the greater-of path (30% cap, earned-surplus cap, blocked after a negative NGFO year) and the lesser-of path (no notice). Assumes the lesser-of path is not limited to earned surplus \u2013 confirm.",
+"wrap": 1
+},
+"A20": {
+"v": true
+},
+"B20": {
+"v": 19
+},
+"C20": {
+"v": "Florida",
+"wrap": 1
+},
+"D20": {
+"v": "Calculator assumption"
+},
+"E20": {
+"v": "115% required-surplus safe harbor not modelled. Confirm life test (a) has no carryforward and test (c) for life uses NGFO + 2-yr carryforward.",
+"wrap": 1
+},
+"F20": {
+"v": "Parameters FL; Calculator rows 41\u201343",
+"wrap": 1
+},
+"G20": {
+"v": "Fla. Stat. \u00a7 628.371(2)\u2013(3)",
+"wrap": 1
+},
+"H20": {
+"v": "Verified 6 Dec 2026 and safe harbor added (E9:E11 inputs, E44). Tests (a)-(c) match the statute.",
+"wrap": 1
+},
+"A21": {
+"v": true
+},
+"B21": {
+"v": 20
+},
+"C21": {
+"v": "Maryland",
+"wrap": 1
+},
+"D21": {
+"v": "Calculator assumption"
+},
+"E21": {
+"v": "Ordinary capacity not capped (earned-surplus rule covers non-life extraordinary dividends only). 3-yr NII carryforward modelled as years \u22122 to \u22124 less dividends in years \u22121 to \u22123.",
+"wrap": 1
+},
+"F21": {
+"v": "Parameters MD",
+"wrap": 1
+},
+"G21": {
+"v": "Md. Code, Ins. \u00a7 7-706",
+"wrap": 1
+},
+"H21": {
+"v": "Verified 7 Dec 2026 on mgaleg.maryland.gov (\u00a7 7-706): lesser-of test (10% of surplus or NGFO for life / NII for non-life). Non-life carryforward = NII of the 3 years before the prior year (years \u22122 to \u22124), less dividends paid in the preceding 3 years (years \u22121 to \u22123) \u2013 matches the Calculator, though the statute's wording of the two windows is loose. The earned-surplus rule (d) covers non-life extraordinary dividends only, so ordinary capacity is not capped. No change.",
+"wrap": 1
+},
+"A22": {
+"v": true
+},
+"B22": {
+"v": 21
+},
+"C22": {
+"v": "Louisiana",
+"wrap": 1
+},
+"D22": {
+"v": "Calculator assumption"
+},
+"E22": {
+"v": "Cap approximated as surplus less 115% of capital; the waiver when capital + surplus \u2265 2\u00d7 minimum is not modelled.",
+"wrap": 1
+},
+"F22": {
+"v": "Parameters LA (LA_CAP)",
+"wrap": 1
+},
+"G22": {
+"v": "La. R.S. 22:86",
+"wrap": 1
+},
+"H22": {
+"v": "Verified 6 Dec 2026 (R.S. 22:86) and remodelled: cap = surplus less capital stock, initial minimum surplus and 15% of capital; waived at 2x the Code minimum (inputs E12:E13).",
+"wrap": 1
+},
+"A23": {
+"v": true
+},
+"B23": {
+"v": 22
+},
+"C23": {
+"v": "Mississippi",
+"wrap": 1
+},
+"D23": {
+"v": "Calculator assumption"
+},
+"E23": {
+"v": "Actual net surplus' approximated as surplus less capital.",
+"wrap": 1
+},
+"F23": {
+"v": "Parameters MS (NET_SURPLUS)",
+"wrap": 1
+},
+"G23": {
+"v": "Miss. Code \u00a7 83-19-65",
+"wrap": 1
+},
+"H23": {
+"v": "Checked 6 Dec 2026. 'Net surplus' is used only in \u00a7 83-19-65 and never defined; cap set to unassigned funds less unrealized gains (modelling choice). Found a conflict: \u00a7 83-6-21(7) (2025) vs \u00a7 83-6-25 (2001); sheet follows \u00a7 83-6-21(7): 30 days, non-life carryforward only.",
+"wrap": 1
+},
+"A24": {
+"v": true
+},
+"B24": {
+"v": 23
+},
+"C24": {
+"v": "Wisconsin",
+"wrap": 1
+},
+"D24": {
+"v": "Calculator assumption"
+},
+"E24": {
+"v": "Non-life 3-year alternative approximated as 3-yr net income less realized gains less dividends paid in years \u22121 and \u22122; statute says dividends paid in the first 2 of the 3 years.",
+"wrap": 1
+},
+"F24": {
+"v": "Parameters WI (WI3); Calculator row 40",
+"wrap": 1
+},
+"G24": {
+"v": "Wis. Stat. \u00a7 600.03(19)",
+"wrap": 1
+},
+"H24": {
+"v": "Fixed 6 Dec 2026 (s. 600.03(19)): dividends deducted are those paid in the FIRST 2 of the preceding 3 years (years -3 and -2), not years -1 and -2.",
+"wrap": 1
+},
+"A25": {
+"v": true
+},
+"B25": {
+"v": 24
+},
+"C25": {
+"v": "South Dakota",
+"wrap": 1
+},
+"D25": {
+"v": "Calculator assumption"
+},
+"E25": {
+"v": "Income test adds realized gains up to 20% of net unrealized gains (using the unrealized gains input). Confirm the base for the 20%.",
+"wrap": 1
+},
+"F25": {
+"v": "Parameters SD; Calculator row 36",
+"wrap": 1
+},
+"G25": {
+"v": "SDCL \u00a7 58-5A-35",
+"wrap": 1
+},
+"H25": {
+"v": "Verified 6 Dec 2026: applies to life and non-life. Base for the 20% set to the change in net unrealized gains (modelling choice). Life now uses code SDL.",
+"wrap": 1
+},
+"A26": {
+"v": true
+},
+"B26": {
+"v": 25
+},
+"C26": {
+"v": "Texas",
+"wrap": 1
+},
+"D26": {
+"v": "Calculator assumption"
+},
+"E26": {
+"v": "20% of surplus for title insurers not modelled; 'surplus profits' treated as unassigned funds.",
+"wrap": 1
+},
+"F26": {
+"v": "Parameters TX",
+"wrap": 1
+},
+"G26": {
+"v": "Tex. Ins. Code \u00a7\u00a7 823.107, 403.001, 403.053",
+"wrap": 1
+},
+"H26": {
+"v": "Verified 6 Dec 2026: title 20% confirmed but not modelled (modelling choice); surplus profits = full unassigned funds (modelling choice).",
+"wrap": 1
+},
+"A27": {
+"v": true
+},
+"B27": {
+"v": 26
+},
+"C27": {
+"v": "Oregon",
+"wrap": 1
+},
+"D27": {
+"v": "Calculator assumption"
+},
+"E27": {
+"v": "Statute uses 10% of capital AND surplus; Calculator uses surplus as regards policyholders (which includes capital). Confirm they match.",
+"wrap": 1
+},
+"F27": {
+"v": "Parameters OR",
+"wrap": 1
+},
+"G27": {
+"v": "ORS 732.576",
+"wrap": 1
+},
+"H27": {
+"v": "Verified 6 Dec 2026 (ORS 732.576): 'combined capital and surplus' = surplus as regards policyholders. Also fixed: P&C carryforward now excludes realized gains (code NI_CFX).",
+"wrap": 1
+},
+"A28": {
+"v": true
+},
+"B28": {
+"v": 27
+},
+"C28": {
+"v": "Utah",
+"wrap": 1
+},
+"D28": {
+"v": "Calculator assumption"
+},
+"E28": {
+"v": "Cap = total adjusted capital less company-action-level RBC (2 \u00d7 ACL). The 'except from excess surplus' clause is not modelled.",
+"wrap": 1
+},
+"F28": {
+"v": "Parameters UT (RBC)",
+"wrap": 1
+},
+"G28": {
+"v": "Utah Code \u00a7 31A-5-418",
+"wrap": 1
+},
+"H28": {
+"v": "Verified 6 Dec 2026 and added: income cap with excess-surplus exception (31A-1-301), company-action RBC = 2 x ACL (31A-17-601). Input E14.",
+"wrap": 1
+},
+"A29": {
+"v": true
+},
+"B29": {
+"v": 28
+},
+"C29": {
+"v": "Vermont (Life)",
+"wrap": 1
+},
+"D29": {
+"v": "Calculator assumption"
+},
+"E29": {
+"v": "Greater-of allowed only up to unassigned funds; otherwise lesser-of.",
+"wrap": 1
+},
+"F29": {
+"v": "Parameters VT life",
+"wrap": 1
+},
+"G29": {
+"v": "8 V.S.A. \u00a7 3685(c)(3)",
+"wrap": 1
+},
+"H29": {
+"v": "Verified 6 Dec 2026 (8 V.S.A. \u00a7 3685(c)(3)): life insurers may exclude dividends paid only from unassigned surplus up to the greater-of amount, with notice. Matches the Calculator. No change.",
+"wrap": 1
+},
+"A30": {
+"v": true
+},
+"B30": {
+"v": 29
+},
+"C30": {
+"v": "Missouri",
+"wrap": 1
+},
+"D30": {
+"v": "Calculator assumption"
+},
+"E30": {
+"v": "Only life and P&C modelled (greater-of). Title and other insurers (lesser-of, net investment income) not covered.",
+"wrap": 1
+},
+"F30": {
+"v": "Parameters MO",
+"wrap": 1
+},
+"G30": {
+"v": "RSMo \u00a7 382.210",
+"wrap": 1
+},
+"H30": {
+"v": "Verified 6 Dec 2026 (\u00a7 382.210): title (greater-of, NII) and other insurers (lesser-of, NII) left out by choice \u2013 Calculator covers P&C and Life only.",
+"wrap": 1
+},
+"A31": {
+"v": true
+},
+"B31": {
+"v": 30
+},
+"C31": {
+"v": "AZ, CA, CT, IL, IN, KY, MA, OH, PA, TX",
+"wrap": 1
+},
+"D31": {
+"v": "Calculator assumption"
+},
+"E31": {
+"v": "Statute doesn't say realized gains are excluded, so the Calculator keeps them in net income. Confirm for each state.",
+"wrap": 1
+},
+"F31": {
+"v": "Parameters income codes (NI); Survey column F",
+"wrap": 1
+},
+"G31": {
+"v": "Each state's dividend statute",
+"wrap": 1
+},
+"H31": {
+"v": "Verified 6 Dec 2026 on each official site: AZ, CA, CT, IL, IN, KY, MA, OH, TX (and PA) all use plain net income for non-life with no realized-gains exclusion. Calculator (code NI) is correct; no change.",
+"wrap": 1
+}
+},
+"widths": {
+"A": 7.0,
+"C": 18.75,
+"D": 21.25,
+"E": 47.5,
+"F": 27.5,
+"H": 32.5
+},
+"freeze": "A2",
+"dv": [
+{
+"sqref": "D2:D31",
+"formula1": "'Dropdown options'!$D$1:$D$2"
+}
+],
+"merges": []
+},
+"P&C batch": {
+"cells": {
+"A1": {
+"v": "P&C insurers \u2013 ordinary dividend capacity (batch)",
+"b": 1
+},
+"A2": {
+"v": "One insurer per row. Paste inputs into columns A\u2013AF from row 11 down (rows 5\u20139 are left free for data-pull formulas). Domicile: 2-letter code or full state name. Leave unknown inputs blank. Year \u22121 = prior calendar year. Rules come from the Parameters tab. Final result: column AZ, the ordinary dividend payable without regulator approval. This workbook holds 3,000 rows (11\u20133010)."
+},
+"A3": {
+"v": "Insurers"
+},
+"B3": {
+"v": "=COUNTA(A11:A3010)",
+"nf": "#,##0",
+"b": 1
+},
+"C3": {
+"v": "Total ordinary dividend capacity (no approval needed)"
+},
+"D3": {
+"v": "=SUM(AZ11:AZ3010)",
+"nf": "$#,##0;-$#,##0",
+"b": 1
+},
+"E3": {
+"v": "Unrecognised domicile"
+},
+"F3": {
+"v": "=COUNTIF(AG11:AG3010,\"Unknown\")",
+"nf": "#,##0",
+"b": 1
+},
+"H3": {
+"v": null,
+"nf": "#,##0",
+"b": 1
+},
+"A4": {
+"v": "INPUTS \u2013 paste your data here (columns A\u2013AF)",
+"b": 1
+},
+"AG4": {
+"v": "RESULTS \u2013 calculated, don't overwrite (columns AG\u2013BA). Final result: column AZ",
+"b": 1
+},
+"A5": {
+"v": null,
+"b": 1
+},
+"AG5": {
+"v": null,
+"b": 1
+},
+"A6": {
+"v": null,
+"b": 1
+},
+"AG6": {
+"v": null,
+"b": 1
+},
+"A7": {
+"v": null,
+"b": 1
+},
+"AG7": {
+"v": null,
+"b": 1
+},
+"A8": {
+"v": null,
+"b": 1
+},
+"AG8": {
+"v": null,
+"b": 1
+},
+"A9": {
+"v": null,
+"b": 1
+},
+"AG9": {
+"v": null,
+"b": 1
+},
+"A10": {
+"v": "Company",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"B10": {
+"v": "NAIC code",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"C10": {
+"v": "Domicile",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"D10": {
+"v": "Surplus as regards policyholders (prior Dec 31)",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"E10": {
+"v": "Capital stock",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"F10": {
+"v": "Unassigned funds",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"G10": {
+"v": "Net unrealized gains in unassigned funds",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"H10": {
+"v": "Change in net unrealized gains (prior year)",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"I10": {
+"v": "Total adjusted capital (UT)",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"J10": {
+"v": "ACL RBC (UT)",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"K10": {
+"v": "Dividends paid, preceding 12 months",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"L10": {
+"v": "Net income \u22121",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"M10": {
+"v": "Net income \u22122",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"N10": {
+"v": "Net income \u22123",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"O10": {
+"v": "Net income \u22124",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"P10": {
+"v": "Realized capital gains \u22121",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"Q10": {
+"v": "Realized capital gains \u22122",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"R10": {
+"v": "Realized capital gains \u22123",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"S10": {
+"v": "Realized capital gains \u22124",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"T10": {
+"v": "Net investment income \u22121",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"U10": {
+"v": "Net investment income \u22122",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"V10": {
+"v": "Net investment income \u22123",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"W10": {
+"v": "Net investment income \u22124",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"X10": {
+"v": "Stockholder dividends paid \u22121",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"Y10": {
+"v": "Stockholder dividends paid \u22122",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"Z10": {
+"v": "Stockholder dividends paid \u22123",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"AA10": {
+"v": "FL: net operating profit + realized gains \u22121",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"AB10": {
+"v": "FL: surplus from realized profits and gains",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"AC10": {
+"v": "FL: minimum required statutory surplus",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"AD10": {
+"v": "LA: initial minimum surplus",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"AE10": {
+"v": "LA: minimum capital + surplus required",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"AF10": {
+"v": "UT: minimum capital / permanent surplus",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"AG10": {
+"v": "State code",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AH10": {
+"v": "Parameters row",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AI10": {
+"v": "Test rule",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AJ10": {
+"v": "% of surplus",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AK10": {
+"v": "Income code",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AL10": {
+"v": "Carryforward",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AM10": {
+"v": "Cap rule",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AN10": {
+"v": "Income measure \u22121",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AO10": {
+"v": "Income measure \u22122",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AP10": {
+"v": "Income measure \u22123",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AQ10": {
+"v": "Income measure \u22124",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AR10": {
+"v": "Surplus test",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AS10": {
+"v": "Carryforward amount",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AT10": {
+"v": "Income test",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AU10": {
+"v": "FL tests (a)\u2013(c)",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AV10": {
+"v": "FL safe harbor",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AW10": {
+"v": "Test result",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AX10": {
+"v": "Source-of-funds cap",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AY10": {
+"v": "Ordinary limit (12 months)",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AZ10": {
+"v": "ORDINARY DIVIDEND CAPACITY \u2013 payable without approval (final result)",
+"b": 1,
+"fill": "D7F0DD",
+"wrap": 1
+},
+"BA10": {
+"v": "Notes",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"A11": {
+"v": "Example A \u2013 replace"
+},
+"B11": {
+"v": "00001"
+},
+"C11": {
+"v": "FL"
+},
+"D11": {
+"v": 100000000,
+"nf": "$#,##0;-$#,##0"
+},
+"E11": {
+"v": 5000000,
+"nf": "$#,##0;-$#,##0"
+},
+"F11": {
+"v": 60000000,
+"nf": "$#,##0;-$#,##0"
+},
+"G11": {
+"v": 8000000,
+"nf": "$#,##0;-$#,##0"
+},
+"H11": {
+"v": 2000000,
+"nf": "$#,##0;-$#,##0"
+},
+"I11": {
+"v": 100000000,
+"nf": "$#,##0;-$#,##0"
+},
+"J11": {
+"v": 15000000,
+"nf": "$#,##0;-$#,##0"
+},
+"K11": {
+"v": 0,
+"nf": "$#,##0;-$#,##0"
+},
+"L11": {
+"v": 12000000,
+"nf": "$#,##0;-$#,##0"
+},
+"M11": {
+"v": 10000000,
+"nf": "$#,##0;-$#,##0"
+},
+"N11": {
+"v": 8000000,
+"nf": "$#,##0;-$#,##0"
+},
+"O11": {
+"v": 9000000,
+"nf": "$#,##0;-$#,##0"
+},
+"P11": {
+"v": 2000000,
+"nf": "$#,##0;-$#,##0"
+},
+"Q11": {
+"v": 1000000,
+"nf": "$#,##0;-$#,##0"
+},
+"R11": {
+"v": 500000,
+"nf": "$#,##0;-$#,##0"
+},
+"S11": {
+"v": 1000000,
+"nf": "$#,##0;-$#,##0"
+},
+"T11": {
+"v": 6000000,
+"nf": "$#,##0;-$#,##0"
+},
+"U11": {
+"v": 5500000,
+"nf": "$#,##0;-$#,##0"
+},
+"V11": {
+"v": 5000000,
+"nf": "$#,##0;-$#,##0"
+},
+"W11": {
+"v": 5000000,
+"nf": "$#,##0;-$#,##0"
+},
+"X11": {
+"v": 4000000,
+"nf": "$#,##0;-$#,##0"
+},
+"Y11": {
+"v": 3000000,
+"nf": "$#,##0;-$#,##0"
+},
+"Z11": {
+"v": 3000000,
+"nf": "$#,##0;-$#,##0"
+},
+"AA11": {
+"v": 12000000,
+"nf": "$#,##0;-$#,##0"
+},
+"AB11": {
+"v": 50000000,
+"nf": "$#,##0;-$#,##0"
+},
+"AC11": {
+"v": 20000000,
+"nf": "$#,##0;-$#,##0"
+},
+"AD11": {
+"v": 5000000,
+"nf": "$#,##0;-$#,##0"
+},
+"AE11": {
+"v": 10000000,
+"nf": "$#,##0;-$#,##0"
+},
+"AF11": {
+"v": 10000000,
+"nf": "$#,##0;-$#,##0"
+},
+"AG11": {
+"v": "=IF($C11=\"\",\"\",IFERROR(INDEX('Parameters'!$A$2:$A$52,MATCH(TRIM($C11),'Parameters'!$A$2:$A$52,0)),IFERROR(INDEX('Parameters'!$A$2:$A$52,MATCH(TRIM($C11),'Parameters'!$B$2:$B$52,0)),\"Unknown\")))",
+"fill": "CDE2FB"
+},
+"AH11": {
+"v": "=IFERROR(MATCH($AG11,'Parameters'!$A$2:$A$52,0),\"\")",
+"fill": "CDE2FB"
+},
+"AI11": {
+"v": "=IF($AH11=\"\",\"\",INDEX('Parameters'!$C$2:$C$52,$AH11))",
+"fill": "CDE2FB"
+},
+"AJ11": {
+"v": "=IF($AH11=\"\",\"\",INDEX('Parameters'!$E$2:$E$52,$AH11))",
+"nf": "0%",
+"fill": "CDE2FB"
+},
+"AK11": {
+"v": "=IF($AH11=\"\",\"\",INDEX('Parameters'!$F$2:$F$52,$AH11))",
+"fill": "CDE2FB"
+},
+"AL11": {
+"v": "=IF($AH11=\"\",\"\",INDEX('Parameters'!$H$2:$H$52,$AH11))",
+"fill": "CDE2FB"
+},
+"AM11": {
+"v": "=IF($AH11=\"\",\"\",INDEX('Parameters'!$J$2:$J$52,$AH11))",
+"fill": "CDE2FB"
+},
+"AN11": {
+"v": "=IF($AH11=\"\",\"\",_xlfn.SWITCH($AK11,\"NI\",$L11,\"NI_XRCG\",$L11-$P11,\"NII\",$T11,\"NII_CFNI\",$T11,\"NI_CFX\",$L11,\"WI3\",$L11-$P11,\"SD\",$L11-$P11+MIN(MAX($P11,0),MAX(0,0.2*$H11)),0))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AO11": {
+"v": "=IF($AH11=\"\",\"\",_xlfn.SWITCH($AK11,\"NI\",$M11,\"NI_XRCG\",$M11-$Q11,\"NII\",$U11,\"NII_CFNI\",$M11-$Q11,\"NI_CFX\",$M11-$Q11,\"WI3\",$M11-$Q11,\"SD\",$M11-$Q11+MIN(MAX($Q11,0),MAX(0,0.2*$H11)),0))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AP11": {
+"v": "=IF($AH11=\"\",\"\",_xlfn.SWITCH($AK11,\"NI\",$N11,\"NI_XRCG\",$N11-$R11,\"NII\",$V11,\"NII_CFNI\",$N11-$R11,\"NI_CFX\",$N11-$R11,\"WI3\",$N11-$R11,\"SD\",$N11-$R11+MIN(MAX($R11,0),MAX(0,0.2*$H11)),0))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AQ11": {
+"v": "=IF($AH11=\"\",\"\",_xlfn.SWITCH($AK11,\"NI\",$O11,\"NI_XRCG\",$O11-$S11,\"NII\",$W11,\"NII_CFNI\",$O11-$S11,\"NI_CFX\",$O11-$S11,\"WI3\",$O11-$S11,\"SD\",$O11-$S11+MIN(MAX($S11,0),MAX(0,0.2*$H11)),0))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AR11": {
+"v": "=IF($AH11=\"\",\"\",$AJ11*$D11)",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AS11": {
+"v": "=IF($AH11=\"\",\"\",IF($AL11=2,MAX(0,$AO11+$AP11-$X11-$Y11),IF($AL11=3,MAX(0,$AO11+$AP11+$AQ11-$X11-$Y11-$Z11),IF($AL11=\"NY\",MAX(0,$AO11+$AP11-$Y11-$Z11),0))))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AT11": {
+"v": "=IF($AH11=\"\",\"\",IF($AK11=\"WI3\",MAX($AN11,$AN11+$AO11+$AP11-$Y11-$Z11),$AN11+$AS11))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AU11": {
+"v": "=IF($AI11<>\"FL\",\"\",MAX(MIN($AR11,$AT11),MIN($AR11,MAX(0,$F11-0.25*$G11)),MIN($AR11,$T11+MAX(0,$U11+$V11+$W11-$X11-$Y11-$Z11),MAX(0,$F11-0.25*$G11))))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AV11": {
+"v": "=IF($AI11<>\"FL\",\"\",MAX(0,MIN(MAX(MIN(0.1*$D11,N($AB11)),N($AA11)),$D11-1.15*N($AC11))))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AW11": {
+"v": "=IF($AH11=\"\",\"\",_xlfn.SWITCH($AI11,\"GREATER\",MAX($AR11,$AT11),\"LESSER\",MIN($AR11,$AT11),\"SURPLUS_ONLY\",$AR11,\"FL\",MAX($AU11,$AV11),NA()))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AX11": {
+"v": "=IF($AH11=\"\",\"\",_xlfn.SWITCH($AM11,\"UF\",$F11,\"UF_XUG\",$F11-$G11,\"UF_25\",$F11-0.25*$G11,\"UF_50AVR\",$F11-0.5*$G11,\"LA_CAP\",IF(AND($AE11<>\"\",$D11>=2*$AE11),\"\",$D11-1.15*$E11-N($AD11)),\"NET_SURPLUS\",$D11-$E11,\"RBC\",MIN($I11-2*$J11,MAX($L11,MAX(0,IF($AF11=\"\",$I11-3*$J11,MIN($I11-2.5*$AF11,$I11-3*$J11))))),\"\"))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AY11": {
+"v": "=IF($AH11=\"\",\"\",MAX(0,IF(ISNUMBER($AX11),MIN($AW11,$AX11),$AW11)))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AZ11": {
+"v": "=IF($AH11=\"\",\"\",MAX(0,$AY11-N($K11)))",
+"nf": "$#,##0;-$#,##0",
+"b": 1,
+"fill": "D7F0DD"
+},
+"BA11": {
+"v": "=IF($AG11=\"Unknown\",\"Domicile not recognised\",IF($AH11=\"\",\"\",TRIM(IF(AND($AI11=\"FL\",N($AV11)>N($AU11)),\"FL safe harbor used (10 business days' notice, officer certification). \",\"\")&IF(AND($AM11=\"LA_CAP\",$AE11<>\"\",$D11>=2*N($AE11)),\"LA cushion waived (2x minimum). \",\"\")&IF(AND($AM11=\"RBC\",OR($I11=\"\",$J11=\"\")),\"UT: enter TAC and ACL RBC. \",\"\"))))",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"A12": {
+"v": "Example B \u2013 replace"
+},
+"B12": {
+"v": "00002"
+},
+"C12": {
+"v": "New York"
+},
+"D12": {
+"v": 100000000,
+"nf": "$#,##0;-$#,##0"
+},
+"E12": {
+"v": 5000000,
+"nf": "$#,##0;-$#,##0"
+},
+"F12": {
+"v": 60000000,
+"nf": "$#,##0;-$#,##0"
+},
+"G12": {
+"v": 8000000,
+"nf": "$#,##0;-$#,##0"
+},
+"H12": {
+"v": 2000000,
+"nf": "$#,##0;-$#,##0"
+},
+"K12": {
+"v": 0,
+"nf": "$#,##0;-$#,##0"
+},
+"L12": {
+"v": 12000000,
+"nf": "$#,##0;-$#,##0"
+},
+"M12": {
+"v": 10000000,
+"nf": "$#,##0;-$#,##0"
+},
+"N12": {
+"v": 8000000,
+"nf": "$#,##0;-$#,##0"
+},
+"O12": {
+"v": 9000000,
+"nf": "$#,##0;-$#,##0"
+},
+"P12": {
+"v": 2000000,
+"nf": "$#,##0;-$#,##0"
+},
+"Q12": {
+"v": 1000000,
+"nf": "$#,##0;-$#,##0"
+},
+"R12": {
+"v": 500000,
+"nf": "$#,##0;-$#,##0"
+},
+"S12": {
+"v": 1000000,
+"nf": "$#,##0;-$#,##0"
+},
+"T12": {
+"v": 6000000,
+"nf": "$#,##0;-$#,##0"
+},
+"U12": {
+"v": 5500000,
+"nf": "$#,##0;-$#,##0"
+},
+"V12": {
+"v": 5000000,
+"nf": "$#,##0;-$#,##0"
+},
+"W12": {
+"v": 5000000,
+"nf": "$#,##0;-$#,##0"
+},
+"X12": {
+"v": 4000000,
+"nf": "$#,##0;-$#,##0"
+},
+"Y12": {
+"v": 3000000,
+"nf": "$#,##0;-$#,##0"
+},
+"Z12": {
+"v": 3000000,
+"nf": "$#,##0;-$#,##0"
+},
+"AG12": {
+"v": "=IF($C12=\"\",\"\",IFERROR(INDEX('Parameters'!$A$2:$A$52,MATCH(TRIM($C12),'Parameters'!$A$2:$A$52,0)),IFERROR(INDEX('Parameters'!$A$2:$A$52,MATCH(TRIM($C12),'Parameters'!$B$2:$B$52,0)),\"Unknown\")))",
+"fill": "CDE2FB"
+},
+"AH12": {
+"v": "=IFERROR(MATCH($AG12,'Parameters'!$A$2:$A$52,0),\"\")",
+"fill": "CDE2FB"
+},
+"AI12": {
+"v": "=IF($AH12=\"\",\"\",INDEX('Parameters'!$C$2:$C$52,$AH12))",
+"fill": "CDE2FB"
+},
+"AJ12": {
+"v": "=IF($AH12=\"\",\"\",INDEX('Parameters'!$E$2:$E$52,$AH12))",
+"nf": "0%",
+"fill": "CDE2FB"
+},
+"AK12": {
+"v": "=IF($AH12=\"\",\"\",INDEX('Parameters'!$F$2:$F$52,$AH12))",
+"fill": "CDE2FB"
+},
+"AL12": {
+"v": "=IF($AH12=\"\",\"\",INDEX('Parameters'!$H$2:$H$52,$AH12))",
+"fill": "CDE2FB"
+},
+"AM12": {
+"v": "=IF($AH12=\"\",\"\",INDEX('Parameters'!$J$2:$J$52,$AH12))",
+"fill": "CDE2FB"
+},
+"AN12": {
+"v": "=IF($AH12=\"\",\"\",_xlfn.SWITCH($AK12,\"NI\",$L12,\"NI_XRCG\",$L12-$P12,\"NII\",$T12,\"NII_CFNI\",$T12,\"NI_CFX\",$L12,\"WI3\",$L12-$P12,\"SD\",$L12-$P12+MIN(MAX($P12,0),MAX(0,0.2*$H12)),0))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AO12": {
+"v": "=IF($AH12=\"\",\"\",_xlfn.SWITCH($AK12,\"NI\",$M12,\"NI_XRCG\",$M12-$Q12,\"NII\",$U12,\"NII_CFNI\",$M12-$Q12,\"NI_CFX\",$M12-$Q12,\"WI3\",$M12-$Q12,\"SD\",$M12-$Q12+MIN(MAX($Q12,0),MAX(0,0.2*$H12)),0))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AP12": {
+"v": "=IF($AH12=\"\",\"\",_xlfn.SWITCH($AK12,\"NI\",$N12,\"NI_XRCG\",$N12-$R12,\"NII\",$V12,\"NII_CFNI\",$N12-$R12,\"NI_CFX\",$N12-$R12,\"WI3\",$N12-$R12,\"SD\",$N12-$R12+MIN(MAX($R12,0),MAX(0,0.2*$H12)),0))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AQ12": {
+"v": "=IF($AH12=\"\",\"\",_xlfn.SWITCH($AK12,\"NI\",$O12,\"NI_XRCG\",$O12-$S12,\"NII\",$W12,\"NII_CFNI\",$O12-$S12,\"NI_CFX\",$O12-$S12,\"WI3\",$O12-$S12,\"SD\",$O12-$S12+MIN(MAX($S12,0),MAX(0,0.2*$H12)),0))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AR12": {
+"v": "=IF($AH12=\"\",\"\",$AJ12*$D12)",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AS12": {
+"v": "=IF($AH12=\"\",\"\",IF($AL12=2,MAX(0,$AO12+$AP12-$X12-$Y12),IF($AL12=3,MAX(0,$AO12+$AP12+$AQ12-$X12-$Y12-$Z12),IF($AL12=\"NY\",MAX(0,$AO12+$AP12-$Y12-$Z12),0))))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AT12": {
+"v": "=IF($AH12=\"\",\"\",IF($AK12=\"WI3\",MAX($AN12,$AN12+$AO12+$AP12-$Y12-$Z12),$AN12+$AS12))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AU12": {
+"v": "=IF($AI12<>\"FL\",\"\",MAX(MIN($AR12,$AT12),MIN($AR12,MAX(0,$F12-0.25*$G12)),MIN($AR12,$T12+MAX(0,$U12+$V12+$W12-$X12-$Y12-$Z12),MAX(0,$F12-0.25*$G12))))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AV12": {
+"v": "=IF($AI12<>\"FL\",\"\",MAX(0,MIN(MAX(MIN(0.1*$D12,N($AB12)),N($AA12)),$D12-1.15*N($AC12))))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AW12": {
+"v": "=IF($AH12=\"\",\"\",_xlfn.SWITCH($AI12,\"GREATER\",MAX($AR12,$AT12),\"LESSER\",MIN($AR12,$AT12),\"SURPLUS_ONLY\",$AR12,\"FL\",MAX($AU12,$AV12),NA()))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AX12": {
+"v": "=IF($AH12=\"\",\"\",_xlfn.SWITCH($AM12,\"UF\",$F12,\"UF_XUG\",$F12-$G12,\"UF_25\",$F12-0.25*$G12,\"UF_50AVR\",$F12-0.5*$G12,\"LA_CAP\",IF(AND($AE12<>\"\",$D12>=2*$AE12),\"\",$D12-1.15*$E12-N($AD12)),\"NET_SURPLUS\",$D12-$E12,\"RBC\",MIN($I12-2*$J12,MAX($L12,MAX(0,IF($AF12=\"\",$I12-3*$J12,MIN($I12-2.5*$AF12,$I12-3*$J12))))),\"\"))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AY12": {
+"v": "=IF($AH12=\"\",\"\",MAX(0,IF(ISNUMBER($AX12),MIN($AW12,$AX12),$AW12)))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AZ12": {
+"v": "=IF($AH12=\"\",\"\",MAX(0,$AY12-N($K12)))",
+"nf": "$#,##0;-$#,##0",
+"b": 1,
+"fill": "D7F0DD"
+},
+"BA12": {
+"v": "=IF($AG12=\"Unknown\",\"Domicile not recognised\",IF($AH12=\"\",\"\",TRIM(IF(AND($AI12=\"FL\",N($AV12)>N($AU12)),\"FL safe harbor used (10 business days' notice, officer certification). \",\"\")&IF(AND($AM12=\"LA_CAP\",$AE12<>\"\",$D12>=2*N($AE12)),\"LA cushion waived (2x minimum). \",\"\")&IF(AND($AM12=\"RBC\",OR($I12=\"\",$J12=\"\")),\"UT: enter TAC and ACL RBC. \",\"\"))))",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"A13": {
+"v": "Example C \u2013 replace"
+},
+"B13": {
+"v": "00003"
+},
+"C13": {
+"v": "ut"
+},
+"D13": {
+"v": 100000000,
+"nf": "$#,##0;-$#,##0"
+},
+"E13": {
+"v": 5000000,
+"nf": "$#,##0;-$#,##0"
+},
+"F13": {
+"v": 60000000,
+"nf": "$#,##0;-$#,##0"
+},
+"G13": {
+"v": 8000000,
+"nf": "$#,##0;-$#,##0"
+},
+"H13": {
+"v": 2000000,
+"nf": "$#,##0;-$#,##0"
+},
+"I13": {
+"v": 100000000,
+"nf": "$#,##0;-$#,##0"
+},
+"J13": {
+"v": 15000000,
+"nf": "$#,##0;-$#,##0"
+},
+"K13": {
+"v": 3000000,
+"nf": "$#,##0;-$#,##0"
+},
+"L13": {
+"v": 12000000,
+"nf": "$#,##0;-$#,##0"
+},
+"M13": {
+"v": 10000000,
+"nf": "$#,##0;-$#,##0"
+},
+"N13": {
+"v": 8000000,
+"nf": "$#,##0;-$#,##0"
+},
+"O13": {
+"v": 9000000,
+"nf": "$#,##0;-$#,##0"
+},
+"P13": {
+"v": 2000000,
+"nf": "$#,##0;-$#,##0"
+},
+"Q13": {
+"v": 1000000,
+"nf": "$#,##0;-$#,##0"
+},
+"R13": {
+"v": 500000,
+"nf": "$#,##0;-$#,##0"
+},
+"S13": {
+"v": 1000000,
+"nf": "$#,##0;-$#,##0"
+},
+"T13": {
+"v": 6000000,
+"nf": "$#,##0;-$#,##0"
+},
+"U13": {
+"v": 5500000,
+"nf": "$#,##0;-$#,##0"
+},
+"V13": {
+"v": 5000000,
+"nf": "$#,##0;-$#,##0"
+},
+"W13": {
+"v": 5000000,
+"nf": "$#,##0;-$#,##0"
+},
+"X13": {
+"v": 4000000,
+"nf": "$#,##0;-$#,##0"
+},
+"Y13": {
+"v": 3000000,
+"nf": "$#,##0;-$#,##0"
+},
+"Z13": {
+"v": 3000000,
+"nf": "$#,##0;-$#,##0"
+},
+"AF13": {
+"v": 10000000,
+"nf": "$#,##0;-$#,##0"
+},
+"AG13": {
+"v": "=IF($C13=\"\",\"\",IFERROR(INDEX('Parameters'!$A$2:$A$52,MATCH(TRIM($C13),'Parameters'!$A$2:$A$52,0)),IFERROR(INDEX('Parameters'!$A$2:$A$52,MATCH(TRIM($C13),'Parameters'!$B$2:$B$52,0)),\"Unknown\")))",
+"fill": "CDE2FB"
+},
+"AH13": {
+"v": "=IFERROR(MATCH($AG13,'Parameters'!$A$2:$A$52,0),\"\")",
+"fill": "CDE2FB"
+},
+"AI13": {
+"v": "=IF($AH13=\"\",\"\",INDEX('Parameters'!$C$2:$C$52,$AH13))",
+"fill": "CDE2FB"
+},
+"AJ13": {
+"v": "=IF($AH13=\"\",\"\",INDEX('Parameters'!$E$2:$E$52,$AH13))",
+"nf": "0%",
+"fill": "CDE2FB"
+},
+"AK13": {
+"v": "=IF($AH13=\"\",\"\",INDEX('Parameters'!$F$2:$F$52,$AH13))",
+"fill": "CDE2FB"
+},
+"AL13": {
+"v": "=IF($AH13=\"\",\"\",INDEX('Parameters'!$H$2:$H$52,$AH13))",
+"fill": "CDE2FB"
+},
+"AM13": {
+"v": "=IF($AH13=\"\",\"\",INDEX('Parameters'!$J$2:$J$52,$AH13))",
+"fill": "CDE2FB"
+},
+"AN13": {
+"v": "=IF($AH13=\"\",\"\",_xlfn.SWITCH($AK13,\"NI\",$L13,\"NI_XRCG\",$L13-$P13,\"NII\",$T13,\"NII_CFNI\",$T13,\"NI_CFX\",$L13,\"WI3\",$L13-$P13,\"SD\",$L13-$P13+MIN(MAX($P13,0),MAX(0,0.2*$H13)),0))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AO13": {
+"v": "=IF($AH13=\"\",\"\",_xlfn.SWITCH($AK13,\"NI\",$M13,\"NI_XRCG\",$M13-$Q13,\"NII\",$U13,\"NII_CFNI\",$M13-$Q13,\"NI_CFX\",$M13-$Q13,\"WI3\",$M13-$Q13,\"SD\",$M13-$Q13+MIN(MAX($Q13,0),MAX(0,0.2*$H13)),0))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AP13": {
+"v": "=IF($AH13=\"\",\"\",_xlfn.SWITCH($AK13,\"NI\",$N13,\"NI_XRCG\",$N13-$R13,\"NII\",$V13,\"NII_CFNI\",$N13-$R13,\"NI_CFX\",$N13-$R13,\"WI3\",$N13-$R13,\"SD\",$N13-$R13+MIN(MAX($R13,0),MAX(0,0.2*$H13)),0))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AQ13": {
+"v": "=IF($AH13=\"\",\"\",_xlfn.SWITCH($AK13,\"NI\",$O13,\"NI_XRCG\",$O13-$S13,\"NII\",$W13,\"NII_CFNI\",$O13-$S13,\"NI_CFX\",$O13-$S13,\"WI3\",$O13-$S13,\"SD\",$O13-$S13+MIN(MAX($S13,0),MAX(0,0.2*$H13)),0))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AR13": {
+"v": "=IF($AH13=\"\",\"\",$AJ13*$D13)",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AS13": {
+"v": "=IF($AH13=\"\",\"\",IF($AL13=2,MAX(0,$AO13+$AP13-$X13-$Y13),IF($AL13=3,MAX(0,$AO13+$AP13+$AQ13-$X13-$Y13-$Z13),IF($AL13=\"NY\",MAX(0,$AO13+$AP13-$Y13-$Z13),0))))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AT13": {
+"v": "=IF($AH13=\"\",\"\",IF($AK13=\"WI3\",MAX($AN13,$AN13+$AO13+$AP13-$Y13-$Z13),$AN13+$AS13))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AU13": {
+"v": "=IF($AI13<>\"FL\",\"\",MAX(MIN($AR13,$AT13),MIN($AR13,MAX(0,$F13-0.25*$G13)),MIN($AR13,$T13+MAX(0,$U13+$V13+$W13-$X13-$Y13-$Z13),MAX(0,$F13-0.25*$G13))))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AV13": {
+"v": "=IF($AI13<>\"FL\",\"\",MAX(0,MIN(MAX(MIN(0.1*$D13,N($AB13)),N($AA13)),$D13-1.15*N($AC13))))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AW13": {
+"v": "=IF($AH13=\"\",\"\",_xlfn.SWITCH($AI13,\"GREATER\",MAX($AR13,$AT13),\"LESSER\",MIN($AR13,$AT13),\"SURPLUS_ONLY\",$AR13,\"FL\",MAX($AU13,$AV13),NA()))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AX13": {
+"v": "=IF($AH13=\"\",\"\",_xlfn.SWITCH($AM13,\"UF\",$F13,\"UF_XUG\",$F13-$G13,\"UF_25\",$F13-0.25*$G13,\"UF_50AVR\",$F13-0.5*$G13,\"LA_CAP\",IF(AND($AE13<>\"\",$D13>=2*$AE13),\"\",$D13-1.15*$E13-N($AD13)),\"NET_SURPLUS\",$D13-$E13,\"RBC\",MIN($I13-2*$J13,MAX($L13,MAX(0,IF($AF13=\"\",$I13-3*$J13,MIN($I13-2.5*$AF13,$I13-3*$J13))))),\"\"))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AY13": {
+"v": "=IF($AH13=\"\",\"\",MAX(0,IF(ISNUMBER($AX13),MIN($AW13,$AX13),$AW13)))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AZ13": {
+"v": "=IF($AH13=\"\",\"\",MAX(0,$AY13-N($K13)))",
+"nf": "$#,##0;-$#,##0",
+"b": 1,
+"fill": "D7F0DD"
+},
+"BA13": {
+"v": "=IF($AG13=\"Unknown\",\"Domicile not recognised\",IF($AH13=\"\",\"\",TRIM(IF(AND($AI13=\"FL\",N($AV13)>N($AU13)),\"FL safe harbor used (10 business days' notice, officer certification). \",\"\")&IF(AND($AM13=\"LA_CAP\",$AE13<>\"\",$D13>=2*N($AE13)),\"LA cushion waived (2x minimum). \",\"\")&IF(AND($AM13=\"RBC\",OR($I13=\"\",$J13=\"\")),\"UT: enter TAC and ACL RBC. \",\"\"))))",
+"fill": "CDE2FB",
+"wrap": 1
+}
+},
+"widths": {
+"A": 25.0,
+"B": 11.25,
+"D": 15.0,
+"Z": 15.0,
+"AA": 15.0,
+"AG": 11.875,
+"AH": 11.875,
+"AI": 11.875,
+"AJ": 11.875,
+"AK": 11.875,
+"AL": 11.875,
+"AN": 15.0,
+"AO": 15.0,
+"BA": 45.0,
+"BB": 15.0,
+"BC": 15.0,
+"BD": 45.0
+},
+"freeze": "B11",
+"dv": [],
+"merges": []
+},
+"Life batch": {
+"cells": {
+"A1": {
+"v": "Life insurers \u2013 ordinary dividend capacity (batch)",
+"b": 1
+},
+"A2": {
+"v": "One insurer per row. Paste inputs into columns A\u2013AE from row 11 down (rows 5\u20139 are left free for data-pull formulas). Domicile: 2-letter code or full state name. Leave unknown inputs blank. Year \u22121 = prior calendar year. Rules come from the Parameters tab. Final result: column AZ, the ordinary dividend payable without regulator approval. This workbook holds 1,500 rows (11\u20131510)."
+},
+"A3": {
+"v": "Insurers"
+},
+"B3": {
+"v": "=COUNTA(A11:A1510)",
+"nf": "#,##0",
+"b": 1
+},
+"C3": {
+"v": "Total ordinary dividend capacity (no approval needed)"
+},
+"D3": {
+"v": "=SUM(AZ11:AZ1510)",
+"nf": "$#,##0;-$#,##0",
+"b": 1
+},
+"E3": {
+"v": "Unrecognised domicile"
+},
+"F3": {
+"v": "=COUNTIF(AF11:AF1510,\"Unknown\")",
+"nf": "#,##0",
+"b": 1
+},
+"H3": {
+"v": null,
+"nf": "#,##0",
+"b": 1
+},
+"A4": {
+"v": "INPUTS \u2013 paste your data here (columns A\u2013AE)",
+"b": 1
+},
+"AF4": {
+"v": "RESULTS \u2013 calculated, don't overwrite (columns AF\u2013BA). Final result: column AZ",
+"b": 1
+},
+"A5": {
+"v": null,
+"b": 1
+},
+"AF5": {
+"v": null,
+"b": 1
+},
+"A6": {
+"v": null,
+"b": 1
+},
+"AF6": {
+"v": null,
+"b": 1
+},
+"A7": {
+"v": null,
+"b": 1
+},
+"AF7": {
+"v": null,
+"b": 1
+},
+"A8": {
+"v": null,
+"b": 1
+},
+"AF8": {
+"v": null,
+"b": 1
+},
+"A9": {
+"v": null,
+"b": 1
+},
+"AF9": {
+"v": null,
+"b": 1
+},
+"A10": {
+"v": "Company",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"B10": {
+"v": "NAIC code",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"C10": {
+"v": "Domicile",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"D10": {
+"v": "Surplus as regards policyholders (prior Dec 31)",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"E10": {
+"v": "Capital stock",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"F10": {
+"v": "Unassigned funds",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"G10": {
+"v": "Net unrealized gains in unassigned funds",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"H10": {
+"v": "Change in net unrealized gains (prior year)",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"I10": {
+"v": "AVR \u2013 equity component",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"J10": {
+"v": "Total adjusted capital (UT)",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"K10": {
+"v": "ACL RBC (UT)",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"L10": {
+"v": "Dividends paid, preceding 12 months",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"M10": {
+"v": "NY dividend path",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"N10": {
+"v": "Net income \u22121",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"O10": {
+"v": "Net income \u22122",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"P10": {
+"v": "Net income \u22123",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"Q10": {
+"v": "Realized capital gains \u22121",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"R10": {
+"v": "Realized capital gains \u22122",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"S10": {
+"v": "Realized capital gains \u22123",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"T10": {
+"v": "Net gain from operations \u22121",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"U10": {
+"v": "Net gain from operations \u22122",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"V10": {
+"v": "Net gain from operations \u22123",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"W10": {
+"v": "Stockholder dividends paid \u22121",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"X10": {
+"v": "Stockholder dividends paid \u22122",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"Y10": {
+"v": "Stockholder dividends paid \u22123",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"Z10": {
+"v": "FL: net operating profit + realized gains \u22121",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"AA10": {
+"v": "FL: surplus from realized profits and gains",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"AB10": {
+"v": "FL: minimum required statutory surplus",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"AC10": {
+"v": "LA: initial minimum surplus",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"AD10": {
+"v": "LA: minimum capital + surplus required",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"AE10": {
+"v": "UT: minimum capital / permanent surplus",
+"fill": "F3F3F3",
+"wrap": 1
+},
+"AF10": {
+"v": "State code",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AG10": {
+"v": "Parameters row",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AH10": {
+"v": "Test rule",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AI10": {
+"v": "% of surplus",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AJ10": {
+"v": "Income code",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AK10": {
+"v": "Carryforward",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AL10": {
+"v": "Cap rule",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AM10": {
+"v": "Income measure \u22121",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AN10": {
+"v": "Income measure \u22122",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AO10": {
+"v": "Income measure \u22123",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AP10": {
+"v": "Surplus test",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AQ10": {
+"v": "Carryforward amount",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AR10": {
+"v": "Income test",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AS10": {
+"v": "NY greater-of path",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AT10": {
+"v": "NY lesser-of path",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AU10": {
+"v": "FL tests (a)\u2013(c)",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AV10": {
+"v": "FL safe harbor",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AW10": {
+"v": "Test result",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AX10": {
+"v": "Source-of-funds cap",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AY10": {
+"v": "Ordinary limit (12 months)",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"AZ10": {
+"v": "ORDINARY DIVIDEND CAPACITY \u2013 payable without approval (final result)",
+"b": 1,
+"fill": "D7F0DD",
+"wrap": 1
+},
+"BA10": {
+"v": "Notes",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"A11": {
+"v": "Example D \u2013 replace"
+},
+"B11": {
+"v": "00004"
+},
+"C11": {
+"v": "NY"
+},
+"D11": {
+"v": 100000000,
+"nf": "$#,##0;-$#,##0"
+},
+"E11": {
+"v": 5000000,
+"nf": "$#,##0;-$#,##0"
+},
+"F11": {
+"v": 60000000,
+"nf": "$#,##0;-$#,##0"
+},
+"G11": {
+"v": 8000000,
+"nf": "$#,##0;-$#,##0"
+},
+"H11": {
+"v": 2000000,
+"nf": "$#,##0;-$#,##0"
+},
+"I11": {
+"v": 0,
+"nf": "$#,##0;-$#,##0"
+},
+"L11": {
+"v": 0,
+"nf": "$#,##0;-$#,##0"
+},
+"M11": {
+"v": "Greater-of (notice)"
+},
+"N11": {
+"v": 12000000,
+"nf": "$#,##0;-$#,##0"
+},
+"O11": {
+"v": 10000000,
+"nf": "$#,##0;-$#,##0"
+},
+"P11": {
+"v": 8000000,
+"nf": "$#,##0;-$#,##0"
+},
+"Q11": {
+"v": 2000000,
+"nf": "$#,##0;-$#,##0"
+},
+"R11": {
+"v": 1000000,
+"nf": "$#,##0;-$#,##0"
+},
+"S11": {
+"v": 500000,
+"nf": "$#,##0;-$#,##0"
+},
+"T11": {
+"v": 11000000,
+"nf": "$#,##0;-$#,##0"
+},
+"U11": {
+"v": 9000000,
+"nf": "$#,##0;-$#,##0"
+},
+"V11": {
+"v": 8000000,
+"nf": "$#,##0;-$#,##0"
+},
+"W11": {
+"v": 4000000,
+"nf": "$#,##0;-$#,##0"
+},
+"X11": {
+"v": 3000000,
+"nf": "$#,##0;-$#,##0"
+},
+"Y11": {
+"v": 3000000,
+"nf": "$#,##0;-$#,##0"
+},
+"AF11": {
+"v": "=IF($C11=\"\",\"\",IFERROR(INDEX('Parameters'!$A$2:$A$52,MATCH(TRIM($C11),'Parameters'!$A$2:$A$52,0)),IFERROR(INDEX('Parameters'!$A$2:$A$52,MATCH(TRIM($C11),'Parameters'!$B$2:$B$52,0)),\"Unknown\")))",
+"fill": "CDE2FB"
+},
+"AG11": {
+"v": "=IFERROR(MATCH($AF11,'Parameters'!$A$2:$A$52,0),\"\")",
+"fill": "CDE2FB"
+},
+"AH11": {
+"v": "=IF($AG11=\"\",\"\",INDEX('Parameters'!$D$2:$D$52,$AG11))",
+"fill": "CDE2FB"
+},
+"AI11": {
+"v": "=IF($AG11=\"\",\"\",INDEX('Parameters'!$E$2:$E$52,$AG11))",
+"nf": "0%",
+"fill": "CDE2FB"
+},
+"AJ11": {
+"v": "=IF($AG11=\"\",\"\",INDEX('Parameters'!$G$2:$G$52,$AG11))",
+"fill": "CDE2FB"
+},
+"AK11": {
+"v": "=IF($AG11=\"\",\"\",INDEX('Parameters'!$I$2:$I$52,$AG11))",
+"fill": "CDE2FB"
+},
+"AL11": {
+"v": "=IF($AG11=\"\",\"\",INDEX('Parameters'!$K$2:$K$52,$AG11))",
+"fill": "CDE2FB"
+},
+"AM11": {
+"v": "=IF($AG11=\"\",\"\",_xlfn.SWITCH($AJ11,\"NI\",$N11,\"NI_XRCG\",$N11-$Q11,\"NGFO\",$T11,\"SDL\",$T11+MIN(MAX($Q11,0),MAX(0,0.2*$H11)),0))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AN11": {
+"v": "=IF($AG11=\"\",\"\",_xlfn.SWITCH($AJ11,\"NI\",$O11,\"NI_XRCG\",$O11-$R11,\"NGFO\",$U11,\"SDL\",$U11+MIN(MAX($R11,0),MAX(0,0.2*$H11)),0))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AO11": {
+"v": "=IF($AG11=\"\",\"\",_xlfn.SWITCH($AJ11,\"NI\",$P11,\"NI_XRCG\",$P11-$S11,\"NGFO\",$V11,\"SDL\",$V11+MIN(MAX($S11,0),MAX(0,0.2*$H11)),0))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AP11": {
+"v": "=IF($AG11=\"\",\"\",$AI11*$D11)",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AQ11": {
+"v": "=IF($AG11=\"\",\"\",IF($AK11=2,MAX(0,$AN11+$AO11-$W11-$X11),0))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AR11": {
+"v": "=IF($AG11=\"\",\"\",$AM11+$AQ11)",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AS11": {
+"v": "=IF($AH11<>\"NY_LIFE\",\"\",IF($AR11<0,0,MIN(MAX($AP11,$AR11),0.3*$D11,MAX(0,$F11-0.85*$H11))))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AT11": {
+"v": "=IF($AH11<>\"NY_LIFE\",\"\",MAX(0,MIN($AP11,$AR11)))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AU11": {
+"v": "=IF($AH11<>\"FL\",\"\",MAX(MIN($AP11,$AR11),MIN($AP11,MAX(0,$F11-0.25*$G11)),MIN($AP11,$T11+MAX(0,$U11+$V11-$W11-$X11),MAX(0,$F11-0.25*$G11))))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AV11": {
+"v": "=IF($AH11<>\"FL\",\"\",MAX(0,MIN(MAX(MIN(0.1*$D11,N($AA11)),N($Z11)),$D11-1.15*N($AB11))))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AW11": {
+"v": "=IF($AG11=\"\",\"\",_xlfn.SWITCH($AH11,\"GREATER\",MAX($AP11,$AR11),\"LESSER\",MIN($AP11,$AR11),\"SURPLUS_ONLY\",$AP11,\"NY_LIFE\",IF($M11=\"Lesser-of (no notice)\",$AT11,$AS11),\"VT_LIFE\",MAX(MIN($AP11,$AR11),MIN(MAX($AP11,$AR11),MAX(0,$F11))),\"FL\",MAX($AU11,$AV11),NA()))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AX11": {
+"v": "=IF($AG11=\"\",\"\",_xlfn.SWITCH($AL11,\"UF\",$F11,\"UF_XUG\",$F11-$G11,\"UF_25\",$F11-0.25*$G11,\"UF_85CHG\",$F11-0.85*$H11,\"UF_50AVR\",$F11-0.5*$G11-N($I11),\"LA_CAP\",IF(AND($AD11<>\"\",$D11>=2*$AD11),\"\",$D11-1.15*$E11-N($AC11)),\"NET_SURPLUS\",$D11-$E11,\"RBC\",MIN($J11-2*$K11,MAX($T11,MAX(0,IF($AE11=\"\",$J11-3*$K11,MIN($J11-2.5*$AE11,$J11-3*$K11))))),\"\"))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AY11": {
+"v": "=IF($AG11=\"\",\"\",MAX(0,IF(ISNUMBER($AX11),MIN($AW11,$AX11),$AW11)))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AZ11": {
+"v": "=IF($AG11=\"\",\"\",MAX(0,$AY11-N($L11)))",
+"nf": "$#,##0;-$#,##0",
+"b": 1,
+"fill": "D7F0DD"
+},
+"BA11": {
+"v": "=IF($AF11=\"Unknown\",\"Domicile not recognised\",IF($AG11=\"\",\"\",TRIM(IF($AH11=\"NY_LIFE\",IF($M11=\"Lesser-of (no notice)\",\"NY lesser-of path (no notice). \",IF($AR11<0,\"NY greater-of path blocked after negative NGFO year. \",\"NY greater-of path: report within 5 business days, 10 days before payment. \")),\"\")&IF(AND($AH11=\"FL\",N($AV11)>N($AU11)),\"FL safe harbor used (10 business days' notice, officer certification). \",\"\")&IF(AND($AL11=\"LA_CAP\",$AD11<>\"\",$D11>=2*N($AD11)),\"LA cushion waived (2x minimum). \",\"\")&IF(AND($AL11=\"RBC\",OR($J11=\"\",$K11=\"\")),\"UT: enter TAC and ACL RBC. \",\"\"))))",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"A12": {
+"v": "Example E \u2013 replace"
+},
+"B12": {
+"v": "00005"
+},
+"C12": {
+"v": "Iowa"
+},
+"D12": {
+"v": 100000000,
+"nf": "$#,##0;-$#,##0"
+},
+"E12": {
+"v": 5000000,
+"nf": "$#,##0;-$#,##0"
+},
+"F12": {
+"v": 60000000,
+"nf": "$#,##0;-$#,##0"
+},
+"G12": {
+"v": 8000000,
+"nf": "$#,##0;-$#,##0"
+},
+"H12": {
+"v": 2000000,
+"nf": "$#,##0;-$#,##0"
+},
+"I12": {
+"v": 0,
+"nf": "$#,##0;-$#,##0"
+},
+"L12": {
+"v": 0,
+"nf": "$#,##0;-$#,##0"
+},
+"N12": {
+"v": 12000000,
+"nf": "$#,##0;-$#,##0"
+},
+"O12": {
+"v": 10000000,
+"nf": "$#,##0;-$#,##0"
+},
+"P12": {
+"v": 8000000,
+"nf": "$#,##0;-$#,##0"
+},
+"Q12": {
+"v": 2000000,
+"nf": "$#,##0;-$#,##0"
+},
+"R12": {
+"v": 1000000,
+"nf": "$#,##0;-$#,##0"
+},
+"S12": {
+"v": 500000,
+"nf": "$#,##0;-$#,##0"
+},
+"T12": {
+"v": 11000000,
+"nf": "$#,##0;-$#,##0"
+},
+"U12": {
+"v": 9000000,
+"nf": "$#,##0;-$#,##0"
+},
+"V12": {
+"v": 8000000,
+"nf": "$#,##0;-$#,##0"
+},
+"W12": {
+"v": 4000000,
+"nf": "$#,##0;-$#,##0"
+},
+"X12": {
+"v": 3000000,
+"nf": "$#,##0;-$#,##0"
+},
+"Y12": {
+"v": 3000000,
+"nf": "$#,##0;-$#,##0"
+},
+"AF12": {
+"v": "=IF($C12=\"\",\"\",IFERROR(INDEX('Parameters'!$A$2:$A$52,MATCH(TRIM($C12),'Parameters'!$A$2:$A$52,0)),IFERROR(INDEX('Parameters'!$A$2:$A$52,MATCH(TRIM($C12),'Parameters'!$B$2:$B$52,0)),\"Unknown\")))",
+"fill": "CDE2FB"
+},
+"AG12": {
+"v": "=IFERROR(MATCH($AF12,'Parameters'!$A$2:$A$52,0),\"\")",
+"fill": "CDE2FB"
+},
+"AH12": {
+"v": "=IF($AG12=\"\",\"\",INDEX('Parameters'!$D$2:$D$52,$AG12))",
+"fill": "CDE2FB"
+},
+"AI12": {
+"v": "=IF($AG12=\"\",\"\",INDEX('Parameters'!$E$2:$E$52,$AG12))",
+"nf": "0%",
+"fill": "CDE2FB"
+},
+"AJ12": {
+"v": "=IF($AG12=\"\",\"\",INDEX('Parameters'!$G$2:$G$52,$AG12))",
+"fill": "CDE2FB"
+},
+"AK12": {
+"v": "=IF($AG12=\"\",\"\",INDEX('Parameters'!$I$2:$I$52,$AG12))",
+"fill": "CDE2FB"
+},
+"AL12": {
+"v": "=IF($AG12=\"\",\"\",INDEX('Parameters'!$K$2:$K$52,$AG12))",
+"fill": "CDE2FB"
+},
+"AM12": {
+"v": "=IF($AG12=\"\",\"\",_xlfn.SWITCH($AJ12,\"NI\",$N12,\"NI_XRCG\",$N12-$Q12,\"NGFO\",$T12,\"SDL\",$T12+MIN(MAX($Q12,0),MAX(0,0.2*$H12)),0))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AN12": {
+"v": "=IF($AG12=\"\",\"\",_xlfn.SWITCH($AJ12,\"NI\",$O12,\"NI_XRCG\",$O12-$R12,\"NGFO\",$U12,\"SDL\",$U12+MIN(MAX($R12,0),MAX(0,0.2*$H12)),0))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AO12": {
+"v": "=IF($AG12=\"\",\"\",_xlfn.SWITCH($AJ12,\"NI\",$P12,\"NI_XRCG\",$P12-$S12,\"NGFO\",$V12,\"SDL\",$V12+MIN(MAX($S12,0),MAX(0,0.2*$H12)),0))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AP12": {
+"v": "=IF($AG12=\"\",\"\",$AI12*$D12)",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AQ12": {
+"v": "=IF($AG12=\"\",\"\",IF($AK12=2,MAX(0,$AN12+$AO12-$W12-$X12),0))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AR12": {
+"v": "=IF($AG12=\"\",\"\",$AM12+$AQ12)",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AS12": {
+"v": "=IF($AH12<>\"NY_LIFE\",\"\",IF($AR12<0,0,MIN(MAX($AP12,$AR12),0.3*$D12,MAX(0,$F12-0.85*$H12))))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AT12": {
+"v": "=IF($AH12<>\"NY_LIFE\",\"\",MAX(0,MIN($AP12,$AR12)))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AU12": {
+"v": "=IF($AH12<>\"FL\",\"\",MAX(MIN($AP12,$AR12),MIN($AP12,MAX(0,$F12-0.25*$G12)),MIN($AP12,$T12+MAX(0,$U12+$V12-$W12-$X12),MAX(0,$F12-0.25*$G12))))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AV12": {
+"v": "=IF($AH12<>\"FL\",\"\",MAX(0,MIN(MAX(MIN(0.1*$D12,N($AA12)),N($Z12)),$D12-1.15*N($AB12))))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AW12": {
+"v": "=IF($AG12=\"\",\"\",_xlfn.SWITCH($AH12,\"GREATER\",MAX($AP12,$AR12),\"LESSER\",MIN($AP12,$AR12),\"SURPLUS_ONLY\",$AP12,\"NY_LIFE\",IF($M12=\"Lesser-of (no notice)\",$AT12,$AS12),\"VT_LIFE\",MAX(MIN($AP12,$AR12),MIN(MAX($AP12,$AR12),MAX(0,$F12))),\"FL\",MAX($AU12,$AV12),NA()))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AX12": {
+"v": "=IF($AG12=\"\",\"\",_xlfn.SWITCH($AL12,\"UF\",$F12,\"UF_XUG\",$F12-$G12,\"UF_25\",$F12-0.25*$G12,\"UF_85CHG\",$F12-0.85*$H12,\"UF_50AVR\",$F12-0.5*$G12-N($I12),\"LA_CAP\",IF(AND($AD12<>\"\",$D12>=2*$AD12),\"\",$D12-1.15*$E12-N($AC12)),\"NET_SURPLUS\",$D12-$E12,\"RBC\",MIN($J12-2*$K12,MAX($T12,MAX(0,IF($AE12=\"\",$J12-3*$K12,MIN($J12-2.5*$AE12,$J12-3*$K12))))),\"\"))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AY12": {
+"v": "=IF($AG12=\"\",\"\",MAX(0,IF(ISNUMBER($AX12),MIN($AW12,$AX12),$AW12)))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AZ12": {
+"v": "=IF($AG12=\"\",\"\",MAX(0,$AY12-N($L12)))",
+"nf": "$#,##0;-$#,##0",
+"b": 1,
+"fill": "D7F0DD"
+},
+"BA12": {
+"v": "=IF($AF12=\"Unknown\",\"Domicile not recognised\",IF($AG12=\"\",\"\",TRIM(IF($AH12=\"NY_LIFE\",IF($M12=\"Lesser-of (no notice)\",\"NY lesser-of path (no notice). \",IF($AR12<0,\"NY greater-of path blocked after negative NGFO year. \",\"NY greater-of path: report within 5 business days, 10 days before payment. \")),\"\")&IF(AND($AH12=\"FL\",N($AV12)>N($AU12)),\"FL safe harbor used (10 business days' notice, officer certification). \",\"\")&IF(AND($AL12=\"LA_CAP\",$AD12<>\"\",$D12>=2*N($AD12)),\"LA cushion waived (2x minimum). \",\"\")&IF(AND($AL12=\"RBC\",OR($J12=\"\",$K12=\"\")),\"UT: enter TAC and ACL RBC. \",\"\"))))",
+"fill": "CDE2FB",
+"wrap": 1
+},
+"A13": {
+"v": "Example F \u2013 replace"
+},
+"B13": {
+"v": "00006"
+},
+"C13": {
+"v": "vt"
+},
+"D13": {
+"v": 100000000,
+"nf": "$#,##0;-$#,##0"
+},
+"E13": {
+"v": 5000000,
+"nf": "$#,##0;-$#,##0"
+},
+"F13": {
+"v": 60000000,
+"nf": "$#,##0;-$#,##0"
+},
+"G13": {
+"v": 8000000,
+"nf": "$#,##0;-$#,##0"
+},
+"H13": {
+"v": 2000000,
+"nf": "$#,##0;-$#,##0"
+},
+"I13": {
+"v": 0,
+"nf": "$#,##0;-$#,##0"
+},
+"L13": {
+"v": 0,
+"nf": "$#,##0;-$#,##0"
+},
+"N13": {
+"v": 12000000,
+"nf": "$#,##0;-$#,##0"
+},
+"O13": {
+"v": 10000000,
+"nf": "$#,##0;-$#,##0"
+},
+"P13": {
+"v": 8000000,
+"nf": "$#,##0;-$#,##0"
+},
+"Q13": {
+"v": 2000000,
+"nf": "$#,##0;-$#,##0"
+},
+"R13": {
+"v": 1000000,
+"nf": "$#,##0;-$#,##0"
+},
+"S13": {
+"v": 500000,
+"nf": "$#,##0;-$#,##0"
+},
+"T13": {
+"v": 11000000,
+"nf": "$#,##0;-$#,##0"
+},
+"U13": {
+"v": 9000000,
+"nf": "$#,##0;-$#,##0"
+},
+"V13": {
+"v": 8000000,
+"nf": "$#,##0;-$#,##0"
+},
+"W13": {
+"v": 4000000,
+"nf": "$#,##0;-$#,##0"
+},
+"X13": {
+"v": 3000000,
+"nf": "$#,##0;-$#,##0"
+},
+"Y13": {
+"v": 3000000,
+"nf": "$#,##0;-$#,##0"
+},
+"AF13": {
+"v": "=IF($C13=\"\",\"\",IFERROR(INDEX('Parameters'!$A$2:$A$52,MATCH(TRIM($C13),'Parameters'!$A$2:$A$52,0)),IFERROR(INDEX('Parameters'!$A$2:$A$52,MATCH(TRIM($C13),'Parameters'!$B$2:$B$52,0)),\"Unknown\")))",
+"fill": "CDE2FB"
+},
+"AG13": {
+"v": "=IFERROR(MATCH($AF13,'Parameters'!$A$2:$A$52,0),\"\")",
+"fill": "CDE2FB"
+},
+"AH13": {
+"v": "=IF($AG13=\"\",\"\",INDEX('Parameters'!$D$2:$D$52,$AG13))",
+"fill": "CDE2FB"
+},
+"AI13": {
+"v": "=IF($AG13=\"\",\"\",INDEX('Parameters'!$E$2:$E$52,$AG13))",
+"nf": "0%",
+"fill": "CDE2FB"
+},
+"AJ13": {
+"v": "=IF($AG13=\"\",\"\",INDEX('Parameters'!$G$2:$G$52,$AG13))",
+"fill": "CDE2FB"
+},
+"AK13": {
+"v": "=IF($AG13=\"\",\"\",INDEX('Parameters'!$I$2:$I$52,$AG13))",
+"fill": "CDE2FB"
+},
+"AL13": {
+"v": "=IF($AG13=\"\",\"\",INDEX('Parameters'!$K$2:$K$52,$AG13))",
+"fill": "CDE2FB"
+},
+"AM13": {
+"v": "=IF($AG13=\"\",\"\",_xlfn.SWITCH($AJ13,\"NI\",$N13,\"NI_XRCG\",$N13-$Q13,\"NGFO\",$T13,\"SDL\",$T13+MIN(MAX($Q13,0),MAX(0,0.2*$H13)),0))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AN13": {
+"v": "=IF($AG13=\"\",\"\",_xlfn.SWITCH($AJ13,\"NI\",$O13,\"NI_XRCG\",$O13-$R13,\"NGFO\",$U13,\"SDL\",$U13+MIN(MAX($R13,0),MAX(0,0.2*$H13)),0))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AO13": {
+"v": "=IF($AG13=\"\",\"\",_xlfn.SWITCH($AJ13,\"NI\",$P13,\"NI_XRCG\",$P13-$S13,\"NGFO\",$V13,\"SDL\",$V13+MIN(MAX($S13,0),MAX(0,0.2*$H13)),0))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AP13": {
+"v": "=IF($AG13=\"\",\"\",$AI13*$D13)",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AQ13": {
+"v": "=IF($AG13=\"\",\"\",IF($AK13=2,MAX(0,$AN13+$AO13-$W13-$X13),0))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AR13": {
+"v": "=IF($AG13=\"\",\"\",$AM13+$AQ13)",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AS13": {
+"v": "=IF($AH13<>\"NY_LIFE\",\"\",IF($AR13<0,0,MIN(MAX($AP13,$AR13),0.3*$D13,MAX(0,$F13-0.85*$H13))))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AT13": {
+"v": "=IF($AH13<>\"NY_LIFE\",\"\",MAX(0,MIN($AP13,$AR13)))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AU13": {
+"v": "=IF($AH13<>\"FL\",\"\",MAX(MIN($AP13,$AR13),MIN($AP13,MAX(0,$F13-0.25*$G13)),MIN($AP13,$T13+MAX(0,$U13+$V13-$W13-$X13),MAX(0,$F13-0.25*$G13))))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AV13": {
+"v": "=IF($AH13<>\"FL\",\"\",MAX(0,MIN(MAX(MIN(0.1*$D13,N($AA13)),N($Z13)),$D13-1.15*N($AB13))))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AW13": {
+"v": "=IF($AG13=\"\",\"\",_xlfn.SWITCH($AH13,\"GREATER\",MAX($AP13,$AR13),\"LESSER\",MIN($AP13,$AR13),\"SURPLUS_ONLY\",$AP13,\"NY_LIFE\",IF($M13=\"Lesser-of (no notice)\",$AT13,$AS13),\"VT_LIFE\",MAX(MIN($AP13,$AR13),MIN(MAX($AP13,$AR13),MAX(0,$F13))),\"FL\",MAX($AU13,$AV13),NA()))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AX13": {
+"v": "=IF($AG13=\"\",\"\",_xlfn.SWITCH($AL13,\"UF\",$F13,\"UF_XUG\",$F13-$G13,\"UF_25\",$F13-0.25*$G13,\"UF_85CHG\",$F13-0.85*$H13,\"UF_50AVR\",$F13-0.5*$G13-N($I13),\"LA_CAP\",IF(AND($AD13<>\"\",$D13>=2*$AD13),\"\",$D13-1.15*$E13-N($AC13)),\"NET_SURPLUS\",$D13-$E13,\"RBC\",MIN($J13-2*$K13,MAX($T13,MAX(0,IF($AE13=\"\",$J13-3*$K13,MIN($J13-2.5*$AE13,$J13-3*$K13))))),\"\"))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AY13": {
+"v": "=IF($AG13=\"\",\"\",MAX(0,IF(ISNUMBER($AX13),MIN($AW13,$AX13),$AW13)))",
+"nf": "$#,##0;-$#,##0",
+"fill": "CDE2FB"
+},
+"AZ13": {
+"v": "=IF($AG13=\"\",\"\",MAX(0,$AY13-N($L13)))",
+"nf": "$#,##0;-$#,##0",
+"b": 1,
+"fill": "D7F0DD"
+},
+"BA13": {
+"v": "=IF($AF13=\"Unknown\",\"Domicile not recognised\",IF($AG13=\"\",\"\",TRIM(IF($AH13=\"NY_LIFE\",IF($M13=\"Lesser-of (no notice)\",\"NY lesser-of path (no notice). \",IF($AR13<0,\"NY greater-of path blocked after negative NGFO year. \",\"NY greater-of path: report within 5 business days, 10 days before payment. \")),\"\")&IF(AND($AH13=\"FL\",N($AV13)>N($AU13)),\"FL safe harbor used (10 business days' notice, officer certification). \",\"\")&IF(AND($AL13=\"LA_CAP\",$AD13<>\"\",$D13>=2*N($AD13)),\"LA cushion waived (2x minimum). \",\"\")&IF(AND($AL13=\"RBC\",OR($J13=\"\",$K13=\"\")),\"UT: enter TAC and ACL RBC. \",\"\"))))",
+"fill": "CDE2FB",
+"wrap": 1
+}
+},
+"widths": {
+"A": 25.0,
+"B": 11.25,
+"D": 15.0,
+"M": 21.25,
+"N": 15.0,
+"O": 15.0,
+"Z": 15.0,
+"AA": 15.0,
+"AF": 11.875,
+"AG": 11.875,
+"AH": 11.875,
+"AI": 11.875,
+"AJ": 11.875,
+"AK": 11.875,
+"AM": 15.0,
+"AN": 15.0,
+"BA": 45.0,
+"BB": 15.0,
+"BC": 15.0,
+"BD": 45.0
+},
+"freeze": "B11",
+"dv": [
+{
+"sqref": "M11:M1510",
+"formula1": "'Dropdown options'!$E$1:$E$2"
+}
+],
+"merges": []
+},
+"Dropdown options": {
+"cells": {
+"A1": {
+"v": "Greater-of (notice)",
+"fill": "CDE2FB"
+},
+"B1": {
+"v": "P&C",
+"fill": "CDE2FB"
+},
+"C1": {
+"v": "Alabama"
+},
+"D1": {
+"v": "Statute research",
+"fill": "CDE2FB"
+},
+"E1": {
+"v": "Greater-of (notice)",
+"fill": "CDE2FB"
+},
+"A2": {
+"v": "Lesser-of (no notice)",
+"fill": "BFEBDB"
+},
+"B2": {
+"v": "Life",
+"fill": "CAEAC7"
+},
+"C2": {
+"v": "Alaska"
+},
+"D2": {
+"v": "Calculator assumption",
+"fill": "F7D8CB"
+},
+"E2": {
+"v": "Lesser-of (no notice)",
+"fill": "BFEBDB"
+},
+"C3": {
+"v": "Arizona"
+},
+"C4": {
+"v": "Arkansas"
+},
+"C5": {
+"v": "California"
+},
+"C6": {
+"v": "Colorado"
+},
+"C7": {
+"v": "Connecticut"
+},
+"C8": {
+"v": "Delaware"
+},
+"C9": {
+"v": "District of Columbia"
+},
+"C10": {
+"v": "Florida"
+},
+"C11": {
+"v": "Georgia"
+},
+"C12": {
+"v": "Hawaii"
+},
+"C13": {
+"v": "Idaho"
+},
+"C14": {
+"v": "Illinois"
+},
+"C15": {
+"v": "Indiana"
+},
+"C16": {
+"v": "Iowa"
+},
+"C17": {
+"v": "Kansas"
+},
+"C18": {
+"v": "Kentucky"
+},
+"C19": {
+"v": "Louisiana"
+},
+"C20": {
+"v": "Maine"
+},
+"C21": {
+"v": "Maryland"
+},
+"C22": {
+"v": "Massachusetts"
+},
+"C23": {
+"v": "Michigan"
+},
+"C24": {
+"v": "Minnesota"
+},
+"C25": {
+"v": "Mississippi"
+},
+"C26": {
+"v": "Missouri"
+},
+"C27": {
+"v": "Montana"
+},
+"C28": {
+"v": "Nebraska"
+},
+"C29": {
+"v": "Nevada"
+},
+"C30": {
+"v": "New Hampshire"
+},
+"C31": {
+"v": "New Jersey"
+},
+"C32": {
+"v": "New Mexico"
+},
+"C33": {
+"v": "New York"
+},
+"C34": {
+"v": "North Carolina"
+},
+"C35": {
+"v": "North Dakota"
+},
+"C36": {
+"v": "Ohio"
+},
+"C37": {
+"v": "Oklahoma"
+},
+"C38": {
+"v": "Oregon"
+},
+"C39": {
+"v": "Pennsylvania"
+},
+"C40": {
+"v": "Rhode Island"
+},
+"C41": {
+"v": "South Carolina"
+},
+"C42": {
+"v": "South Dakota"
+},
+"C43": {
+"v": "Tennessee"
+},
+"C44": {
+"v": "Texas"
+},
+"C45": {
+"v": "Utah"
+},
+"C46": {
+"v": "Vermont"
+},
+"C47": {
+"v": "Virginia"
+},
+"C48": {
+"v": "Washington"
+},
+"C49": {
+"v": "West Virginia"
+},
+"C50": {
+"v": "Wisconsin"
+},
+"C51": {
+"v": "Wyoming"
+}
+},
+"widths": {},
+"freeze": null,
+"dv": [],
+"merges": []
+}
+}

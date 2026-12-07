@@ -1,0 +1,52 @@
+Code,Jurisdiction,Test – P&C,Test – Life,% of surplus,Income – P&C,Income – Life,Carryforward yrs – P&C,Carryforward yrs – Life,Cap rule – P&C,Cap rule – Life,Approval period,Calculator notes
+AL,Alabama,GREATER,GREATER,0.1,NI_XRCG,NGFO,2,0,UF_XUG,UF_XUG,30 days,
+AK,Alaska,LESSER,LESSER,0.1,NII_CFNI,NGFO,2,0,UF_XUG,UF_XUG,30 days,"Verified 6 Dec 2026 (AS 21.22.100(b)): P&C base test uses prior-year net investment income; the 2-year carryforward uses net income less realized gains, less dividends paid. Code NII_CFNI."
+AZ,Arizona,LESSER,LESSER,0.1,NI,NGFO,0,0,UF_XUG,UF_XUG,30 days,
+AR,Arkansas,GREATER,GREATER,0.1,NI_XRCG,NGFO,2,0,UF_XUG,UF_XUG,30 days,
+CA,California,GREATER,GREATER,0.1,NI,NGFO,0,0,UF_XUG,UF_XUG,30 days,
+CO,Colorado,LESSER,LESSER,0.1,NI_XRCG,NGFO,2,0,NONE,NONE,30 days,Verified 6 Dec 2026: no earned-surplus rule for stock insurers (§ 10-12-409 covers mutual insurers only).
+CT,Connecticut,GREATER,GREATER,0.1,NI,NGFO,0,0,UF_25,UF_25,30 days,
+DE,Delaware,GREATER,GREATER,0.1,NI_XRCG,NGFO,0,0,UF,UF,30 days,
+DC,District of Columbia,LESSER,LESSER,0.1,NI_XRCG,NGFO,2,0,NONE,NONE,30 days,Verified 6 Dec 2026: no earned-surplus rule (§ 31-4428 asset test for life companies only).
+FL,Florida,FL,FL,0.1,NI_XRCG,NGFO,2,0,FL_IN_TEST,FL_IN_TEST,Prior approval above limits; safe harbor 10 business days' notice,"Verified 6 Dec 2026. Largest of tests (a)-(c) (life: no carryforward in (a); NGFO + 2-yr in (c)), or the s. 628.371(3) safe harbor if surplus after the dividend stays at least 115% of minimum required surplus (uses the FL inputs in Calculator E9:E11; needs 10 business days' notice and officer certification)."
+GA,Georgia,GREATER,GREATER,0.1,NI_XRCG,NGFO,2,0,UF,UF,30 days,
+HI,Hawaii,LESSER,LESSER,0.1,NI_XRCG,NGFO,2,0,UF_XUG,UF_XUG,30 days,
+ID,Idaho,GREATER,GREATER,0.1,NI_XRCG,NGFO,0,0,UF,UF,30 days,
+IL,Illinois,GREATER,GREATER,0.1,NI,NI,0,0,UF_XUG,UF_XUG,30 days,Uses net income for life insurers too. § 27 verified 6 Dec 2026: earned surplus excl. unrealized appreciation (cap UF_XUG); § 13 minimum-surplus floor not modelled.
+IN,Indiana,GREATER,GREATER,0.1,NI,NGFO,0,0,UF_XUG,UF_XUG,30 days,
+IA,Iowa,GREATER,GREATER,0.1,NI_XRCG,NGFO,0,0,UF,UF,30 days,Earned surplus = surplus less paid-in and contributed surplus; unassigned funds used as a proxy.
+KS,Kansas,GREATER,GREATER,0.1,NI_XRCG,NGFO,2,0,UF,UF,30 days,
+KY,Kentucky,LESSER,LESSER,0.1,NI,NGFO,0,0,UF_XUG,UF_XUG,30 days,
+LA,Louisiana,LESSER,LESSER,0.1,NI_XRCG,NGFO,2,0,LA_CAP,LA_CAP,30 days,Verified 6 Dec 2026 (R.S. 22:86): capital unimpaired and surplus beyond capital stock and initial minimum surplus at least 15% of capital stock; waived when paid-in capital and surplus are at least 2x the Code minimum (uses LA inputs in Calculator E12:E13).
+ME,Maine,GREATER,GREATER,0.1,NI,NGFO,0,0,UF_50AVR,UF_50AVR,60 days,"P&C income includes realized gains. Cap: unassigned funds less 50% of net unrealized gains, less equity AVR."
+MD,Maryland,LESSER,LESSER,0.1,NII,NGFO,3,0,NONE,NONE,Notice 30 days before declaration,"Earned-surplus rule applies only to non-life extraordinary dividends, so ordinary capacity is not capped."
+MA,Massachusetts,GREATER,GREATER,0.1,NI,NGFO,0,0,UF,UF,30 days,
+MI,Michigan,GREATER,GREATER,0.1,NI_XRCG,NGFO,0,0,UF_XUG,UF_XUG,30 days,Verified 6 Dec 2026: earned surplus excludes unrealized capital gains and revaluation; ordinary dividends need a 5-business-day report and a 10-day wait.
+MN,Minnesota,GREATER,GREATER,0.1,NI_XRCG,NGFO,0,0,UF,UF,30 days,Verified 6 Dec 2026: earned surplus = unassigned funds (no haircut on unrealized gains).
+MS,Mississippi,LESSER,LESSER,0.1,NI_XRCG,NGFO,2,0,UF_XUG,UF_XUG,30 days,"Verified 6 Dec 2026. Follows § 83-6-21(7) (amended 2025): 30 days, carryforward for non-life only; conflicts with older § 83-6-25 (45 days, life carryforward). 'Actual net surplus' (§ 83-19-65) is undefined; capped at unassigned funds less unrealized gains (modelling choice)."
+MO,Missouri,GREATER,GREATER,0.1,NI_XRCG,NGFO,0,0,UF,UF,30 days,"Verified 6 Dec 2026: greater-of for life, title and P&C insurers; title and other insurers are not modelled (only P&C and Life). Earned surplus undefined; full unassigned funds used."
+MT,Montana,SURPLUS_ONLY,SURPLUS_ONLY,0.1,NONE,NONE,0,0,UF_XUG,UF_XUG,30 days,Surplus test only; no income test.
+NE,Nebraska,GREATER,GREATER,0.1,NI_XRCG,NGFO,2,0,UF_XUG,UF_XUG,30 days,
+NV,Nevada,LESSER,LESSER,0.1,NI_XRCG,NGFO,2,0,UF,UF,30 days,"Source rule allows realized and unrealized gains, so the cap is unassigned funds."
+NH,New Hampshire,LESSER,LESSER,0.1,NI_XRCG,NGFO,2,0,NONE,NONE,30 days,Verified 6 Dec 2026: no earned-surplus rule.
+NJ,New Jersey,GREATER,GREATER,0.1,NI_XRCG,NGFO,0,0,UF_XUG,UF_XUG,30 days after notice,"Verified 6 Dec 2026 against P.L.2014, c.81. All dividends need 5-business-day report and a 30-day wait before payment (may be shortened to 10 days)."
+NM,New Mexico,LESSER,LESSER,0.1,NI_XRCG,NGFO,2,2,UF_25,UF_25,30 days,"Verified 6 Dec 2026 on NMOneSource: all dividends only from earned surplus, which excludes 25% of unrealized appreciation. Carryforward applies to life/HMOs too."
+NY,New York,LESSER,NY_LIFE,0.1,NII,NGFO,NY,0,UF_XUG,NY_IN_TEST,P&C: prior approval above limit; life: 30 days' notice (lesser-of path: none),"Verified 6 Dec 2026. P&C (§ 4105): lesser of 10% of surplus or adjusted NII; carryforward = NII of years -2 and -3 less dividends paid in those same years (code NY). Life (§ 4207): better of (a) greater-of capped at 30% of surplus and at earned surplus (unassigned funds less 85% of change in unrealized gains), not available after a negative NGFO year, or (b) lesser-of with no notice; can't combine."
+NC,North Carolina,GREATER,GREATER,0.1,NI_XRCG,NGFO,0,0,UF,UF,30 days (verify),Official site blocked; verify.
+ND,North Dakota,LESSER,LESSER,0.1,NI_XRCG,NGFO,2,0,UF_XUG,UF_XUG,30 days,"Verified 6 Dec 2026: § 26.1-10-05.1 excludes unrealized appreciation, revaluation and unrealized profits from dividend surplus."
+OH,Ohio,GREATER,GREATER,0.1,NI,NI,0,0,UF,UF,30 days,Uses net income for life insurers too.
+OK,Oklahoma,GREATER,GREATER,0.1,NI_XRCG,NGFO,2,0,UF_XUG,UF_XUG,30 days,Realized-profits rule also applies to extraordinary dividends.
+OR,Oregon,GREATER,GREATER,0.1,NI_CFX,NGFO,2,0,UF_XUG,UF_XUG,30 days,"Verified 6 Dec 2026 (ORS 732.576): base is 10% of combined capital and surplus (= surplus as regards policyholders on the statement); P&C base uses plain net income, carryforward uses net income less realized gains (code NI_CFX). Earned surplus excludes unrealized gains."
+PA,Pennsylvania,GREATER,GREATER,0.1,NI,NI,0,0,UF,UF,30 days,Verified 6 Dec 2026 on palegis.us: greater of 10% of surplus or net income (realized gains not excluded); dividends only from unassigned funds incl. unrealized gains (§ 337.8).
+RI,Rhode Island,LESSER,LESSER,0.1,NI_XRCG,NGFO,2,0,NONE,NONE,30 days,Verified 6 Dec 2026: no earned-surplus rule.
+SC,South Carolina,GREATER,GREATER,0.1,NI_XRCG,NGFO,0,0,UF_XUG,UF_XUG,15 days,"Greater-of applies to dividends paid from earned surplus, so the result is capped at earned surplus."
+SD,South Dakota,GREATER,GREATER,0.1,SD,SDL,0,0,UF_XUG,UF_XUG,30 days,"Verified 6 Dec 2026 (§ 58-5A-35): net gain from operations and net income include realized gains up to 20% of net unrealized gains; base taken as the change in net unrealized gains during the prior year (Calculator B11) (modelling choice). Life code SDL."
+TN,Tennessee,GREATER,GREATER,0.1,NI_XRCG,NGFO,0,0,UF,UF,30 days,
+TX,Texas,GREATER,GREATER,0.1,NI,NGFO,0,0,UF,UF,Notice 30 days before payment,"Verified 6 Dec 2026. Title insurers (20%, net gain from operations) not modelled. 'Surplus profits' (§ 403.001) treated as full unassigned funds (modelling choice)."
+UT,Utah,LESSER,LESSER,0.1,NI_XRCG,NGFO,2,0,RBC,RBC,30 days,"Verified 6 Dec 2026 (§ 31A-5-418): cap = lower of TAC above company-action RBC (2 x ACL), and the larger of prior-year NGFO/net income or excess surplus (lesser of TAC above 2.5 x minimum capital, or above 3 x ACL). Uses Calculator E14."
+VT,Vermont,LESSER,VT_LIFE,0.1,NI_XRCG,NGFO,2,0,NONE,NONE,30 days,"Life: greater-of allowed only for dividends from unassigned surplus, with notice."
+VA,Virginia,GREATER,GREATER,0.1,NI_XRCG,NGFO,2,0,UF,UF,30 days,
+WA,Washington,LESSER,LESSER,0.1,NI_XRCG,NGFO,2,0,UF_XUG,UF_XUG,30 days,
+WV,West Virginia,LESSER,LESSER,0.1,NI_XRCG,NGFO,2,0,UF_XUG,UF_XUG,30 days,
+WI,Wisconsin,LESSER,LESSER,0.1,WI3,NI_XRCG,0,0,NONE,NONE,30 days' notice before payment,"Verified 6 Dec 2026 (s. 600.03(19)): P&C = greater of prior-year net income less realized gains, or 3-year net income less realized gains less dividends paid in the first 2 of the 3 years (years -3 and -2). Only corporate-law limits on source of funds."
+WY,Wyoming,LESSER,LESSER,0.1,NI_XRCG,NGFO,2,0,UF_XUG,UF_XUG,30 days,

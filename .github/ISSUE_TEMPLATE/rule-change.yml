@@ -1,0 +1,44 @@
+name: Rule change / correction
+description: Report a statute amendment or an error in a state's dividend rule
+title: "[STATE] Rule change: "
+labels: ["rule-change"]
+body:
+  - type: input
+    id: state
+    attributes:
+      label: Jurisdiction
+      placeholder: e.g. Texas
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: What is affected?
+      options:
+        - Dividend test (greater/lesser of, percentage)
+        - Income measure or realized gains treatment
+        - Carryforward
+        - Source-of-funds rule (earned surplus, unassigned funds, realized profits)
+        - Approval period or notice requirement
+        - Citation or link
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change, and why?
+      description: Describe the current entry and the correct rule.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Link to the official statute text
+      description: Official legislature site preferred. Include the section number.
+    validations:
+      required: true
+  - type: input
+    id: effective
+    attributes:
+      label: Effective date of the change (if an amendment)

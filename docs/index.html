@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Insurer Dividend Rules by State - Map</title>
+<style>
+:root{--fg:#1f1e1d;--muted:#6b6a68;--bg:#ffffff;--panel:#faf9f7;--line:#e3e1dc;--tile-text:#ffffff;
+--c0:#2e6fbe;--c1:#d9822b;--c2:#3f9a6b;--c3:#9b59b6;--c4:#c0504d;--c5:#7f8c8d;--radius:8px;
+font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root{--fg:#ecebe8;--muted:#a3a19c;--bg:#1c1b1a;--panel:#262523;--line:#3a3936;--tile-text:#111111;
+--c0:#6ea8f0;--c1:#f0a95e;--c2:#6fcf9c;--c3:#c38ee0;--c4:#ec8784;--c5:#a9b4b5}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg)}
+.dv{max-width:1180px;margin:0 auto;padding:24px 20px 40px;display:flex;flex-direction:column;gap:20px}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:30px;margin:0 0 6px}
+.lede{margin:0;color:var(--muted);max-width:75ch;line-height:1.45}
+.lede b{color:var(--fg);font-variant-numeric:tabular-nums}
+.controls{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
+.ctl{display:flex;align-items:center;gap:8px}
+.ctl-label{font-size:13px;color:var(--muted)}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.seg button{font:inherit;font-size:14px;background:var(--bg);color:var(--fg);border:0;padding:6px 14px;cursor:pointer}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 20px;list-style:none;padding:0;margin:0;font-size:13px}
+.legend li{display:flex;align-items:center;gap:6px}
+.sw{width:12px;height:12px;border-radius:3px;display:inline-block;flex:none}
+.n{font-variant-numeric:tabular-nums;color:var(--muted)}
+.main{display:grid;grid-template-columns:minmax(0,2fr) minmax(260px,1fr);gap:20px;align-items:start}
+@media (max-width:780px){.main{grid-template-columns:minmax(0,1fr)}}
+.map{position:relative}
+.map svg{display:block;max-width:100%;height:auto}
+.tile{cursor:pointer;outline:none}
+.tile:focus-visible rect{stroke:var(--fg)!important;stroke-width:3!important;stroke-dasharray:none!important}
+.tip{position:absolute;pointer-events:none;background:var(--bg);border:1px solid var(--line);box-shadow:0 4px 14px rgba(0,0,0,.15);border-radius:var(--radius);padding:6px 10px;font-size:12px;max-width:240px;z-index:2;display:none}
+.tip div{color:var(--muted)}
+.keys{font-size:12px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 18px;margin:8px 0 0;padding:0;list-style:none}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+.card h2{margin:0;font-size:18px;font-weight:600}
+.card dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 12px;margin:12px 0 0;font-size:13px}
+.card dt{color:var(--muted)}
+.card dd{margin:0;overflow-wrap:anywhere}
+.card a{color:inherit}
+.note{font-size:13px;color:var(--muted);margin:2px 0 0}
+h2.h{margin:0 0 12px;font-size:18px;font-weight:600}
+.groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.group{border-top:3px solid var(--line);padding-top:8px}
+.group h3{margin:0;font-size:15px;font-weight:600}
+.group p{margin:2px 0 8px;font-size:13px;color:var(--muted)}
+.members{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:4px}
+.members button{font:inherit;font-size:12px;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:999px;padding:2px 8px;cursor:pointer}
+.foot{font-size:13px;color:var(--muted)}
+.foot summary{cursor:pointer}
+[hidden]{display:none!important}
+@media print{.controls{display:none}}
+</style>
+</head>
+<body>
+<div class="dv">
+  <header>
+    <h1>Insurer dividend rules by state</h1>
+    <p class="lede" data-view="test">For <span class="typeword"></span> insurers, <b data-cnt="greater"></b> jurisdictions use the greater-of test, <b data-cnt="lesser"></b> the lesser-of test and <b data-cnt="hybrid"></b> a state-specific formula; <b data-cnt="cf"></b> allow a carryforward of earlier years' income.</p>
+    <p class="lede" data-view="sof" hidden><b data-cnt="excl"></b> jurisdictions limit dividends to earned surplus excluding unrealized gains, <b data-cnt="incl"></b> to earned surplus that includes them, <b data-cnt="earned"></b> to earned surplus without saying how unrealized gains are treated, and <b data-cnt="partial"></b> partly adjust for them. <b data-cnt="realized"></b> use realized-net-profits wording, <b data-cnt="other"></b> have another kind of limit and <b data-cnt="none"></b> have none.</p>
+  </header>
+
+  <div class="controls">
+    <div class="ctl"><span class="ctl-label">Group by</span>
+      <div class="seg" role="group" aria-label="Group by"><button type="button" data-set-view="test" aria-pressed="true">Dividend test</button><button type="button" data-set-view="sof" aria-pressed="false">Source of funds</button></div></div>
+    <div class="ctl"><span class="ctl-label">Insurer type</span>
+      <div class="seg" role="group" aria-label="Insurer type"><button type="button" data-set-type="pc" aria-pressed="true">P&amp;C</button><button type="button" data-set-type="life" aria-pressed="false">Life</button></div></div>
+  </div>
+
+  <ul class="legend" id="legend"></ul>
+
+  <div class="main">
+    <div>
+      <div class="map" id="map"><svg id="svg" role="img"></svg><div class="tip" id="tip"></div></div>
+      <ul class="keys">
+        <li>&#x21bb; carryforward allowed for the selected type</li>
+        <li>&#x25cf; rules differ between life and P&amp;C</li>
+        <li>Dashed outline: to verify</li>
+      </ul>
+    </div>
+    <aside class="card">
+      <p class="note" id="card-empty">Select a state on the map, or in the lists below, to see its rules.</p>
+      <div id="card-body" hidden>
+        <h2 id="card-name"></h2>
+        <p class="note">Showing <span class="typeword"></span> rules</p>
+        <dl id="card-dl"></dl>
+      </div>
+    </aside>
+  </div>
+
+  <section>
+    <h2 class="h">States in each group</h2>
+    <div class="groups" id="groups"></div>
+  </section>
+
+  <details class="foot">
+    <summary>About the groups and the data</summary>
+    <p>Statutes verified against official legislature sites, 5&ndash;6 December 2026. New York's P&amp;C (&sect; 4105) and life (&sect; 4207) rules share one tile and change with the insurer-type switch. North Carolina relies on a secondary source because the official site blocks automated access. Mississippi has two conflicting extraordinary-dividend sections; the newer &sect; 83-6-21(7) is followed. Title insurers are not modelled. This is a research summary, not legal advice &mdash; confirm with the domiciliary regulator and counsel. Source and data: see the project repository.</p>
+  </details>
+</div>
+
+<script>
+(function () {
+  var ROWS = [{"code": "AK", "name": "Alaska", "grid_row": 0, "grid_col": 0, "test_life": "lesser", "test_pc": "lesser", "test_label_life": "Lesser of", "test_label_pc": "Lesser of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net investment income", "realized_gains_excluded": "Not stated (excluded in carryforward)", "carryforward_life": false, "carryforward_pc": true, "sof_group": "realized", "sof_detail": "Cash dividends only from surplus derived from realized net profits", "sof_citation": "AS 21.69.490", "approval_period": "30 days", "citation": "AS 21.22.100", "url": "https://www.akleg.gov/basis/statutes.asp#21.22.100", "current_through": "Alaska Statutes 2025", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": "P&C uses net investment income, not net income"}, {"code": "ME", "name": "Maine", "grid_row": 0, "grid_col": 10, "test_life": "greater", "test_pc": "greater", "test_label_life": "Greater of", "test_label_pc": "Greater of", "pct": "10%", "income_life": "Net gain from operations (before realized gains)", "income_pc": "Net gain from operations (incl. realized gains)", "realized_gains_excluded": "Life yes; P&C no", "carryforward_life": false, "carryforward_pc": false, "sof_group": "partial", "sof_detail": "Extraordinary unless paid entirely from unassigned funds (excl. 50% of net unrealized gains)", "sof_citation": "24-A M.R.S. §§ 3416, 222(11-C)", "approval_period": "60 days", "citation": "24-A M.R.S. § 222(11-C)", "url": "https://legislature.maine.gov/statutes/24-A/title24-Asec222.html", "current_through": "Last amended 2017", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": "Realized gains count toward P&C income only"}, {"code": "VT", "name": "Vermont", "grid_row": 1, "grid_col": 9, "test_life": "hybrid", "test_pc": "lesser", "test_label_life": "Lesser of; greater of for dividends paid only from unassigned surplus (with notice)", "test_label_pc": "Lesser of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Yes", "carryforward_life": false, "carryforward_pc": true, "sof_group": "none", "sof_detail": "No general earned-surplus restriction", "sof_citation": "8 V.S.A. § 3685(c)(3)", "approval_period": "30 days", "citation": "8 V.S.A. § 3685(c)", "url": "https://legislature.vermont.gov/statutes/section/08/101/03685", "current_through": "Current (2026 session)", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": "Life insurers have a greater-of exception (2016 Act 70)"}, {"code": "NH", "name": "New Hampshire", "grid_row": 1, "grid_col": 10, "test_life": "lesser", "test_pc": "lesser", "test_label_life": "Lesser of", "test_label_pc": "Lesser of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Yes", "carryforward_life": false, "carryforward_pc": true, "sof_group": "none", "sof_detail": "No earned-surplus rule; only the general surplus-adequacy standard", "sof_citation": "RSA 401-B:5", "approval_period": "30 days", "citation": "RSA 401-B:5", "url": "https://www.gc.nh.gov/rsa/html/XXXVII/401-B/401-B-5.htm", "current_through": "Last amended 2022", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "WA", "name": "Washington", "grid_row": 2, "grid_col": 0, "test_life": "lesser", "test_pc": "lesser", "test_label_life": "Lesser of", "test_label_pc": "Lesser of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Yes", "carryforward_life": false, "carryforward_pc": true, "sof_group": "excl", "sof_detail": "Earned surplus = realized net profits, excludes unrealized gains", "sof_citation": "RCW 48.08.030", "approval_period": "30 days", "citation": "RCW 48.31B.030", "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=48.31B.030", "current_through": "Last amended 2015", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "ID", "name": "Idaho", "grid_row": 2, "grid_col": 1, "test_life": "greater", "test_pc": "greater", "test_label_life": "Greater of", "test_label_pc": "Greater of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Yes", "carryforward_life": false, "carryforward_pc": false, "sof_group": "incl", "sof_detail": "Earned surplus = unassigned funds as reported on the annual statement, which include unrealized gains", "sof_citation": "Idaho Code § 41-3812(2)–(3)", "approval_period": "30 days", "citation": "Idaho Code § 41-3812", "url": "https://legislature.idaho.gov/statutesrules/idstat/Title41/T41CH38/SECT41-3812/", "current_through": "Current", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "MT", "name": "Montana", "grid_row": 2, "grid_col": 2, "test_life": "hybrid", "test_pc": "hybrid", "test_label_life": "10% of surplus only (no income test)", "test_label_pc": "10% of surplus only (no income test)", "pct": "10%", "income_life": "n/a", "income_pc": "n/a", "realized_gains_excluded": "n/a", "carryforward_life": false, "carryforward_pc": false, "sof_group": "realized", "sof_detail": "Cash dividends only from surplus derived from realized net profits", "sof_citation": "Mont. Code § 33-3-422", "approval_period": "30 days", "citation": "Mont. Code § 33-2-1114", "url": "https://mca.legmt.gov/bills/mca/title_0330/chapter_0020/part_0110/section_0140/0330-0020-0110-0140.html", "current_through": "MCA 2025", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "ND", "name": "North Dakota", "grid_row": 2, "grid_col": 3, "test_life": "lesser", "test_pc": "lesser", "test_label_life": "Lesser of", "test_label_pc": "Lesser of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Yes", "carryforward_life": false, "carryforward_pc": true, "sof_group": "excl", "sof_detail": "Earned (not contributed) surplus excluding unrealized appreciation, revaluation and unrealized investment profits; cannot cut surplus below legal minimum", "sof_citation": "N.D.C.C. § 26.1-10-05.1", "approval_period": "30 days", "citation": "N.D.C.C. § 26.1-10-05", "url": "https://www.ndlegis.gov/cencode/t26-1c10.pdf", "current_through": "Current N.D.C.C.", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "MN", "name": "Minnesota", "grid_row": 2, "grid_col": 4, "test_life": "greater", "test_pc": "greater", "test_label_life": "Greater of", "test_label_pc": "Greater of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Yes", "carryforward_life": false, "carryforward_pc": false, "sof_group": "incl", "sof_detail": "Earned surplus = unassigned funds per statutory accounting, which include unrealized gains (no haircut)", "sof_citation": "Minn. Stat. § 60D.20", "approval_period": "30 days", "citation": "Minn. Stat. § 60D.20", "url": "https://www.revisor.mn.gov/statutes/cite/60D.20", "current_through": "2026 Minnesota Statutes", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "IL", "name": "Illinois", "grid_row": 2, "grid_col": 5, "test_life": "greater", "test_pc": "greater", "test_label_life": "Greater of", "test_label_pc": "Greater of", "pct": "10%", "income_life": "Net income", "income_pc": "Net income", "realized_gains_excluded": "Not stated", "carryforward_life": false, "carryforward_pc": false, "sof_group": "excl", "sof_detail": "Earned surplus; excludes unrealized appreciation and revaluation", "sof_citation": "215 ILCS 5/27", "approval_period": "30 days", "citation": "215 ILCS 5/131.20a", "url": "https://ilga.gov/legislation/ilcs/documents/021500050K131.20a.htm", "current_through": "Last amended 2015", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "WI", "name": "Wisconsin", "grid_row": 2, "grid_col": 6, "test_life": "lesser", "test_pc": "lesser", "test_label_life": "Lesser of", "test_label_pc": "Lesser of", "pct": "10%", "income_life": "Net income minus realized gains", "income_pc": "Greater of 1-yr or 3-yr net income (less realized gains, less dividends)", "realized_gains_excluded": "Yes", "carryforward_life": false, "carryforward_pc": true, "sof_group": "other", "sof_detail": "No insurance-specific rule; general corporate-law distribution limits", "sof_citation": "Wis. Stat. § 611.69", "approval_period": "30 days' notice before payment", "citation": "Wis. Stat. §§ 600.03(19), 617.225", "url": "https://docs.legis.wisconsin.gov/statutes/statutes/600/03/19", "current_through": "Current", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": "P&C has a 3-year income alternative"}, {"code": "MI", "name": "Michigan", "grid_row": 2, "grid_col": 7, "test_life": "greater", "test_pc": "greater", "test_label_life": "Greater of", "test_label_pc": "Greater of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Yes", "carryforward_life": false, "carryforward_pc": false, "sof_group": "excl", "sof_detail": "Only from earned surplus unless approved; earned surplus excludes unrealized capital gains and revaluation of assets", "sof_citation": "MCL 500.1343(3)", "approval_period": "30 days after notice, or earlier approval", "citation": "MCL 500.1343", "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-500-1343", "current_through": "Complete through PA 114 of 2026", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "NY", "name": "New York", "grid_row": 2, "grid_col": 8, "test_life": "hybrid", "test_pc": "lesser", "test_label_life": "Greater of (with notice) or lesser of (no notice)", "test_label_pc": "Lesser of", "pct": "10%", "income_life": "NGFO excl. realized gains, capped at 30% of surplus", "income_pc": "100% of adjusted net investment income", "realized_gains_excluded": "Yes", "carryforward_life": false, "carryforward_pc": true, "sof_group": "partial", "sof_detail": "Earned surplus. Life: positive unassigned funds excl. 85% of change in unrealized gains. P&C: excludes unrealized appreciation", "sof_citation": "N.Y. Ins. Law §§ 4105(a), 4207(a)(1)", "approval_period": "P&C: prior approval above limit; life: 30 days' notice", "citation": "N.Y. Ins. Law §§ 4105, 4207", "url": "https://www.nysenate.gov/legislation/laws/ISC/4207", "current_through": "Current (NY Senate Open Legislation)", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": "Separate statutes for P&C (§ 4105) and life (§ 4207)"}, {"code": "RI", "name": "Rhode Island", "grid_row": 2, "grid_col": 9, "test_life": "lesser", "test_pc": "lesser", "test_label_life": "Lesser of", "test_label_pc": "Lesser of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Yes", "carryforward_life": false, "carryforward_pc": true, "sof_group": "none", "sof_detail": "No earned-surplus rule (legacy fire-company rule § 27-5-17 and captive rule only)", "sof_citation": "R.I. Gen. Laws §§ 27-35-4, 27-5-17", "approval_period": "30 days", "citation": "R.I. Gen. Laws § 27-35-4", "url": "https://webserver.rilegislature.gov/Statutes/TITLE27/27-35/27-35-4.HTM", "current_through": "Last amended P.L. 2026, ch. 201", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "MA", "name": "Massachusetts", "grid_row": 2, "grid_col": 10, "test_life": "greater", "test_pc": "greater", "test_label_life": "Greater of", "test_label_pc": "Greater of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Not stated", "carryforward_life": false, "carryforward_pc": false, "sof_group": "incl", "sof_detail": "Only from unassigned funds as used in the annual statement, which include unrealized gains", "sof_citation": "M.G.L. c. 175 § 206C(e)", "approval_period": "30 days", "citation": "M.G.L. c. 175 § 206C", "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter175/Section206C", "current_through": "Current", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "OR", "name": "Oregon", "grid_row": 3, "grid_col": 0, "test_life": "greater", "test_pc": "greater", "test_label_life": "Greater of", "test_label_pc": "Greater of", "pct": "10% of capital AND surplus", "income_life": "NGFO (before realized gains)", "income_pc": "Net income", "realized_gains_excluded": "Life yes", "carryforward_life": false, "carryforward_pc": true, "sof_group": "excl", "sof_detail": "Earned surplus excludes unrealized gains and revaluation", "sof_citation": "ORS 732.576(3)", "approval_period": "30 days", "citation": "ORS 732.576", "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors732.html", "current_through": "2025 ORS edition", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "NV", "name": "Nevada", "grid_row": 3, "grid_col": 1, "test_life": "lesser", "test_pc": "lesser", "test_label_life": "Lesser of", "test_label_pc": "Lesser of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Yes", "carryforward_life": false, "carryforward_pc": true, "sof_group": "realized", "sof_detail": "From realized operating profits and realized AND unrealized capital gains", "sof_citation": "NRS 693A.140", "approval_period": "30 days", "citation": "NRS 692C.380–.400", "url": "https://www.leg.state.nv.us/NRS/NRS-692C.html", "current_through": "NRS rev. 4/15/2026", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "WY", "name": "Wyoming", "grid_row": 3, "grid_col": 2, "test_life": "lesser", "test_pc": "lesser", "test_label_life": "Lesser of", "test_label_pc": "Lesser of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Yes", "carryforward_life": false, "carryforward_pc": true, "sof_group": "realized", "sof_detail": "Cash dividends from realized operating profits and realized gains", "sof_citation": "Wyo. Stat. § 26-24-133", "approval_period": "30 days", "citation": "Wyo. Stat. § 26-44-106", "url": "https://wyoleg.gov/statutes/compress/title26.pdf", "current_through": "Current Title 26", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "SD", "name": "South Dakota", "grid_row": 3, "grid_col": 3, "test_life": "greater", "test_pc": "greater", "test_label_life": "Greater of", "test_label_pc": "Greater of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "No – part of realized gains counts", "carryforward_life": false, "carryforward_pc": false, "sof_group": "excl", "sof_detail": "Earned surplus excluding unrealized gains and revaluation", "sof_citation": "SDCL § 58-5A-77", "approval_period": "30 days", "citation": "SDCL § 58-5A-35", "url": "https://sdlegislature.gov/Statutes/58-5A-35", "current_through": "Last amended 1993", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "IA", "name": "Iowa", "grid_row": 3, "grid_col": 4, "test_life": "greater", "test_pc": "greater", "test_label_life": "Greater of", "test_label_pc": "Greater of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Yes (rule)", "carryforward_life": false, "carryforward_pc": false, "sof_group": "incl", "sof_detail": "Earned surplus = surplus less paid-in and contributed surplus, so unrealized gains stay in; revaluations only with approval", "sof_citation": "Iowa Code § 521A.5(3)", "approval_period": "30 days", "citation": "Iowa Code § 521A.5", "url": "https://www.legis.iowa.gov/docs/code/521A.5.pdf", "current_through": "Iowa Code 2026", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "IN", "name": "Indiana", "grid_row": 3, "grid_col": 5, "test_life": "greater", "test_pc": "greater", "test_label_life": "Greater of", "test_label_pc": "Greater of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Not stated", "carryforward_life": false, "carryforward_pc": false, "sof_group": "excl", "sof_detail": "Earned surplus = unassigned funds, excluding unrealized gains and revaluation", "sof_citation": "IC 27-1-3-24", "approval_period": "30 days", "citation": "IC 27-1-23-4", "url": "https://iga.in.gov/laws/2026/ic/titles/27#27-1-23-4", "current_through": "2026 Indiana Code", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "OH", "name": "Ohio", "grid_row": 3, "grid_col": 6, "test_life": "greater", "test_pc": "greater", "test_label_life": "Greater of", "test_label_pc": "Greater of", "pct": "10%", "income_life": "Net income", "income_pc": "Net income", "realized_gains_excluded": "Not stated", "carryforward_life": false, "carryforward_pc": false, "sof_group": "incl", "sof_detail": "Unassigned funds incl. unrealized gains; other sources make it extraordinary", "sof_citation": "ORC § 3901.34", "approval_period": "30 days", "citation": "ORC § 3901.34", "url": "https://codes.ohio.gov/ohio-revised-code/section-3901.34", "current_through": "Effective July 21, 2022", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "PA", "name": "Pennsylvania", "grid_row": 3, "grid_col": 7, "test_life": "greater", "test_pc": "greater", "test_label_life": "Greater of", "test_label_pc": "Greater of", "pct": "10%", "income_life": "Net income", "income_pc": "Net income", "realized_gains_excluded": "Not stated", "carryforward_life": false, "carryforward_pc": false, "sof_group": "incl", "sof_detail": "Unassigned funds, including net income and unrealized gains", "sof_citation": "Insurance Company Law § 337.8 (40 P.S. § 459.8)", "approval_period": "30 days", "citation": "Insurance Company Law § 1405(b) (40 P.S. § 991.1405)", "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?ACTNUM=284&CHPT=14&SESSIND=0&SESSYR=1921", "current_through": "Official palegis.us text; § 1405(b) last amended 2012", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "NJ", "name": "New Jersey", "grid_row": 3, "grid_col": 8, "test_life": "greater", "test_pc": "greater", "test_label_life": "Greater of", "test_label_pc": "Greater of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Yes", "carryforward_life": false, "carryforward_pc": false, "sof_group": "excl", "sof_detail": "Ordinary dividends only from earned surplus = unassigned funds less unrealized capital gains and revaluation of assets", "sof_citation": "N.J.S.A. 17:27A-4(c)(3)", "approval_period": "30 days after notice; all dividends need a 30-day wait after reporting", "citation": "N.J.S.A. 17:27A-4 (P.L.2014, c.81)", "url": "https://pub.njleg.gov/bills/2014/PL14/81_.HTM", "current_through": "Last amended P.L.2014, c.81", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "CT", "name": "Connecticut", "grid_row": 3, "grid_col": 9, "test_life": "greater", "test_pc": "greater", "test_label_life": "Greater of", "test_label_pc": "Greater of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Not stated", "carryforward_life": false, "carryforward_pc": false, "sof_group": "partial", "sof_detail": "Earned surplus = unassigned funds less 25% of unrealized appreciation", "sof_citation": "Conn. Gen. Stat. § 38a-136(h)(3)", "approval_period": "30 days", "citation": "Conn. Gen. Stat. § 38a-136(f)", "url": "https://www.cga.ct.gov/current/pub/chap_698.htm", "current_through": "Current edition (2026 Supplement)", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "CA", "name": "California", "grid_row": 4, "grid_col": 0, "test_life": "greater", "test_pc": "greater", "test_label_life": "Greater of", "test_label_pc": "Greater of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Not stated", "carryforward_life": false, "carryforward_pc": false, "sof_group": "excl", "sof_detail": "Only from earned surplus = unassigned funds; none from unrealized appreciation", "sof_citation": "Cal. Ins. Code § 1152", "approval_period": "30 days", "citation": "Cal. Ins. Code § 1215.5(g)", "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=1215.5", "current_through": "Last amended 2017 (eff. 1/1/2018)", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "UT", "name": "Utah", "grid_row": 4, "grid_col": 1, "test_life": "lesser", "test_pc": "lesser", "test_label_life": "Lesser of", "test_label_pc": "Lesser of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Yes", "carryforward_life": false, "carryforward_pc": true, "sof_group": "other", "sof_detail": "Dividend can't exceed prior-year income except from excess surplus, nor push capital below company-action-level RBC", "sof_citation": "Utah Code § 31A-5-418", "approval_period": "30 days", "citation": "Utah Code § 31A-16-106(2)", "url": "https://le.utah.gov/xcode/Title31A/Chapter16/31A-16-S106.html", "current_through": "Current", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "CO", "name": "Colorado", "grid_row": 4, "grid_col": 2, "test_life": "lesser", "test_pc": "lesser", "test_label_life": "Lesser of", "test_label_pc": "Lesser of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Yes", "carryforward_life": false, "carryforward_pc": true, "sof_group": "none", "sof_detail": "No earned-surplus rule for stock insurers (dividends only from surplus); § 10-12-409 earned-surplus rule covers mutual insurers only", "sof_citation": "C.R.S. §§ 10-3-204, 10-12-409", "approval_period": "30 days", "citation": "C.R.S. § 10-3-805(2)", "url": "http://www.lexisnexis.com/hottopics/colorado/", "current_through": "Current through 2026 2nd Regular Session", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "NE", "name": "Nebraska", "grid_row": 4, "grid_col": 3, "test_life": "greater", "test_pc": "greater", "test_label_life": "Greater of", "test_label_pc": "Greater of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Yes", "carryforward_life": false, "carryforward_pc": true, "sof_group": "partial", "sof_detail": "Unassigned funds incl. unrealized gains; above unassigned funds excl. unrealized gains is extraordinary", "sof_citation": "Neb. Rev. Stat. § 44-325", "approval_period": "30 days", "citation": "Neb. Rev. Stat. § 44-2134", "url": "https://www.nebraskalegislature.gov/laws/statutes.php?statute=44-2134", "current_through": "Last amended 1996", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "MO", "name": "Missouri", "grid_row": 4, "grid_col": 4, "test_life": "hybrid", "test_pc": "hybrid", "test_label_life": "Greater of (life, title, P&C); lesser of (others)", "test_label_pc": "Greater of (life, title, P&C); lesser of (others)", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Yes, net of losses", "carryforward_life": false, "carryforward_pc": false, "sof_group": "earned", "sof_detail": "Earned surplus for life, title and P&C insurers", "sof_citation": "RSMo § 382.210", "approval_period": "30 days", "citation": "RSMo § 382.210", "url": "https://revisor.mo.gov/main/OneSection.aspx?section=382.210", "current_through": "Effective 28 Aug 2004", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": "Test depends on insurer type (title and other insurers differ)"}, {"code": "KY", "name": "Kentucky", "grid_row": 4, "grid_col": 5, "test_life": "lesser", "test_pc": "lesser", "test_label_life": "Lesser of", "test_label_pc": "Lesser of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Not stated", "carryforward_life": false, "carryforward_pc": false, "sof_group": "realized", "sof_detail": "Dividends only from surplus derived from realized net profits", "sof_citation": "KRS 304.24-320", "approval_period": "30 days", "citation": "KRS 304.37-030(5)", "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=40304", "current_through": "Effective July 12, 2012", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "WV", "name": "West Virginia", "grid_row": 4, "grid_col": 6, "test_life": "lesser", "test_pc": "lesser", "test_label_life": "Lesser of", "test_label_pc": "Lesser of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Yes", "carryforward_life": false, "carryforward_pc": true, "sof_group": "realized", "sof_detail": "Cash dividends only from surplus derived from realized net profits", "sof_citation": "W. Va. Code § 33-5-17", "approval_period": "30 days", "citation": "W. Va. Code § 33-27-5", "url": "https://code.wvlegislature.gov/33-27-5/", "current_through": "Current", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "VA", "name": "Virginia", "grid_row": 4, "grid_col": 7, "test_life": "greater", "test_pc": "greater", "test_label_life": "Greater of", "test_label_pc": "Greater of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Yes", "carryforward_life": false, "carryforward_pc": true, "sof_group": "incl", "sof_detail": "Earned surplus = unassigned funds, may include unrealized gains", "sof_citation": "Va. Code § 38.2-1330.1(A)", "approval_period": "30 days", "citation": "Va. Code § 38.2-1330.1", "url": "https://law.lis.virginia.gov/vacode/38.2-1330.1/", "current_through": "Last amended 2014", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "MD", "name": "Maryland", "grid_row": 4, "grid_col": 8, "test_life": "lesser", "test_pc": "lesser", "test_label_life": "Lesser of", "test_label_pc": "Lesser of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net investment income", "realized_gains_excluded": "Yes", "carryforward_life": false, "carryforward_pc": true, "sof_group": "excl", "sof_detail": "Earned surplus excludes unrealized gains; applies to non-life extraordinary dividends", "sof_citation": "Md. Code, Ins. § 7-706", "approval_period": "Notice 30 days before declaration", "citation": "Md. Code, Ins. § 7-706", "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gin&section=7-706", "current_through": "Current", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": "P&C uses net investment income with a 3-yr carryforward"}, {"code": "DE", "name": "Delaware", "grid_row": 4, "grid_col": 9, "test_life": "greater", "test_pc": "greater", "test_label_life": "Greater of", "test_label_pc": "Greater of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Yes", "carryforward_life": false, "carryforward_pc": false, "sof_group": "incl", "sof_detail": "Earned surplus = unassigned funds, may include unrealized gains", "sof_citation": "18 Del. C. § 5005(b)", "approval_period": "30 days", "citation": "18 Del. C. § 5005", "url": "https://delcode.delaware.gov/title18/c050/index.html", "current_through": "Last amended 84 Del. Laws c. 233", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "AZ", "name": "Arizona", "grid_row": 5, "grid_col": 1, "test_life": "lesser", "test_pc": "lesser", "test_label_life": "Lesser of", "test_label_pc": "Lesser of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Not stated", "carryforward_life": false, "carryforward_pc": false, "sof_group": "realized", "sof_detail": "Cash dividends only from surplus derived from realized net profits", "sof_citation": "A.R.S. § 20-722", "approval_period": "30 days", "citation": "A.R.S. § 20-481.19", "url": "https://www.azleg.gov/ars/20/00481-19.htm", "current_through": "Current ARS (2026 session)", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "NM", "name": "New Mexico", "grid_row": 5, "grid_col": 2, "test_life": "lesser", "test_pc": "lesser", "test_label_life": "Lesser of", "test_label_pc": "Lesser of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Yes", "carryforward_life": true, "carryforward_pc": true, "sof_group": "partial", "sof_detail": "All dividends only from earned surplus: undistributed net earnings, gains or profits, excluding 25% of unrealized appreciation of assets", "sof_citation": "NMSA § 59A-37-22(A)", "approval_period": "30 days", "citation": "NMSA § 59A-37-22", "url": "https://www.nmonesource.com/nmos/nmsa/en/item/4438/index.do", "current_through": "Last amended Laws 2014, ch. 59", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "KS", "name": "Kansas", "grid_row": 5, "grid_col": 3, "test_life": "greater", "test_pc": "greater", "test_label_life": "Greater of", "test_label_pc": "Greater of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Yes", "carryforward_life": false, "carryforward_pc": true, "sof_group": "incl", "sof_detail": "Earned (not contributed) surplus; may include unrealized gains", "sof_citation": "K.S.A. 40-233", "approval_period": "30 days", "citation": "K.S.A. 40-3306(j)", "url": "https://www.ksrevisor.gov/statutes/chapters/ch40/040_033_0006.html", "current_through": "Current", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "AR", "name": "Arkansas", "grid_row": 5, "grid_col": 4, "test_life": "greater", "test_pc": "greater", "test_label_life": "Greater of", "test_label_pc": "Greater of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Yes", "carryforward_life": false, "carryforward_pc": true, "sof_group": "realized", "sof_detail": "Dividends only from surplus derived from net profits on its business", "sof_citation": "A.C.A. § 23-69-129", "approval_period": "30 days", "citation": "A.C.A. § 23-63-515", "url": "http://www.lexisnexis.com/hottopics/arcode/", "current_through": "Current through 2026 1st Extraordinary Session; amended 2025", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "TN", "name": "Tennessee", "grid_row": 5, "grid_col": 5, "test_life": "greater", "test_pc": "greater", "test_label_life": "Greater of", "test_label_pc": "Greater of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Yes", "carryforward_life": false, "carryforward_pc": false, "sof_group": "incl", "sof_detail": "Earned surplus = unassigned surplus per most recent annual statement, which includes unrealized gains", "sof_citation": "Tenn. Code § 56-11-106(b)(4)", "approval_period": "30 days", "citation": "Tenn. Code § 56-11-106(b)", "url": "http://www.lexisnexis.com/hottopics/tncode/", "current_through": "Current through 2026", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "NC", "name": "North Carolina", "grid_row": 5, "grid_col": 6, "test_life": "greater", "test_pc": "greater", "test_label_life": "Greater of", "test_label_pc": "Greater of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Yes", "carryforward_life": false, "carryforward_pc": false, "sof_group": "incl", "sof_detail": "Unassigned surplus, may include unrealized gains", "sof_citation": "N.C.G.S. § 58-7-130(b)", "approval_period": "30 days (verify)", "citation": "N.C.G.S. § 58-19-30", "url": "https://www.ncleg.net/enactedlegislation/statutes/html/bysection/chapter_58/gs_58-19-30.html", "current_through": "Official site blocks access", "confidence": "Partial – verify", "to_verify": "Official site blocks access; test details from excerpts", "differs_by_type": ""}, {"code": "SC", "name": "South Carolina", "grid_row": 5, "grid_col": 7, "test_life": "hybrid", "test_pc": "hybrid", "test_label_life": "Greater of if from earned surplus; lesser of otherwise", "test_label_pc": "Greater of if from earned surplus; lesser of otherwise", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Yes", "carryforward_life": false, "carryforward_pc": false, "sof_group": "excl", "sof_detail": "Surplus for dividends excludes unrealized appreciation; the test depends on the source", "sof_citation": "S.C. Code §§ 38-21-170(C), 38-21-270", "approval_period": "15 days", "citation": "S.C. Code § 38-21-270", "url": "https://www.scstatehouse.gov/code/t38c021.php", "current_through": "Current", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "DC", "name": "District of Columbia", "grid_row": 5, "grid_col": 8, "test_life": "lesser", "test_pc": "lesser", "test_label_life": "Lesser of", "test_label_pc": "Lesser of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Yes", "carryforward_life": false, "carryforward_pc": true, "sof_group": "none", "sof_detail": "No earned-surplus rule; § 31-4428 asset test for domestic life companies only", "sof_citation": "D.C. Code §§ 31-706, 31-4428", "approval_period": "30 days", "citation": "D.C. Code § 31-706", "url": "https://code.dccouncil.gov/us/dc/council/code/sections/31-706", "current_through": "Current through Nov. 9, 2026", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "OK", "name": "Oklahoma", "grid_row": 6, "grid_col": 3, "test_life": "greater", "test_pc": "greater", "test_label_life": "Greater of", "test_label_pc": "Greater of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Yes", "carryforward_life": false, "carryforward_pc": true, "sof_group": "realized", "sof_detail": "Cash dividends only from surplus derived from realized net profits (also applies to extraordinary dividends)", "sof_citation": "36 O.S. § 2122", "approval_period": "30 days", "citation": "36 O.S. § 1636(B)", "url": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=480850", "current_through": "Last amended 2022", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "LA", "name": "Louisiana", "grid_row": 6, "grid_col": 4, "test_life": "lesser", "test_pc": "lesser", "test_label_life": "Lesser of", "test_label_pc": "Lesser of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Yes", "carryforward_life": false, "carryforward_pc": true, "sof_group": "other", "sof_detail": "Capital must be unimpaired, plus a surplus cushion of 15% of capital", "sof_citation": "La. R.S. 22:86", "approval_period": "30 days", "citation": "La. R.S. 22:691.7(B)", "url": "https://legis.la.gov/Legis/Law.aspx?d=814927", "current_through": "Current", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "MS", "name": "Mississippi", "grid_row": 6, "grid_col": 5, "test_life": "lesser", "test_pc": "lesser", "test_label_life": "Lesser of", "test_label_pc": "Lesser of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Yes", "carryforward_life": false, "carryforward_pc": true, "sof_group": "other", "sof_detail": "Dividends only from actual net surplus per annual statement (undefined); Calculator uses unassigned funds less unrealized gains", "sof_citation": "Miss. Code § 83-19-65", "approval_period": "30 days (§ 83-6-21(7)); older § 83-6-25 says 45 days", "citation": "Miss. Code § 83-6-21(7)", "url": "http://www.lexisnexis.com/hottopics/mscode/", "current_through": "Last amended Laws 2025, ch. 310", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "AL", "name": "Alabama", "grid_row": 6, "grid_col": 6, "test_life": "greater", "test_pc": "greater", "test_label_life": "Greater of", "test_label_pc": "Greater of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Yes", "carryforward_life": false, "carryforward_pc": true, "sof_group": "realized", "sof_detail": "Cash dividends only from surplus derived from realized net profits", "sof_citation": "Ala. Code § 27-27-37", "approval_period": "30 days", "citation": "Ala. Code § 27-29-5", "url": "https://alaleg.gov/code-of-alabama?section=27-29-5", "current_through": "Last amended Act 2014-324", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "GA", "name": "Georgia", "grid_row": 6, "grid_col": 7, "test_life": "greater", "test_pc": "greater", "test_label_life": "Greater of", "test_label_pc": "Greater of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Yes", "carryforward_life": false, "carryforward_pc": true, "sof_group": "incl", "sof_detail": "Unassigned surplus, including net income and unrealized gains", "sof_citation": "O.C.G.A. § 33-14-41", "approval_period": "30 days", "citation": "O.C.G.A. § 33-13-5(b)", "url": "http://www.lexisnexis.com/hottopics/gacode/", "current_through": "Current through 2026 sessions; test changed to greater-of in 2019", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "HI", "name": "Hawaii", "grid_row": 7, "grid_col": 0, "test_life": "lesser", "test_pc": "lesser", "test_label_life": "Lesser of", "test_label_pc": "Lesser of", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income", "realized_gains_excluded": "Yes", "carryforward_life": false, "carryforward_pc": true, "sof_group": "realized", "sof_detail": "Cash dividends only from surplus derived from realized net profits", "sof_citation": "HRS § 431:4-204", "approval_period": "30 days", "citation": "HRS § 431:11-106(b)", "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol09_Ch0431-0435H/HRS0431/HRS_0431-0011-0106.htm", "current_through": "Current HRS", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": ""}, {"code": "TX", "name": "Texas", "grid_row": 7, "grid_col": 3, "test_life": "greater", "test_pc": "greater", "test_label_life": "Greater of", "test_label_pc": "Greater of", "pct": "10% (20% for title insurers)", "income_life": "Net gain from operations (life and title)", "income_pc": "Net income", "realized_gains_excluded": "Not stated", "carryforward_life": false, "carryforward_pc": false, "sof_group": "other", "sof_detail": "Dividends only from surplus profits arising from the business", "sof_citation": "Tex. Ins. Code § 403.001", "approval_period": "Notice 30 days before payment", "citation": "Tex. Ins. Code § 823.107", "url": "https://statutes.capitol.texas.gov/Docs/IN/htm/IN.823.htm", "current_through": "Added 2001 (eff. 2003)", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": "Title insurers use 20% of surplus"}, {"code": "FL", "name": "Florida", "grid_row": 7, "grid_col": 8, "test_life": "hybrid", "test_pc": "hybrid", "test_label_life": "Largest of 3 tests, or safe harbor", "test_label_pc": "Largest of 3 tests, or safe harbor", "pct": "10%", "income_life": "Net gain from operations", "income_pc": "Net income excl. realized gains", "realized_gains_excluded": "Yes", "carryforward_life": true, "carryforward_pc": true, "sof_group": "partial", "sof_detail": "Only from realized operating profits and realized gains; tests capped at unassigned funds less 25% of unrealized gains", "sof_citation": "Fla. Stat. § 628.371(1)–(2)", "approval_period": "Prior approval above limits; safe harbor 10 business days' notice", "citation": "Fla. Stat. § 628.371", "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0600-0699/0628/Sections/0628.371.html", "current_through": "2026 Florida Statutes", "confidence": "Official text – verified", "to_verify": "", "differs_by_type": "P&C: 2-yr carryforward in test (a), 3-yr in test (c); life: 2-yr in test (c)"}];
+  var GROUPS = {
+    test: [
+      ['greater', 'Greater of', 'Ordinary limit is the larger of 10% of surplus or prior-year income.'],
+      ['lesser', 'Lesser of', 'Ordinary limit is the smaller of 10% of surplus or prior-year income.'],
+      ['hybrid', 'State-specific', "A formula of the state's own; open the state's card for details."]],
+    sof: [
+      ['excl', 'Earned surplus, excl. unrealized gains', 'Dividends only from earned or unassigned surplus, with unrealized gains taken out.'],
+      ['incl', 'Earned surplus, incl. unrealized gains', "Earned or unassigned surplus that includes unrealized gains, either expressly or because the statute points to the annual statement's unassigned funds."],
+      ['earned', 'Earned surplus', "Statute limits dividends to earned surplus but doesn't define it or say how unrealized gains are treated. The workbook uses full unassigned funds."],
+      ['partial', 'Earned surplus, partial unrealized-gain adjustment', 'Earned surplus is unassigned funds with only part of unrealized gains taken out.'],
+      ['realized', 'Realized net profits', 'Cash dividends only from surplus derived from realized net profits.'],
+      ['other', 'Other limit', 'Unimpaired capital, "surplus profits", an RBC floor or corporate-law tests.'],
+      ['none', 'No restriction', 'No earned-surplus restriction found.']]
+  };
+  var LABEL = {}, IX = {};
+  Object.keys(GROUPS).forEach(function (v) { GROUPS[v].forEach(function (g, i) { LABEL[g[0]] = g[1]; IX[g[0]] = i; }); });
+  var TESTS = ['greater', 'lesser', 'hybrid'];
+  var S = { view: 'test', type: 'pc', sel: null };
+  var NS = 'http://www.w3.org/2000/svg';
+
+  function color(k) { return 'var(--c' + IX[k] + ')'; }
+  function testOf(r) { return S.type === 'life' ? r.test_life : r.test_pc; }
+  function groupOf(r) { return S.view === 'test' ? testOf(r) : r.sof_group; }
+  function cfOf(r) { return !!(S.type === 'life' ? r.carryforward_life : r.carryforward_pc); }
+  function el(tag, attrs, text) {
+    var e = document.createElement(tag);
+    if (attrs) Object.keys(attrs).forEach(function (k) { e.setAttribute(k, attrs[k]); });
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  function sv(tag, attrs) {
+    var e = document.createElementNS(NS, tag);
+    Object.keys(attrs || {}).forEach(function (k) { e.setAttribute(k, attrs[k]); });
+    return e;
+  }
+  function count(g) {
+    return ROWS.filter(function (r) {
+      if (g === 'cf') return cfOf(r);
+      if (TESTS.indexOf(g) >= 0) return testOf(r) === g;
+      return r.sof_group === g;
+    }).length;
+  }
+
+  // Build legend and group lists once
+  var legend = document.getElementById('legend');
+  var groupsBox = document.getElementById('groups');
+  Object.keys(GROUPS).forEach(function (v) {
+    GROUPS[v].forEach(function (g) {
+      var li = el('li', { 'data-view': v });
+      var sw = el('span', { 'class': 'sw' }); sw.style.background = color(g[0]);
+      li.appendChild(sw);
+      li.appendChild(document.createTextNode(g[1] + ' '));
+      var n = el('span', { 'class': 'n' }); n.appendChild(document.createTextNode('('));
+      n.appendChild(el('span', { 'data-cnt': g[0] })); n.appendChild(document.createTextNode(')'));
+      li.appendChild(n);
+      legend.appendChild(li);
+
+      var sec = el('section', { 'class': 'group', 'data-view': v });
+      sec.style.borderTopColor = color(g[0]);
+      sec.appendChild(el('h3', null, g[1]));
+      sec.appendChild(el('p', null, g[2]));
+      sec.appendChild(el('ul', { 'class': 'members', 'data-g': g[0] }));
+      groupsBox.appendChild(sec);
+    });
+  });
+
+  // Card fields
+  var FIELDS = [
+    ['Ordinary-dividend test', function (r) { return S.type === 'life' ? r.test_label_life : r.test_label_pc; }],
+    ['Share of surplus', function (r) { return r.pct; }],
+    ['Income measure', function (r) { return S.type === 'life' ? r.income_life : r.income_pc; }],
+    ['Realized gains excluded?', function (r) { return r.realized_gains_excluded; }],
+    ['Carryforward', function (r) { return cfOf(r) ? 'Yes' : 'No'; }],
+    ['Life vs P&C', function (r) { return r.differs_by_type || 'Same rules for life and P&C'; }],
+    ['Source of funds', function (r) { return LABEL[r.sof_group]; }],
+    ['Source-of-funds rule', function (r) { return r.sof_detail; }],
+    ['Source-of-funds citation', function (r) { return r.sof_citation; }],
+    ['Approval period', function (r) { return r.approval_period; }],
+    ['Dividend statute', null],
+    ['Current through', function (r) { return r.current_through; }],
+    ['Confidence', function (r) { return r.confidence; }],
+    ['To verify', function (r) { return r.to_verify || 'Nothing flagged'; }]
+  ];
+
+  var svg = document.getElementById('svg'), tip = document.getElementById('tip'), mapBox = document.getElementById('map');
+
+  function drawMap() {
+    var W = mapBox.clientWidth || 640, cols = 11, nrows = 8, gap = 4;
+    var size = Math.max(22, Math.min(58, (W - gap * (cols - 1)) / cols));
+    var w = cols * size + gap * (cols - 1), h = nrows * size + gap * (nrows - 1);
+    svg.setAttribute('width', w); svg.setAttribute('height', h); svg.setAttribute('viewBox', '0 0 ' + w + ' ' + h);
+    svg.setAttribute('aria-label', 'Tile map of 50 states and DC colored by ' + (S.view === 'test' ? 'ordinary-dividend test' : 'source-of-funds rule') + ' for ' + (S.type === 'life' ? 'life' : 'P&C') + ' insurers');
+    while (svg.firstChild) svg.removeChild(svg.firstChild);
+    ROWS.forEach(function (r) {
+      var g = sv('g', { 'class': 'tile', tabindex: 0, role: 'button', 'aria-label': r.name + ': ' + LABEL[groupOf(r)],
+        transform: 'translate(' + r.grid_col * (size + gap) + ',' + r.grid_row * (size + gap) + ')' });
+      var sel = r.code === S.sel;
+      var rect = sv('rect', { width: size, height: size, rx: 4 });
+      rect.style.fill = color(groupOf(r));
+      if (sel || r.to_verify) { rect.style.stroke = 'var(--fg)'; rect.style.strokeWidth = sel ? 3 : 1.5; }
+      if (r.to_verify && !sel) rect.style.strokeDasharray = '4 3';
+      g.appendChild(rect);
+      var t = sv('text', { x: size / 2, y: size / 2, 'text-anchor': 'middle', 'dominant-baseline': 'central' });
+      t.style.fill = 'var(--tile-text)'; t.style.fontSize = Math.round(size * 0.3) + 'px'; t.style.fontWeight = 600;
+      t.textContent = r.code; g.appendChild(t);
+      if (cfOf(r)) {
+        var c = sv('text', { x: size - 4, y: size - 5, 'text-anchor': 'end' });
+        c.style.fill = 'var(--tile-text)'; c.style.fontSize = Math.round(size * 0.27) + 'px';
+        c.textContent = '↻'; g.appendChild(c);
+      }
+      if (r.differs_by_type) {
+        var d = sv('circle', { cx: size - 7, cy: 7, r: 3 }); d.style.fill = 'var(--tile-text)'; g.appendChild(d);
+      }
+      g.addEventListener('pointermove', function (ev) { if (ev.pointerType === 'mouse') showTip(ev, r); });
+      g.addEventListener('pointerleave', function () { tip.style.display = 'none'; });
+      g.addEventListener('click', function () { tip.style.display = 'none'; select(r.code); });
+      g.addEventListener('keydown', function (ev) { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); select(r.code); } });
+      svg.appendChild(g);
+    });
+  }
+
+  function showTip(ev, r) {
+    var b = mapBox.getBoundingClientRect();
+    var x = ev.clientX - b.left, y = ev.clientY - b.top;
+    tip.replaceChildren(el('b', null, r.name),
+      el('div', null, (S.type === 'life' ? 'Life: ' : 'P&C: ') + (S.type === 'life' ? r.test_label_life : r.test_label_pc)),
+      el('div', null, 'Source of funds: ' + LABEL[r.sof_group]));
+    if (cfOf(r)) tip.appendChild(el('div', null, 'Carryforward allowed'));
+    if (r.to_verify) tip.appendChild(el('div', null, 'To verify: ' + r.to_verify));
+    tip.style.display = 'block';
+    tip.style.left = Math.min(x + 12, Math.max(0, mapBox.clientWidth - 250)) + 'px';
+    tip.style.top = (y + 14) + 'px';
+  }
+
+  function drawCard() {
+    var r = ROWS.find(function (x) { return x.code === S.sel; });
+    document.getElementById('card-empty').hidden = !!r;
+    document.getElementById('card-body').hidden = !r;
+    if (!r) return;
+    document.getElementById('card-name').textContent = r.name + ' (' + r.code + ')';
+    var dl = document.getElementById('card-dl');
+    dl.replaceChildren();
+    FIELDS.forEach(function (f) {
+      dl.appendChild(el('dt', null, f[0]));
+      var dd = el('dd');
+      if (!f[1]) {
+        if (/^https?:\/\//.test(r.url || '')) {
+          var a = el('a', { href: r.url, target: '_blank', rel: 'noopener noreferrer' }, r.citation);
+          dd.appendChild(a);
+        } else dd.textContent = r.citation;
+      } else {
+        var v = f[1](r); dd.textContent = (v == null || v === '') ? '—' : String(v);
+      }
+      dl.appendChild(dd);
+    });
+  }
+
+  function drawMembers() {
+    document.querySelectorAll('ul.members').forEach(function (ul) {
+      var g = ul.getAttribute('data-g'), isTest = TESTS.indexOf(g) >= 0;
+      var list = ROWS.filter(function (r) { return (isTest ? testOf(r) : r.sof_group) === g; })
+        .sort(function (a, b) { return a.name.localeCompare(b.name); });
+      ul.replaceChildren.apply(ul, list.map(function (r) {
+        var li = el('li');
+        var b = el('button', { type: 'button', title: r.name, 'aria-label': r.name }, r.code);
+        if (r.to_verify) b.style.borderStyle = 'dashed';
+        if (r.code === S.sel) { b.style.borderColor = 'var(--fg)'; b.style.borderWidth = '2px'; }
+        b.addEventListener('click', function () { select(r.code); });
+        li.appendChild(b);
+        return li;
+      }));
+    });
+  }
+
+  function render() {
+    document.querySelectorAll('[data-set-view]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.setView === S.view)); });
+    document.querySelectorAll('[data-set-type]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.setType === S.type)); });
+    document.querySelectorAll('[data-view]').forEach(function (e) { e.hidden = e.getAttribute('data-view') !== S.view; });
+    document.querySelectorAll('.typeword').forEach(function (e) { e.textContent = S.type === 'life' ? 'life' : 'P&C'; });
+    document.querySelectorAll('[data-cnt]').forEach(function (e) { e.textContent = String(count(e.getAttribute('data-cnt'))); });
+    drawMap(); drawCard(); drawMembers();
+  }
+  function select(code) { S.sel = code; render(); }
+
+  document.querySelectorAll('[data-set-view]').forEach(function (b) { b.addEventListener('click', function () { S.view = b.dataset.setView; render(); }); });
+  document.querySelectorAll('[data-set-type]').forEach(function (b) { b.addEventListener('click', function () { S.type = b.dataset.setType; render(); }); });
+  var t; window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(drawMap, 100); });
+  render();
+})();
+</script>
+</body>
+</html>
