@@ -64,7 +64,7 @@ portals for AR, CO, GA, MS, TN (`lexisnexis.com/hottopics/<state>code/`). NM: NM
 OK: OSCN. WY: Title 26 PDF. NJ: official session law if the statutes database is down. PA: unconsolidated
 Insurance Company Law of 1921 (Act 284 §§ 1405, 337.8) on palegis.us. For each state search for
 "extraordinary dividend", "earned surplus", "unassigned", "net surplus", "realized net profits".
-Record citation link, currency, confidence and verification date in survey.csv.
+Record the citation link and the source-of-funds citation link, currency, confidence and verification date in survey.csv.
 
 ## Known limitations
 NC secondary source; title/other insurers not modelled; calendar-year approximations; minimum-surplus
