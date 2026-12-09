@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dividend Capacity Calculator</title>
+<meta name="claude:search" content="A calculator for the ordinary dividend a US insurer can pay its stockholders without regulatory approval, by state statute. Pick the state and insurer type, enter annual-statement figures, choose among the statute's calculation pathways or describe a custom one in plain English, and see the capacity with a step-by-step work paper and citations. Also called a statutory dividend limit or extraordinary dividend calculator.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a precise work tool – an examiner's calculation work paper, calm and exact.
+   IDEA: the dividend work paper a regulator asks for (Form D-2 style): figures in, statute steps down, one bottom line.
+   PICTURE: the live capacity figure, large, on a yellow slab, with the pathway cards that produce it.
+   COLOUR and TYPE: white, ink #101418, slate, warm yellow #ffd84a only behind the key figure; night #101418. Manrope.
+   LAYOUT: result and pathways first, inputs beside them, work paper below, custom pathway after. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef1f4);--mute:light-dark(#566270,#9aa6b2);--line:light-dark(#dde2e8,#2a323b);--panel:light-dark(#f5f7f9,#171d24);--slab:#ffd84a;--slabink:#101418;--acc:light-dark(#1d4ed8,#8fb0ff);--warn:light-dark(#9a3412,#fdba74)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,3vw,40px) max(4vw,16px);max-width:1280px;margin:0 auto}
+h1,h2,h3{margin:0;line-height:1.1;text-wrap:balance}h2{font-size:22px}h3{font-size:17px}
+.mute{color:var(--mute)}.small{font-size:13.5px}a{color:var(--acc)}
+button,select,input,textarea{font:inherit;color:inherit}
+button{min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--line);background:var(--bg);cursor:pointer}
+button.pri{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:700}
+button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,label.pw:focus-within{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:end;justify-content:space-between;border-bottom:1px solid var(--line)}
+.top h1{font-size:clamp(28px,4vw,40px);font-weight:800}
+.ctl{display:flex;flex-wrap:wrap;gap:12px}
+.ctl label{display:grid;gap:4px;font-size:13.5px;color:var(--mute)}
+.ctl select{min-height:44px;min-width:150px;padding:0 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);font-size:16px}
+</style>
+<header class="band top">
+  <div><h1>Dividend capacity calculator</h1>
+  <p class="mute small" style="margin:6px 0 0">Ordinary dividend a US insurer can pay without regulator approval. All 50 states and DC. Rules as of <span id="asof">8 Dec 2026</span>.</p></div>
+  <div class="ctl">
+    <label>State of domicile<select id="state"></select></label>
+    <label>Insurer type<select id="type"><option value="pc">Property &amp; casualty</option><option value="life">Life</option></select></label>
+  </div>
+</header>
+
+<style>
+.main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+@media(max-width:860px){.main{grid-template-columns:minmax(0,1fr)}}
+.slab{background:var(--slab);color:var(--slabink);border-radius:12px;padding:22px 24px}
+.slab .lab{font-size:14px;font-weight:700}
+.big{font-size:clamp(40px,6.5vw,64px);font-weight:800;line-height:1.05;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.slab .sub{font-size:14px;margin-top:6px}
+.pws{display:grid;gap:10px;margin-top:16px}
+label.pw{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 12px;align-items:start;padding:14px 16px;border:1px solid var(--line);border-radius:10px;cursor:pointer;background:var(--bg)}
+label.pw.on{border-color:var(--ink);box-shadow:inset 4px 0 0 var(--ink)}
+label.pw input{width:20px;height:20px;margin:2px 0 0}
+.pw .t{font-weight:700}.pw .v{font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+.pw .meta{grid-column:2/4;font-size:13.5px;color:var(--mute)}
+.tag{display:inline-block;font-size:12.5px;font-weight:700;padding:1px 8px;border-radius:99px;border:1px solid var(--line);margin-left:6px;vertical-align:1px}
+.warn{color:var(--warn);font-size:14px;margin:10px 0 0}
+.inputs{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+.inputs h3{margin:14px 0 8px}.inputs h3:first-child{margin-top:0}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:10px;align-items:center;padding:4px 0}
+.row label{font-size:14px}
+.num{width:100%;min-height:40px;padding:0 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);text-align:right;font-variant-numeric:tabular-nums;font-size:16px}
+.row.unused label{color:var(--mute)}.row.used label::after{content:" •";color:var(--acc);font-weight:800}
+table{border-collapse:collapse;width:100%}th,td{padding:6px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:500}
+.hist td:first-child{font-size:14px}.hist .num{min-height:38px;font-size:15px}
+.hist td{padding:4px 3px}
+.scroll{overflow-x:auto}
+</style>
+<main class="band main">
+  <section>
+    <div class="slab" aria-live="polite">
+      <div class="lab" id="resLabel">Ordinary dividend capacity</div>
+      <div class="big" id="resBig">—</div>
+      <div class="sub" id="resSub"></div>
+    </div>
+    <h2 style="margin-top:22px">Calculation pathway</h2>
+    <p class="mute small" style="margin:6px 0 0" id="pwHelp">Choose the statute path to use. Every path is calculated so you can compare.</p>
+    <div class="pws" id="pws" role="radiogroup" aria-label="Calculation pathway"></div>
+    <p class="warn" id="pwWarn" hidden></p>
+  </section>
+  <section class="inputs" aria-label="Inputs">
+    <div style="display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap"><h3 style="margin:0">Annual-statement inputs</h3>
+      <span class="small mute">Whole dollars · <span style="color:var(--acc);font-weight:800">•</span> used by the chosen path</span></div>
+    <p class="small mute" style="margin:4px 0 0">Filled with an example insurer – replace with your figures.</p>
+    <div id="groups"></div>
+    <h3>Income history</h3>
+    <div class="scroll"><table class="hist" id="hist"></table></div>
+    <div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap"><button id="reset">Reset to example</button><button id="clear">Clear all</button></div>
+  </section>
+</main>
+
+<style>
+.wp td.n,.wp th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.wp .f{font-size:13.5px;color:var(--mute)}
+.wp tr.tot td{font-weight:800;border-top:2px solid var(--ink)}
+.notes{margin:10px 0 0;padding-left:20px;font-size:14px;color:var(--mute)}
+</style>
+<section class="band" aria-labelledby="wpH">
+  <div style="display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap">
+    <div><h2 id="wpH">Work paper</h2><p class="mute small" style="margin:4px 0 0" id="wpSub"></p></div>
+    <button id="copy">Copy work paper</button>
+  </div>
+  <div class="scroll" style="margin-top:12px"><table class="wp stack" id="wp"></table></div>
+  <ul class="notes" id="notes"></ul>
+</section>
+
+<style>
+.custom{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+@media(max-width:860px){.cwrap{grid-template-columns:minmax(0,1fr)}}
+textarea{width:100%;min-height:120px;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);font-size:16px;resize:vertical}
+.parsed{border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:16px}
+.parsed ol{margin:8px 0;padding-left:22px}.parsed li{margin:6px 0}
+.parsed code{font-size:13.5px;color:var(--mute);font-family:inherit}
+.q{margin:8px 0;padding:10px 12px;border-left:3px solid var(--acc);background:var(--panel)}
+.saved{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:8px}
+.saved li{display:flex;justify-content:space-between;gap:10px;align-items:center;border:1px solid var(--line);border-radius:8px;padding:6px 6px 6px 12px;background:var(--bg)}
+</style>
+<section class="band custom" aria-labelledby="cH">
+  <div class="cwrap">
+    <div>
+      <h2 id="cH">Custom pathway</h2>
+      <p class="mute" style="margin:6px 0 12px">Describe a calculation in plain English. Claude turns it into steps built only from the inputs on this page, reads it back, and asks if anything is unclear. Nothing is used until you confirm it, and your figures are never sent – only your description.</p>
+      <label for="desc" class="small mute">Your pathway</label>
+      <textarea id="desc" placeholder="e.g. Greater of 10% of surplus or prior-year net income excluding realized gains, but never more than 80% of unassigned funds less unrealized gains. Deduct dividends paid in the last 12 months."></textarea>
+      <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap"><button class="pri" id="translate">Translate into steps</button><span class="small mute" id="cStatus" role="status" style="align-self:center"></span></div>
+      <h3 style="margin-top:22px">Saved custom pathways</h3>
+      <p class="small mute" style="margin:4px 0 0" id="savedHelp">Saved pathways appear as options for every state and type.</p>
+      <ul class="saved" id="saved"></ul>
+    </div>
+    <div class="parsed" id="parsed"><p class="mute" style="margin:0">The steps Claude proposes will appear here for you to check.</p></div>
+  </div>
+</section>
+
+<footer class="band small mute">
+  <p style="margin:0">Research tool, not legal advice. Rules are coded from the official statute text (links on each pathway) as of the date above; statutes change and departments may require more. Confirm against the current statute before relying on a result. Simplifications are listed under the work paper.</p>
+</footer>
+
+<script src="js/engine.js"></script>
+<script>
+{
+const E = window.DCEngine, $ = id => document.getElementById(id);
+const fmt = v => (v < 0 ? '−$' : '$') + Math.round(Math.abs(v)).toLocaleString('en-US');
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const M = 1e6;
+const EXAMPLE = { inputs:{surplus:100*M,capital:5*M,uf:60*M,ug:8*M,ug_change:2*M,avr_eq:0,tac:100*M,acl:15*M,paid_12m:0,paid_cy:0,fl_np_rg:12*M,fl_surplus_realized:50*M,fl_min_surplus:20*M,ut_min_capital:10*M,div1_in_12m:0,la_min_surplus:5*M,la_code_min:10*M,vt_unassigned_12m:0},
+  history:{ni:[12*M,10*M,8*M,9*M],rcg:[2*M,1*M,.5*M,1*M],ngfo:[11*M,9*M,8*M,7*M],nii:[6*M,5.5*M,5*M,5*M],div:[4*M,3*M,3*M,2*M]} };
+const clone = o => JSON.parse(JSON.stringify(o));
+let S = { state:'NY', type:'pc', sel:{}, ctx:clone(EXAMPLE) }, RULES = null, CUSTOM = [], db = null;
+try { const saved = JSON.parse(localStorage.getItem('dcc.v1') || 'null'); if (saved && saved.ctx) { S = Object.assign(S, saved); S.ctx.inputs = Object.assign(clone(EXAMPLE).inputs, saved.ctx.inputs); S.ctx.history = Object.assign(clone(EXAMPLE).history, saved.ctx.history); } } catch (e) {}
+const remember = () => { try { const { _last, ...keep } = S; localStorage.setItem('dcc.v1', JSON.stringify(keep)); } catch (e) {} };
+
+// ---------- inputs ----------
+const GROUPS = {};
+Object.entries(E.INPUTS).forEach(([k, v]) => (GROUPS[v.group] = GROUPS[v.group] || []).push(k));
+function numIn(id, val) { return `<input class="num" inputmode="decimal" id="${id}" value="${val ? Math.round(val).toLocaleString('en-US') : (val === 0 ? '0' : '')}">`; }
+function drawInputs() {
+  $('groups').innerHTML = Object.entries(GROUPS).map(([g, keys]) => `<div data-g="${esc(g)}"><h3>${esc(g)}</h3>` +
+    keys.map(k => `<div class="row" data-k="${k}"><label for="in-${k}">${esc(E.INPUTS[k].label)}</label>${numIn('in-' + k, S.ctx.inputs[k])}</div>`).join('') + '</div>').join('');
+  const yrs = [1,2,3,4];
+  $('hist').innerHTML = `<thead><tr><th>Amount</th>${yrs.map(y => `<th class="n" style="text-align:right">Year −${y}</th>`).join('')}</tr></thead><tbody>` +
+    Object.entries(E.HISTORY).map(([k, l]) => `<tr data-k="${k}"><td>${esc(l)}</td>${yrs.map(y => `<td>${numIn(`h-${k}-${y}`, S.ctx.history[k][y-1])}</td>`).join('')}</tr>`).join('') + '</tbody>';
+}
+function parseNum(s) { const t = String(s).replace(/[$,\s]/g, '').replace(/^\((.*)\)$/, '-$1').replace('−', '-'); const n = parseFloat(t); return isFinite(n) ? n : 0; }
+document.addEventListener('input', e => {
+  const id = e.target.id || '';
+  if (id.startsWith('in-')) S.ctx.inputs[id.slice(3)] = parseNum(e.target.value);
+  else if (id.startsWith('h-')) { const [, k, y] = id.split('-'); S.ctx.history[k][+y - 1] = parseNum(e.target.value); }
+  else return;
+  remember(); compute();
+});
+document.addEventListener('focusout', e => { if (e.target.classList && e.target.classList.contains('num')) { const n = parseNum(e.target.value); e.target.value = e.target.value.trim() === '' ? '' : Math.round(n).toLocaleString('en-US'); } });
+
+// which inputs a pathway uses
+function usedBy(p) {
+  const s = new Set(); const walk = x => { if (!x || typeof x !== 'object') return; if ('in' in x) s.add(x['in']); (x.args || []).forEach(walk); };
+  p.steps.forEach(st => walk(st.expr)); const lb = E.LOOKBACK[p.lookback || '12m']; if (lb.input) s.add(lb.input); return s;
+}
+
+// ---------- pathways and results ----------
+function pathways() {
+  const base = E.pathwaysFor(RULES, S.state, S.type);
+  return base.concat(CUSTOM.map(c => Object.assign({}, c.pathway, { id: 'custom-' + c.id, label: c.pathway.label || 'Custom pathway', custom: true, description: c.description })));
+}
+function selected(list) {
+  const key = S.state + '-' + S.type; let id = S.sel[key];
+  if (!list.some(p => p.id === id)) id = (list.find(p => p.default) || list[0]).id;
+  return list.find(p => p.id === id);
+}
+function compute() {
+  if (!RULES) return;
+  const list = pathways(), sel = selected(list), res = {};
+  list.forEach(p => res[p.id] = E.run(p, S.ctx));
+  const used = usedBy(sel);
+  document.querySelectorAll('.row[data-k], tr[data-k]').forEach(r => { const u = used.has(r.dataset.k); r.classList.toggle('used', u); r.classList.toggle('unused', !u); });
+  const jname = RULES.jurisdictions[S.state].name;
+  ['Florida','Utah','Louisiana','Vermont','Count-once pathways'].forEach(gname => { const inGroup = GROUPS[gname] || [];
+    document.querySelectorAll(`[data-g="${gname}"]`).forEach(g => g.hidden = !((jname === gname && ['Florida','Utah','Louisiana'].includes(gname)) || inGroup.some(k => used.has(k)))); });
+  // pathway cards
+  $('pws').innerHTML = list.map(p => { const r = res[p.id]; const on = p.id === sel.id;
+    const meta = p.custom ? 'Your description: ' + esc(p.description || '') : `${p.url && /^https:/.test(p.url) ? `<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.citation)}</a>` : esc(p.citation || '')} · ${esc(p.notice || '')}`;
+    return `<label class="pw${on ? ' on' : ''}"><input type="radio" name="pw" value="${esc(p.id)}"${on ? ' checked' : ''}>
+      <span class="t">${esc(p.label)}${p.default ? '<span class="tag">Default</span>' : ''}${p.custom ? '<span class="tag">Custom</span>' : ''}</span>
+      <span class="v">${r.ok ? fmt(r.capacity) : 'Error'}</span><span class="meta">${meta}</span></label>`; }).join('');
+  const r = res[sel.id];
+  const j = RULES.jurisdictions[S.state];
+  $('resLabel').textContent = `${j.name} · ${S.type === 'pc' ? 'P&C' : 'Life'} · ordinary dividend capacity`;
+  $('resBig').textContent = r.ok ? fmt(r.capacity) : '—';
+  $('resSub').textContent = r.ok ? `${sel.label}. Limit ${fmt(r.limit)} less ${r.lookbackLabel} (${fmt(r.paid)}).` : r.errors.join(' ');
+  const excl = (sel.exclusive_with || []).length;
+  $('pwWarn').hidden = !excl; $('pwWarn').textContent = excl ? 'These New York life paths cannot be combined in the same calendar year (§ 4207(a)(4)). Pick one for the year.' : '';
+  // work paper
+  $('wpSub').textContent = `${j.name} ${S.type === 'pc' ? 'P&C' : 'life'} · ${sel.citation || 'Custom pathway'} · Rules as of ${RULES.as_of}`;
+  if (r.ok) {
+    $('wp').innerHTML = '<thead><tr><th>Step</th><th>Calculation</th><th>Source</th><th class="n">Amount</th></tr></thead><tbody>' +
+      r.steps.map(s => `<tr><td>${esc(s.label)}</td><td class="f">${esc(s.formula)}</td><td class="f">${esc(s.cite || '')}</td><td class="n">${fmt(s.value)}</td></tr>`).join('') +
+      `<tr><td>Less ${esc(r.lookbackLabel)}</td><td class="f"></td><td class="f"></td><td class="n">(${fmt(r.paid)})</td></tr>` +
+      `<tr class="tot"><td>Ordinary dividend capacity</td><td class="f">max(0, limit − dividends already paid)</td><td></td><td class="n">${fmt(r.capacity)}</td></tr></tbody>`;
+  } else $('wp').innerHTML = `<tbody><tr><td>${esc(r.errors.join(' '))}</td></tr></tbody>`;
+  const notes = [].concat(sel.notes || [], sel.approval ? ['Above the limit: ' + sel.approval + '.'] : []);
+  $('notes').innerHTML = notes.map(n => `<li>${esc(n)}</li>`).join('');
+  S._last = { sel, r, j };
+}
+$('pws').addEventListener('change', e => { if (e.target.name === 'pw') { S.sel[S.state + '-' + S.type] = e.target.value; remember(); compute(); } });
+$('state').addEventListener('change', e => { S.state = e.target.value; remember(); compute(); });
+$('type').addEventListener('change', e => { S.type = e.target.value; remember(); compute(); });
+$('reset').addEventListener('click', () => { S.ctx = clone(EXAMPLE); remember(); drawInputs(); compute(); });
+$('clear').addEventListener('click', () => { Object.keys(S.ctx.inputs).forEach(k => S.ctx.inputs[k] = 0); Object.keys(S.ctx.history).forEach(k => S.ctx.history[k] = [0,0,0,0]); remember(); drawInputs(); compute(); });
+$('copy').addEventListener('click', async () => {
+  const L = S._last; if (!L || !L.r.ok) return;
+  const lines = [`${L.j.name} ${S.type === 'pc' ? 'P&C' : 'Life'} – ${L.sel.label}`, `Rules as of ${RULES.as_of}`, ''].concat(
+    L.r.steps.map(s => `${s.label}\t${s.formula}\t${s.cite || ''}\t${Math.round(s.value)}`),
+    [`Less ${L.r.lookbackLabel}\t\t\t${-Math.round(L.r.paid)}`, `Ordinary dividend capacity\t\t\t${Math.round(L.r.capacity)}`]);
+  try { await navigator.clipboard.writeText(lines.join('\n')); $('copy').textContent = 'Copied'; } catch (e) { $('copy').textContent = 'Copy not allowed here'; }
+  setTimeout(() => $('copy').textContent = 'Copy work paper', 1800);
+});
+
+// ---------- custom pathway (Claude) ----------
+const INPUT_LIST = Object.entries(E.INPUTS).map(([k, v]) => `- ${k}: ${v.label} (single amount)`).concat(
+  Object.entries(E.HISTORY).map(([k, v]) => `- ${k}: ${v} (yearly; give "y": 1 for the prior year, 2, 3 or 4 for earlier years)`)).join('\n');
+const SPEC = `You convert an insurance analyst's plain-English description of an ordinary-dividend calculation into a JSON pathway for a calculator. You never compute numbers.
+
+Allowed inputs (use these keys only):
+${INPUT_LIST}
+
+Expressions: a number (write percentages as decimals, 10% = 0.1); {"in":"surplus"}; {"in":"ni","y":1}; {"ref":"<earlier step id>"};
+{"op":"+"|"-"|"*"|"max"|"min","args":[...]} ("max" = greater of, "min" = lesser of, "-" subtracts the rest from the first);
+{"op":"pos","args":[x]} = max(0,x); {"op":"if","args":[{"op":"<"|"<="|">"|">="|"==","args":[a,b]}, then, else]}.
+A pathway: {"label": short name, "lookback": "12m" | "calendar_year" | "none" (which dividends already paid are deducted from the limit; the calculator does that deduction itself – never put paid_12m or paid_cy in the steps), "steps": [{"id": lower_snake_case, "label": plain words, "expr": ...}], "result": id of the final step (the limit before dividends already paid)}.
+Break the calculation into short labelled steps, floor the final step at zero with "pos".
+
+Reply with JSON only, one object:
+{"status":"ok"|"needs_clarification"|"cannot_express",
+ "pathway": the pathway (only when ok),
+ "readback": one or two sentences restating the calculation in plain English (when ok),
+ "assumptions": [short strings: every choice you made that the description did not state, e.g. which year, which lookback],
+ "questions": [up to 3 short questions, only when needs_clarification],
+ "missing": [amounts the description needs that are not in the input list, only when cannot_express]}
+Ask instead of guessing when the description is ambiguous in a way that changes the result (e.g. it says "net income" and a carryforward but not the years). If nothing about the lookback is said, use "12m" and list that assumption.`;
+let convo = [], pending = null, sample = null;
+function showParsed(html) { $('parsed').innerHTML = html; }
+async function ask(msgs) {
+  if (!sample) { $('cStatus').textContent = 'Custom pathways need Claude, which is not available in this view.'; return null; }
+  $('cStatus').textContent = 'Translating…'; $('translate').disabled = true;
+  try { const v = await sample.json(msgs, { modelTier: 'default' }); $('cStatus').textContent = ''; return v; }
+  catch (e) { $('cStatus').textContent = e && e.code === 'rate_limited' ? 'Too many requests – try again in a minute.' : (e && e.code === 'not_granted' ? 'Claude access was not allowed for this page.' : 'Could not translate – try again.'); return null; }
+  finally { $('translate').disabled = false; }
+}
+async function translate(extra) {
+  if (!extra) { const d = $('desc').value.trim(); if (!d) { $('cStatus').textContent = 'Describe the calculation first.'; return; } convo = [{ role: 'user', content: SPEC + '\n\nDescription:\n' + d }]; pending = { description: d }; }
+  else convo.push({ role: 'user', content: extra });
+  let v = await ask(convo); if (!v) return;
+  convo.push({ role: 'assistant', content: JSON.stringify(v) });
+  if (v.status === 'ok') {
+    const errs = E.validate(v.pathway || {});
+    if (errs.length) { convo.push({ role: 'user', content: 'The calculator rejected that pathway: ' + errs.join(' ') + ' Fix it and reply with the full JSON again.' }); v = await ask(convo); if (!v) return; convo.push({ role: 'assistant', content: JSON.stringify(v) });
+      if (v.status === 'ok' && E.validate(v.pathway || {}).length) { showParsed(`<p class="warn">Claude's pathway still does not validate: ${esc(E.validate(v.pathway).join(' '))} Try rewording the description.</p>`); return; } }
+  }
+  render(v);
+}
+function render(v) {
+  if (v.status === 'needs_clarification') {
+    showParsed(`<h3>A few questions first</h3>${(v.questions || []).map(q => `<div class="q">${esc(q)}</div>`).join('')}
+      <label for="ans" class="small mute">Your answers</label><textarea id="ans" style="min-height:80px"></textarea>
+      <div style="margin-top:8px"><button class="pri" id="ansBtn">Send answers</button></div>`);
+    $('ansBtn').onclick = () => { const a = $('ans').value.trim(); if (a) translate('Answers: ' + a); }; return;
+  }
+  if (v.status === 'cannot_express') {
+    showParsed(`<h3>This can't be built from the inputs on this page</h3><p>Missing: ${esc((v.missing || []).join(', ') || 'not stated')}.</p><p class="mute small">Reword it using the inputs listed on the left, or note what's missing for the next version.</p>`); return;
+  }
+  const p = v.pathway; pending.pathway = p;
+  const r = E.run(p, S.ctx);
+  showParsed(`<h3>${esc(p.label || 'Custom pathway')}</h3><p>${esc(v.readback || '')}</p>
+    <ol>${p.steps.map(s => `<li><b>${esc(s.label || s.id)}</b><br><code>${esc(E.describe(s.expr, p))}</code></li>`).join('')}</ol>
+    <p class="small">Deducts: ${esc(E.LOOKBACK[p.lookback || '12m'].label)}. With the current inputs: <b>${r.ok ? fmt(r.capacity) : '—'}</b>.</p>
+    ${(v.assumptions || []).length ? `<p class="small mute" style="margin-bottom:4px">Assumptions Claude made:</p><ul class="small" style="margin-top:0">${v.assumptions.map(a => `<li>${esc(a)}</li>`).join('')}</ul>` : ''}
+    <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="pri" id="okBtn">Looks right – save it</button><button id="fixBtn">Change something</button></div>
+    <div id="fixBox" hidden style="margin-top:10px"><textarea id="fix" style="min-height:70px" placeholder="What should change?"></textarea><button style="margin-top:6px" id="fixSend">Send</button></div>`);
+  $('okBtn').onclick = saveCustom;
+  $('fixBtn').onclick = () => { $('fixBox').hidden = false; $('fix').focus(); };
+  $('fixSend').onclick = () => { const f = $('fix').value.trim(); if (f) translate('Change: ' + f); };
+}
+$('translate').addEventListener('click', () => translate());
+
+async function saveCustom() {
+  const item = { id: Date.now().toString(36), description: pending.description, pathway: pending.pathway, saved: new Date().toLocaleString() };
+  if (db) { try { await db.collection('pathways').doc(item.id).set(item); } catch (e) { $('cStatus').textContent = 'Could not save – it is kept for this visit only.'; CUSTOM.push(item); } }
+  else { CUSTOM.push(item); $('savedHelp').textContent = 'Saving is not available in this view; this pathway lasts for this visit only.'; drawSaved(); }
+  showParsed('<p style="margin:0">Saved. It now appears under Calculation pathway – select it to see its work paper.</p>');
+  S.sel[S.state + '-' + S.type] = 'custom-' + item.id; remember(); compute();
+}
+function drawSaved() {
+  $('saved').innerHTML = CUSTOM.length ? CUSTOM.map(c => `<li><span><b>${esc(c.pathway.label || 'Custom pathway')}</b><br><span class="small mute">${esc(c.description)}</span></span><button data-del="${esc(c.id)}" aria-label="Delete ${esc(c.pathway.label || 'pathway')}">Delete</button></li>`).join('') : '<li class="mute small" style="border:0;background:none;padding:0">None yet.</li>';
+}
+$('saved').addEventListener('click', async e => {
+  const id = e.target.dataset && e.target.dataset.del; if (!id) return;
+  if (db) { try { await db.collection('pathways').doc(id).delete(); } catch (err) {} } else { CUSTOM = CUSTOM.filter(c => c.id !== id); drawSaved(); compute(); }
+});
+
+// ---------- start ----------
+fetch('rules/rules.json').then(r => r.json()).then(rules => {
+  RULES = rules; $('asof').textContent = new Date(rules.as_of + 'T12:00:00').toLocaleDateString('en-US', { day: 'numeric', month: 'short', year: 'numeric' });
+  $('state').innerHTML = Object.entries(rules.jurisdictions).sort((a, b) => a[1].name.localeCompare(b[1].name)).map(([c, j]) => `<option value="${c}">${esc(j.name)}</option>`).join('');
+  if (!rules.jurisdictions[S.state]) S.state = Object.keys(rules.jurisdictions)[0];
+  $('state').value = S.state; $('type').value = S.type; drawInputs(); drawSaved(); compute();
+}).catch(() => { $('resBig').textContent = 'Rules failed to load'; });
+
+if (window.claude && claude.use) {
+  claude.use('sample').then(s => { sample = s; if (!s) $('cStatus').textContent = 'Custom pathways need Claude, which is not available in this view.'; });
+  claude.use('db').then(d => {
+    db = d; if (!d) { $('savedHelp').textContent = 'Saving is not available in this view; custom pathways last for this visit only.'; return; }
+    const t = setTimeout(() => { $('savedHelp').textContent = 'Saved pathways are taking a while to load.'; }, 10000);
+    d.collection('pathways').onSnapshot(snap => { clearTimeout(t); CUSTOM = snap.docs.map(x => x.data()).filter(x => x && x.pathway && !E.validate(x.pathway).length); drawSaved(); compute(); },
+      () => { clearTimeout(t); $('savedHelp').textContent = 'Saved pathways could not be loaded.'; });
+  });
+} else { $('cStatus').textContent = 'Custom pathways need Claude, which is not available in this view.'; }
+}
+</script>
+</body>
+</html>

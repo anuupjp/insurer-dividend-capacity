@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.2.0 – December 2026
+
+- New: Dividend Capacity Calculator (`app/`, served from `docs/calculator/`). Covers all 50 states and DC,
+  with a work paper showing each step and its citation. Where a statute allows more than one reading, the
+  user picks the pathway: New York life (a)(2)/(a)(3), Florida tests (a)–(c) or safe harbor, Vermont life
+  (lesser-of, unassigned-surplus, stacking), Mississippi § 83-6-21(7) or § 83-6-25, and a "count once"
+  alternative in every carryforward state. Default pathways match the workbook in 408 test cases.
+  Custom pathways described in plain English are available only in the Claude-hosted version.
+- New York life and Florida: dividends already paid are aggregated by calendar year.
+- Florida safe harbor: 10% of surplus derived from realized net operating profits and realized gains.
+
 ## 1.1.0 – December 2026
 
 - Source-of-funds citations now link to the statute on the official legislature site (50 of 52 rows).

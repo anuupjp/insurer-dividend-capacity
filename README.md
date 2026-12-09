@@ -14,6 +14,9 @@ This repository contains:
   dividend each can pay without approval, based on its state of domicile.
 - **An interactive state map** (`docs/index.html`) that groups states by dividend test and source-of-funds
   rule.
+- **A Dividend Capacity Calculator** (`docs/calculator/`, source in `app/`) that works out one insurer's
+  ordinary dividend capacity step by step, with a choice of pathway where a statute allows more than one
+  reading. Runs in any browser; nothing is sent anywhere.
 
 > **Not legal advice.** This is a research summary current to the verification date shown. Statutes
 > change. Confirm any planned dividend with the domiciliary regulator and counsel. See
@@ -69,6 +72,9 @@ scripts/build_workbook.py builds the .xlsx
 scripts/test_workbook.py  recalculates a test copy and checks known results
 docs/rules.md             code dictionary, judgment calls, research method, limitations
 docs/index.html           interactive state map (GitHub Pages)
+docs/calculator/          Dividend Capacity Calculator as served by GitHub Pages (copy of app/)
+app/                      calculator source: index.html, js/engine.js, rules/rules.json,
+                          tools/build_rules.py (builds rules.json from data/), test/
 SKILL.md                  lets Claude build and maintain the workbook as an Agent Skill
 ```
 

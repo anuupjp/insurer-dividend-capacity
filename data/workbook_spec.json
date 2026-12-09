@@ -4177,7 +4177,7 @@
 "wrap": 1
 },
 "A17": {
-"v": "P&C batch / Life batch: one insurer per row. Rows 5\u20139 are left blank for data-pull formulas (e.g. Capital IQ); headers are in row 10 and data starts at row 11. Paste inputs into the grey-headed columns (P&C A\u2013AF, Life A\u2013AE); results appear in the blue columns. The final result is column AZ: the ordinary dividend each insurer can pay without regulator approval (ordinary limit less dividends already paid in the preceding 12 months). This workbook holds 3,000 P&C rows (11\u20133010) and 1,500 Life rows (11\u20131510). Domicile can be a 2-letter code or full name. Rows 11\u201313 hold example figures \u2013 overwrite or clear them.",
+"v": "P&C batch / Life batch: one insurer per row. Rows 5\u20139 are left blank for data-pull formulas (e.g. Capital IQ); headers are in row 10 and data starts at row 11. Paste inputs into the grey-headed columns (P&C A\u2013AF, Life A\u2013AE); results appear in the blue columns. The final result is column AZ: the ordinary dividend each insurer can pay without regulator approval (ordinary limit less dividends already paid in the preceding 12 months). This workbook holds 3,000 P&C rows (11\u20133010) and 1,500 Life rows (11\u20131510). Domicile can be a 2-letter code or full name. Rows 11\u201313 hold example figures \u2013 overwrite or clear them. New York life and Florida rows: enter dividends paid so far this calendar year in the dividends-paid column (\u00a7 4207 limits are per calendar year; Florida modelled the same way).",
 "wrap": 1
 }
 },
@@ -4393,7 +4393,7 @@
 "fill": "F9DCA4"
 },
 "A15": {
-"v": "Dividends paid in the preceding 12 months"
+"v": "Dividends paid in the preceding 12 months (NY life and FL: so far this calendar year)"
 },
 "B15": {
 "v": 0,
@@ -4754,11 +4754,11 @@
 "v": "FL safe harbor (\u00a7 628.371(3))"
 },
 "E44": {
-"v": "=IF(B27=\"FL\",MAX(0,MIN(MAX(MIN(0.1*B7,E10),E9),B7-1.15*E11)),\"n/a\")",
+"v": "=IF(B27=\"FL\",MAX(0,MIN(MAX(0.1*E10,E9),B7-1.15*E11)),\"n/a\")",
 "nf": "$#,##0;-$#,##0"
 },
 "A45": {
-"v": "Ordinary limit for the 12 months"
+"v": "Ordinary limit for the 12 months (NY life and FL: calendar year)"
 },
 "B45": {
 "v": "=MAX(0,IF(ISNUMBER(B44),MIN(B43,B44),B43))",
@@ -4772,7 +4772,7 @@
 "nf": "$#,##0;-$#,##0"
 },
 "A46": {
-"v": "Less dividends paid in preceding 12 months"
+"v": "Less dividends already paid (12 months; NY life and FL: calendar year)"
 },
 "B46": {
 "v": "=B15",
@@ -7551,7 +7551,7 @@
 "wrap": 1
 },
 "H19": {
-"v": "Fixed 6 Dec 2026 (\u00a7 4207(a), text dated 2016-02-19): Calculator now takes the better of the greater-of path (30% cap, earned-surplus cap, blocked after a negative NGFO year) and the lesser-of path (no notice). Assumes the lesser-of path is not limited to earned surplus \u2013 confirm.",
+"v": "Fixed 6 Dec 2026 (\u00a7 4207(a), text dated 2016-02-19): Calculator now takes the better of the greater-of path (30% cap, earned-surplus cap, blocked after a negative NGFO year) and the lesser-of path (no notice). Assumes the lesser-of path is not limited to earned surplus \u2013 confirm. Updated 8 Dec 2026 (DFS Circular Letter No. 5 (2016)): confirmed \u2013 (a)(3) dividends are paid from surplus, not earned surplus. Both paths aggregate by calendar year, so NY life rows now take dividends paid so far this calendar year.",
 "wrap": 1
 },
 "A20": {
@@ -7580,7 +7580,7 @@
 "wrap": 1
 },
 "H20": {
-"v": "Verified 6 Dec 2026 and safe harbor added (E9:E11 inputs, E44). Tests (a)-(c) match the statute.",
+"v": "Verified 6 Dec 2026 and safe harbor added (E9:E11 inputs, E44). Tests (a)-(c) match the statute. Updated 8 Dec 2026: \u00a7 628.371 and rule 69O-143.047 set no aggregation period; FL now deducts dividends paid so far this calendar year (user decision). Updated 8 Dec 2026: safe harbor (3)(a)1 now read as 10% of the surplus derived from realized net operating profits and realized capital gains (user decision; matches the wording of s. 641.365 for HMOs).",
 "wrap": 1
 },
 "A21": {
@@ -8057,7 +8057,7 @@
 "wrap": 1
 },
 "K10": {
-"v": "Dividends paid, preceding 12 months",
+"v": "Dividends paid, preceding 12 months (FL: so far this calendar year)",
 "fill": "F3F3F3",
 "wrap": 1
 },
@@ -8257,7 +8257,7 @@
 "wrap": 1
 },
 "AY10": {
-"v": "Ordinary limit (12 months)",
+"v": "Ordinary limit (12 months; FL: calendar year)",
 "fill": "CDE2FB",
 "wrap": 1
 },
@@ -8467,7 +8467,7 @@
 "fill": "CDE2FB"
 },
 "AV11": {
-"v": "=IF($AI11<>\"FL\",\"\",MAX(0,MIN(MAX(MIN(0.1*$D11,N($AB11)),N($AA11)),$D11-1.15*N($AC11))))",
+"v": "=IF($AI11<>\"FL\",\"\",MAX(0,MIN(MAX(0.1*N($AB11),N($AA11)),$D11-1.15*N($AC11))))",
 "nf": "$#,##0;-$#,##0",
 "fill": "CDE2FB"
 },
@@ -8660,7 +8660,7 @@
 "fill": "CDE2FB"
 },
 "AV12": {
-"v": "=IF($AI12<>\"FL\",\"\",MAX(0,MIN(MAX(MIN(0.1*$D12,N($AB12)),N($AA12)),$D12-1.15*N($AC12))))",
+"v": "=IF($AI12<>\"FL\",\"\",MAX(0,MIN(MAX(0.1*N($AB12),N($AA12)),$D12-1.15*N($AC12))))",
 "nf": "$#,##0;-$#,##0",
 "fill": "CDE2FB"
 },
@@ -8865,7 +8865,7 @@
 "fill": "CDE2FB"
 },
 "AV13": {
-"v": "=IF($AI13<>\"FL\",\"\",MAX(0,MIN(MAX(MIN(0.1*$D13,N($AB13)),N($AA13)),$D13-1.15*N($AC13))))",
+"v": "=IF($AI13<>\"FL\",\"\",MAX(0,MIN(MAX(0.1*N($AB13),N($AA13)),$D13-1.15*N($AC13))))",
 "nf": "$#,##0;-$#,##0",
 "fill": "CDE2FB"
 },
@@ -9061,7 +9061,7 @@
 "wrap": 1
 },
 "L10": {
-"v": "Dividends paid, preceding 12 months",
+"v": "Dividends paid, preceding 12 months (NY, FL: so far this calendar year)",
 "fill": "F3F3F3",
 "wrap": 1
 },
@@ -9256,7 +9256,7 @@
 "wrap": 1
 },
 "AY10": {
-"v": "Ordinary limit (12 months)",
+"v": "Ordinary limit (12 months; NY, FL: calendar year)",
 "fill": "CDE2FB",
 "wrap": 1
 },
@@ -9434,7 +9434,7 @@
 "fill": "CDE2FB"
 },
 "AV11": {
-"v": "=IF($AH11<>\"FL\",\"\",MAX(0,MIN(MAX(MIN(0.1*$D11,N($AA11)),N($Z11)),$D11-1.15*N($AB11))))",
+"v": "=IF($AH11<>\"FL\",\"\",MAX(0,MIN(MAX(0.1*N($AA11),N($Z11)),$D11-1.15*N($AB11))))",
 "nf": "$#,##0;-$#,##0",
 "fill": "CDE2FB"
 },
@@ -9624,7 +9624,7 @@
 "fill": "CDE2FB"
 },
 "AV12": {
-"v": "=IF($AH12<>\"FL\",\"\",MAX(0,MIN(MAX(MIN(0.1*$D12,N($AA12)),N($Z12)),$D12-1.15*N($AB12))))",
+"v": "=IF($AH12<>\"FL\",\"\",MAX(0,MIN(MAX(0.1*N($AA12),N($Z12)),$D12-1.15*N($AB12))))",
 "nf": "$#,##0;-$#,##0",
 "fill": "CDE2FB"
 },
@@ -9814,7 +9814,7 @@
 "fill": "CDE2FB"
 },
 "AV13": {
-"v": "=IF($AH13<>\"FL\",\"\",MAX(0,MIN(MAX(MIN(0.1*$D13,N($AA13)),N($Z13)),$D13-1.15*N($AB13))))",
+"v": "=IF($AH13<>\"FL\",\"\",MAX(0,MIN(MAX(0.1*N($AA13),N($Z13)),$D13-1.15*N($AB13))))",
 "nf": "$#,##0;-$#,##0",
 "fill": "CDE2FB"
 },

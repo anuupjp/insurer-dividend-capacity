@@ -42,7 +42,7 @@ Capacity = MAX(0, MIN(test result, source-of-funds cap) − dividends paid in pr
 ## State decisions (verified 5–6 Dec 2026 against official texts unless noted)
 - AK: P&C base = prior-year NII; carryforward = NI less realized gains (AS 21.22.100(b)).
 - CO, DC, NH, RI: no earned-surplus rule for stock insurers (CO § 10-12-409 = mutuals only; DC § 31-4428 = life asset test).
-- FL: largest of tests (a)-(c) or safe harbor (greater of 10% of surplus limited to surplus from realized profits, or prior-year net operating profit + realized gains; only if surplus after dividend ≥ 115% of minimum required). Safe harbor needs 10 business days' notice + officer certification.
+- FL: largest of tests (a)-(c) or safe harbor (greater of 10% of the surplus derived from realized profits and gains, or prior-year net operating profit + realized gains; only if surplus after dividend ≥ 115% of minimum required). Safe harbor needs 10 business days' notice + officer certification.
 - IL: § 27 earned-surplus cap (excl. unrealized appreciation) on top of § 131.20a; § 13 minimum-surplus floor not modelled.
 - LA: R.S. 22:86 modelled as LA_CAP.
 - MD: earned-surplus rule applies only to non-life extraordinary dividends → no cap; 3-yr NII carryforward.

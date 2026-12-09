@@ -19,6 +19,15 @@ jobs:
         run: pip install -r requirements.txt
       - name: Run tests
         run: python scripts/test_workbook.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Calculator – rebuild rules and test
+        run: |
+          python app/tools/build_rules.py
+          git diff --exit-code app/rules/rules.json
+          node app/test/engine.test.js
+          diff -r app/index.html docs/calculator/index.html && diff app/js/engine.js docs/calculator/js/engine.js && diff app/rules/rules.json docs/calculator/rules/rules.json
       - name: Build full workbook
         run: python scripts/build_workbook.py --out "Insurer Dividend Capacity Workbook.xlsx"
       - name: Upload workbook
