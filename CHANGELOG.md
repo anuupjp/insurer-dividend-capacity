@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2.1 – December 2026
+
+- Map: the square tile grid is replaced by a geographic map of the states (Albers USA projection, Census
+  boundaries via us-atlas), with Alaska and Hawaii as insets. Vermont, New Hampshire, Massachusetts, Rhode
+  Island, Connecticut, New Jersey, Delaware, Maryland and DC are also shown as labelled boxes to the right,
+  joined to the state by a leader line.
+- Map: the "No restriction" source-of-funds group had no colour and showed as black; it now has its own.
+
 ## 1.2.0 – December 2026
 
 - New: Dividend Capacity Calculator (`app/`, served from `docs/calculator/`). Covers all 50 states and DC,
